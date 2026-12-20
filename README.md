@@ -2,24 +2,32 @@
 
 **English** · [香港繁體中文](README.zh-HK.md) · [@adrianckc](https://github.com/adrianckc)
 
-**Two messages left a finance mailbox. Could the sign-in explain the first delivery?** The first confirmed delivery came 14 minutes before that sign-in. I would keep the case open and look for an earlier session.
+**Personal project · Offline simulation**
 
-I built eight Blue Team tools around one local dashboard. This walkthrough follows a synthetic case from rule replay to shift handover. Each project and SIEM link opens a watermarked screenshot.
+I connected eight Python tools to a React and TypeScript dashboard using FastAPI. I tested the workflow offline with synthetic exports for **IBM QRadar, Microsoft Sentinel, Splunk and Elastic**. No live SIEM was connected.
+
+**My SOC experience** · IBM QRadar is the only SIEM I’ve administered in production. I lead Analyst Programmers in troubleshooting SIEM issues and responding to security incidents. I use Elastic as an end user. Microsoft Sentinel and Splunk appear here only in simulations.
+
+## Could the sign-in explain the first delivery?
+
+Two messages left a simulated finance mailbox. The first confirmed delivery came **14 minutes before the sign-in**. I would keep the case open and look for an earlier session.
+
+Follow the evidence from rule replay to shift handover. Select a tool or platform name to see a watermarked screenshot.
 
 ![Finance mailbox investigation across eight projects, from verifying evidence to handing over five open tasks.](images/workflow-en.png)
 
-## What the four SIEM exports show
+## What the simulated exports show
 
-[**MissedSignal**](images/qradar-en.png) replayed nine scheduled runs across four rules. I changed the lookback from five to ten minutes and kept the original alert counts. QRadar and Elastic tracked the same sign-in, Sentinel tracked a mailbox rule change, and Splunk recorded mail forwarding.
+[**MissedSignal**](images/qradar-en.png) replayed nine scheduled runs across four rules. I extended the lookback from five to ten minutes and kept the alert counts from the input data. The QRadar and Elastic samples describe the same sign-in. The Sentinel sample covers a mailbox rule change and the Splunk sample covers mail forwarding.
 
-| SIEM | Replay hits | Alerts |
+| Simulated export | Replay hits (5 → 10 min) | Recorded alerts |
 |---|---:|---:|
 | [IBM QRadar](images/qradar-en.png) | 0 → 1 | 0 |
 | [Microsoft Sentinel](images/sentinel-en.png) | 0 → 1 | 0 |
 | [Splunk](images/splunk-en.png) | 2 → 2 | 2 |
 | [Elastic](images/elastic-en.png) | 1 → 2 | 0 |
 
-The sign-in became searchable at 10:04 UTC in Elastic and 10:08 in QRadar. Only Elastic could see it at the 10:05 run. The longer window recovered one QRadar hit and repeated the Elastic hit. **One sign-in, two Elastic hits, zero recorded Elastic alerts.** I would check alert logs and suppression settings before assigning a cause.
+In this replay, the sign-in became searchable at 10:04 UTC in the Elastic sample and 10:08 in the QRadar sample. Only the Elastic rule could match it at 10:05. The longer window recovered one QRadar hit and repeated the Elastic hit. **One sign-in, two Elastic hits, zero recorded Elastic alerts.** I would check alert logs and suppression settings before assigning a cause.
 
 ![Elastic replay with two overlapping windows, one unique event and zero recorded alerts.](images/elastic-en.png)
 
