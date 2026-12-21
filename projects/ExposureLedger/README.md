@@ -2,6 +2,8 @@
 
 [← All eight projects](../../README.md) · [香港繁體中文](README.zh-HK.md) · **Offline simulation with synthetic data**
 
+[Source, tests and Docker guide](https://github.com/adrianckc/ExposureLedger-Public) · [License](https://github.com/adrianckc/ExposureLedger-Public/blob/main/LICENSE)
+
 **ExposureLedger traces emails to confirm which ones reached an external address.**
 
 ExposureLedger traces each message through the forwarding rule in effect at the time. It then checks mail transport records for evidence that the message reached an external destination.

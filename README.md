@@ -10,18 +10,18 @@ I tested the tools with simulated data only. No live SIEM was connected.
 
 ## What does each tool do?
 
-Select a tool name for an example or its Chinese title for the Traditional Chinese guide.
+Select a tool for a worked example, or GitHub for its code, tests and Docker setup. To try all eight in one case, start [ClosureLens](https://github.com/adrianckc/ClosureLens-Public) and open `/workflow/interview`. Local AI is off by default.
 
-| Tool | How it helps |
-| --- | --- |
-| [**MissedSignal**](projects/MissedSignal/README.md)<br>[漏報排查](projects/MissedSignal/README.zh-HK.md) | Helps analysts find out why the SIEM did not trigger an alert. |
-| [**ClosureLens**](projects/ClosureLens/README.md)<br>[結案證據覆核](projects/ClosureLens/README.zh-HK.md) | Checks whether there is enough evidence to close a case. |
-| [**ExposureLedger**](projects/ExposureLedger/README.md)<br>[外寄電郵追查](projects/ExposureLedger/README.zh-HK.md) | Traces emails to confirm which ones reached an external address. |
-| [**BlockImpact**](projects/BlockImpact/README.md)<br>[封鎖影響評估](projects/BlockImpact/README.zh-HK.md) | Shows which systems could be affected by blocking a domain or IP address. |
-| [**SightImpact**](projects/SightImpact/README.md)<br>[日誌保留試算](projects/SightImpact/README.zh-HK.md) | Shows which alerts could be missed if logs are deleted sooner. |
-| [**QueueTwin**](projects/QueueTwin/README.md)<br>[人手與積壓試算](projects/QueueTwin/README.zh-HK.md) | Estimates how team size affects the number of alerts waiting for review. |
-| [**SecondLook**](projects/SecondLook/README.md)<br>[結案判斷演練](projects/SecondLook/README.zh-HK.md) | Tests whether pressure to close a case changes an analyst’s decision. |
-| [**ShiftTrace**](projects/ShiftTrace/README.md)<br>[交更工作追蹤](projects/ShiftTrace/README.zh-HK.md) | Shows the next shift who owns each open task and when it is due. |
+| Tool | How it helps | Source & tests |
+| --- | --- | --- |
+| [**MissedSignal**](projects/MissedSignal/README.md)<br>[漏報排查](projects/MissedSignal/README.zh-HK.md) | Helps analysts find out why the SIEM did not trigger an alert. | [GitHub](https://github.com/adrianckc/MissedSignal-Public) |
+| [**ClosureLens**](projects/ClosureLens/README.md)<br>[結案證據覆核](projects/ClosureLens/README.zh-HK.md) | Checks whether there is enough evidence to close a case. | [GitHub](https://github.com/adrianckc/ClosureLens-Public) |
+| [**ExposureLedger**](projects/ExposureLedger/README.md)<br>[外寄電郵追查](projects/ExposureLedger/README.zh-HK.md) | Traces emails to confirm which ones reached an external address. | [GitHub](https://github.com/adrianckc/ExposureLedger-Public) |
+| [**BlockImpact**](projects/BlockImpact/README.md)<br>[封鎖影響評估](projects/BlockImpact/README.zh-HK.md) | Shows which systems could be affected by blocking a domain or IP address. | [GitHub](https://github.com/adrianckc/BlockImpact-Public) |
+| [**SightImpact**](projects/SightImpact/README.md)<br>[日誌保留試算](projects/SightImpact/README.zh-HK.md) | Shows which alerts could be missed if logs are deleted sooner. | [GitHub](https://github.com/adrianckc/SightImpact-Public) |
+| [**QueueTwin**](projects/QueueTwin/README.md)<br>[人手與積壓試算](projects/QueueTwin/README.zh-HK.md) | Estimates how team size affects the number of alerts waiting for review. | [GitHub](https://github.com/adrianckc/QueueTwin-Public) |
+| [**SecondLook**](projects/SecondLook/README.md)<br>[結案判斷演練](projects/SecondLook/README.zh-HK.md) | Tests whether pressure to close a case changes an analyst’s decision. | [GitHub](https://github.com/adrianckc/SecondLook-Public) |
+| [**ShiftTrace**](projects/ShiftTrace/README.md)<br>[交更工作追蹤](projects/ShiftTrace/README.zh-HK.md) | Shows the next shift who owns each open task and when it is due. | [GitHub](https://github.com/adrianckc/ShiftTrace-Public) |
 
 Each tool also works on its own. **ClosureLens** hosts the shared dashboard shown in the screenshots.
 
@@ -54,4 +54,8 @@ I connected the eight Python tools to a React and TypeScript interface through F
 
 ---
 
-I can demonstrate the working tools in an interview. This public repository contains guides and watermarked screenshots only. The source code and runnable builds remain private. Please credit [@adrianckc](https://github.com/adrianckc) when sharing.
+## Source and license
+
+Each `-Public` repository includes the core source, tests, Docker setup and technical guides in English and Traditional Chinese. The originals and their development histories remain private. This portfolio hosts the case walkthroughs and watermarked screenshots.
+
+The original code in the eight public editions is available under [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0). Noncommercial use, modification and sharing are subject to its terms. Pass along the license or its URL and keep the required attribution in `NOTICE`. Third-party materials retain their own terms. For commercial use, contact [Adrian Choy (@adrianckc)](https://github.com/adrianckc) separately.

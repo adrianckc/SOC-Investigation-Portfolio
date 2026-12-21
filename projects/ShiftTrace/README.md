@@ -2,6 +2,8 @@
 
 [← All eight projects](../../README.md) · [香港繁體中文](README.zh-HK.md) · **Offline simulation with synthetic data**
 
+[Source, tests and Docker guide](https://github.com/adrianckc/ShiftTrace-Public) · [License](https://github.com/adrianckc/ShiftTrace-Public/blob/main/LICENSE)
+
 **ShiftTrace shows the next shift who owns each open task and when it is due.**
 
 ShiftTrace follows outstanding work across shifts. It keeps a record of the owner, deadline and supporting evidence for each task, so an item left out of a later handover can still be found.

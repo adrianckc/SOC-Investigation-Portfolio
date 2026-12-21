@@ -2,6 +2,8 @@
 
 [← All eight projects](../../README.md) · [香港繁體中文](README.zh-HK.md) · **Offline simulation with synthetic data**
 
+[Source, tests and Docker guide](https://github.com/adrianckc/ClosureLens-Public) · [License](https://github.com/adrianckc/ClosureLens-Public/blob/main/LICENSE)
+
 **ClosureLens checks whether there is enough evidence to close a case.**
 
 ClosureLens helps a reviewer check each claim against the records it cites. It shows what was available at the original review and what changed when more evidence arrived. It also hosts the dashboard that brings the eight tools together.

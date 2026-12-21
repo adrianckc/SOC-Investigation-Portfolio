@@ -2,6 +2,8 @@
 
 [← 八個項目總覽](../../README.zh-HK.md) · [English](README.md) · **離線模擬，採用合成資料**
 
+[查看原始碼、測試及 Docker 部署說明](https://github.com/adrianckc/ExposureLedger-Public/blob/main/README.zh-HK.md) · [署名及授權](https://github.com/adrianckc/ExposureLedger-Public/blob/main/NOTICE)
+
 **ExposureLedger 追查哪些電郵已送達外部地址。**
 
 ExposureLedger 按每封郵件的時間，找出當時生效的轉寄規則，再查閱郵件傳送紀錄，核實是否送達外部地址。

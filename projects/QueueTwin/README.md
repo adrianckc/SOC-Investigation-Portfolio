@@ -2,6 +2,8 @@
 
 [← All eight projects](../../README.md) · [香港繁體中文](README.zh-HK.md) · **Offline simulation with synthetic data**
 
+[Source, tests and Docker guide](https://github.com/adrianckc/QueueTwin-Public) · [License](https://github.com/adrianckc/QueueTwin-Public/blob/main/LICENSE)
+
 **QueueTwin estimates how team size affects the number of alerts waiting for review.**
 
 QueueTwin simulates an alert moving from initial triage (L1) to specialist review (L2). A shift lead can change staffing at either stage and see where work piles up.

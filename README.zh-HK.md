@@ -10,18 +10,18 @@
 
 ## 八個工具各自做甚麼？
 
-按工具名稱即可查看中文示範和個案截圖。
+按工具名稱查看個案和截圖，或按 GitHub 閱讀原始碼、測試及 Docker 部署說明。要一次示範八個工具，只需啟動 [ClosureLens 公開版](https://github.com/adrianckc/ClosureLens-Public/blob/main/README.zh-HK.md)，打開 `/workflow/interview`。本機 AI 預設關閉。
 
-| 工具 | 解決甚麼問題？ |
-| --- | --- |
-| [**MissedSignal**](projects/MissedSignal/README.zh-HK.md)<br>漏報排查 | 協助分析員查明 SIEM 為何沒有發出警報。 |
-| [**ClosureLens**](projects/ClosureLens/README.zh-HK.md)<br>結案證據覆核 | 檢查現有證據是否足以結案。 |
-| [**ExposureLedger**](projects/ExposureLedger/README.zh-HK.md)<br>外寄電郵追查 | 追查哪些電郵已送達外部地址。 |
-| [**BlockImpact**](projects/BlockImpact/README.zh-HK.md)<br>封鎖影響評估 | 列出封鎖網域或 IP 地址後可能受影響的系統。 |
-| [**SightImpact**](projects/SightImpact/README.zh-HK.md)<br>日誌保留試算 | 指出提早刪除日誌可能令哪些警報無法觸發。 |
-| [**QueueTwin**](projects/QueueTwin/README.zh-HK.md)<br>人手與積壓試算 | 估算不同人手安排下，會有多少警報仍待處理。 |
-| [**SecondLook**](projects/SecondLook/README.zh-HK.md)<br>結案判斷演練 | 測試催促結案會否改變分析員的判斷。 |
-| [**ShiftTrace**](projects/ShiftTrace/README.zh-HK.md)<br>交更工作追蹤 | 列出每項未完成工作的負責人和限期，方便下一更跟進。 |
+| 工具 | 解決甚麼問題？ | 原始碼與測試 |
+| --- | --- | --- |
+| [**MissedSignal**](projects/MissedSignal/README.zh-HK.md)<br>漏報排查 | 協助分析員查明 SIEM 為何沒有發出警報。 | [GitHub](https://github.com/adrianckc/MissedSignal-Public/blob/main/README.zh-HK.md) |
+| [**ClosureLens**](projects/ClosureLens/README.zh-HK.md)<br>結案證據覆核 | 檢查現有證據是否足以結案。 | [GitHub](https://github.com/adrianckc/ClosureLens-Public/blob/main/README.zh-HK.md) |
+| [**ExposureLedger**](projects/ExposureLedger/README.zh-HK.md)<br>外寄電郵追查 | 追查哪些電郵已送達外部地址。 | [GitHub](https://github.com/adrianckc/ExposureLedger-Public/blob/main/README.zh-HK.md) |
+| [**BlockImpact**](projects/BlockImpact/README.zh-HK.md)<br>封鎖影響評估 | 列出封鎖網域或 IP 地址後可能受影響的系統。 | [GitHub](https://github.com/adrianckc/BlockImpact-Public/blob/main/README.zh-HK.md) |
+| [**SightImpact**](projects/SightImpact/README.zh-HK.md)<br>日誌保留試算 | 指出提早刪除日誌可能令哪些警報無法觸發。 | [GitHub](https://github.com/adrianckc/SightImpact-Public/blob/main/README.zh-HK.md) |
+| [**QueueTwin**](projects/QueueTwin/README.zh-HK.md)<br>人手與積壓試算 | 估算不同人手安排下，會有多少警報仍待處理。 | [GitHub](https://github.com/adrianckc/QueueTwin-Public/blob/main/README.zh-HK.md) |
+| [**SecondLook**](projects/SecondLook/README.zh-HK.md)<br>結案判斷演練 | 測試催促結案會否改變分析員的判斷。 | [GitHub](https://github.com/adrianckc/SecondLook-Public/blob/main/README.zh-HK.md) |
+| [**ShiftTrace**](projects/ShiftTrace/README.zh-HK.md)<br>交更工作追蹤 | 列出每項未完成工作的負責人和限期，方便下一更跟進。 | [GitHub](https://github.com/adrianckc/ShiftTrace-Public/blob/main/README.zh-HK.md) |
 
 八個工具也可以獨立使用。示範圖中的共用儀表板設於 **ClosureLens**。
 
@@ -54,4 +54,8 @@
 
 ---
 
-面試時，我可以即場操作完整系統。這個公開作品集只提供介紹和水印示範圖。原始碼和可執行版本均不公開。分享時請保留 [@adrianckc](https://github.com/adrianckc) 署名。
+## 原始碼及授權
+
+每個 `-Public` 版本提供核心原始碼、測試、Docker 部署及中英文技術文件。原有儲存庫及提交歷史維持私人。這個作品集保留個案解說和有個人水印的示範圖。
+
+八個公開版本中的原創程式碼採用 [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)。在條款許可的範圍內，可作非商業使用、修改及分享。分享時請附上條款或網址，並保留 `NOTICE` 中的指定署名。第三方內容沿用各自的授權。商業用途請先與 [Adrian Choy（@adrianckc）](https://github.com/adrianckc) 另議。

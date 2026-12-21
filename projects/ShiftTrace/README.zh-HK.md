@@ -2,6 +2,8 @@
 
 [← 八個項目總覽](../../README.zh-HK.md) · [English](README.md) · **離線模擬，採用合成資料**
 
+[查看原始碼、測試及 Docker 部署說明](https://github.com/adrianckc/ShiftTrace-Public/blob/main/README.zh-HK.md) · [署名及授權](https://github.com/adrianckc/ShiftTrace-Public/blob/main/NOTICE)
+
 **ShiftTrace 列出每項未完成工作的負責人和限期，方便下一更跟進。**
 
 ShiftTrace 跨更追蹤未完成的工作，逐項保留負責人、限期和完成證明。即使之後某份交更紀錄漏寫一項工作，仍然可以追查它的去向。

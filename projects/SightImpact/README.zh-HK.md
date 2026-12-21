@@ -2,6 +2,8 @@
 
 [← 八個項目總覽](../../README.zh-HK.md) · [English](README.md) · **離線模擬，採用合成資料**
 
+[查看原始碼、測試及 Docker 部署說明](https://github.com/adrianckc/SightImpact-Public/blob/main/README.zh-HK.md) · [署名及授權](https://github.com/adrianckc/SightImpact-Public/blob/main/NOTICE)
+
 **SightImpact 指出提早刪除日誌可能令哪些警報無法觸發。**
 
 SightImpact 比較不同的日誌收集和保留方案，逐一檢查規則在每個受監察系統上是否仍有足夠資料。例如，一條要翻查整個月登入紀錄的規則，只剩一星期資料便無法完成整項檢查。

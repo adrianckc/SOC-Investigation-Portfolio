@@ -2,6 +2,8 @@
 
 [← 八個項目總覽](../../README.zh-HK.md) · [English](README.md) · **離線模擬，採用合成資料**
 
+[查看原始碼、測試及 Docker 部署說明](https://github.com/adrianckc/SecondLook-Public/blob/main/README.zh-HK.md) · [署名及授權](https://github.com/adrianckc/SecondLook-Public/blob/main/NOTICE)
+
 **SecondLook 測試催促結案會否改變分析員的判斷。**
 
 SecondLook 是一項給 SOC 分析員的判斷練習。分析員先根據證據作出決定，然後收到模擬提示，再用完全相同的證據判斷一次。

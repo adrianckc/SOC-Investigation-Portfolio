@@ -2,6 +2,8 @@
 
 [← All eight projects](../../README.md) · [香港繁體中文](README.zh-HK.md) · **Offline simulation with synthetic data**
 
+[Source, tests and Docker guide](https://github.com/adrianckc/MissedSignal-Public) · [License](https://github.com/adrianckc/MissedSignal-Public/blob/main/LICENSE)
+
 **MissedSignal helps analysts find out why the SIEM did not trigger an alert.**
 
 MissedSignal reconstructs what a detection rule could see each time it ran. An analyst can change the search window and compare the replay with the alerts in the original export.

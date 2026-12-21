@@ -2,6 +2,8 @@
 
 [← 八個項目總覽](../../README.zh-HK.md) · [English](README.md) · **離線模擬，採用合成資料**
 
+[查看原始碼、測試及 Docker 部署說明](https://github.com/adrianckc/MissedSignal-Public/blob/main/README.zh-HK.md) · [署名及授權](https://github.com/adrianckc/MissedSignal-Public/blob/main/NOTICE)
+
 **MissedSignal 協助分析員查明 SIEM 為何沒有發出警報。**
 
 MissedSignal 重現偵測規則每次執行時能搜到的紀錄。分析員可以改變每次搜尋涵蓋的時間，再比較重播結果和原有警報。

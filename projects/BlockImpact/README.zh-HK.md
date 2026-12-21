@@ -2,6 +2,8 @@
 
 [← 八個項目總覽](../../README.zh-HK.md) · [English](README.md) · **離線模擬，採用合成資料**
 
+[查看原始碼、測試及 Docker 部署說明](https://github.com/adrianckc/BlockImpact-Public/blob/main/README.zh-HK.md) · [署名及授權](https://github.com/adrianckc/BlockImpact-Public/blob/main/NOTICE)
+
 **BlockImpact 列出封鎖網域或 IP 地址後可能受影響的系統。**
 
 BlockImpact 讓分析員在提出封鎖網域或 IP 的申請前，先查明哪些系統曾連接該目的地，以及有沒有適用的核准例外。工具本身不會執行封鎖。

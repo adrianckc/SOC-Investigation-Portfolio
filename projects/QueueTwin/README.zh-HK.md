@@ -2,6 +2,8 @@
 
 [← 八個項目總覽](../../README.zh-HK.md) · [English](README.md) · **離線模擬，採用合成資料**
 
+[查看原始碼、測試及 Docker 部署說明](https://github.com/adrianckc/QueueTwin-Public/blob/main/README.zh-HK.md) · [署名及授權](https://github.com/adrianckc/QueueTwin-Public/blob/main/NOTICE)
+
 **QueueTwin 估算不同人手安排下，會有多少警報仍待處理。**
 
 QueueTwin 模擬警報由第一線（L1）初步分析，到轉交第二線（L2）深入覆核的過程。更組主管可分別調整兩線人手，找出工作在哪個環節積壓。

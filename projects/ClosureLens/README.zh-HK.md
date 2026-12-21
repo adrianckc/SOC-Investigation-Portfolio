@@ -2,6 +2,8 @@
 
 [← 八個項目總覽](../../README.zh-HK.md) · [English](README.md) · **離線模擬，採用合成資料**
 
+[查看原始碼、測試及 Docker 部署說明](https://github.com/adrianckc/ClosureLens-Public/blob/main/README.zh-HK.md) · [署名及授權](https://github.com/adrianckc/ClosureLens-Public/blob/main/NOTICE)
+
 **ClosureLens 檢查現有證據是否足以結案。**
 
 ClosureLens 協助覆核員逐項對照報告的說法和引用的證據。它會列出首次覆核時已有的資料，以及補交紀錄後有甚麼改變。八個工具的共用儀表板也設於 ClosureLens。

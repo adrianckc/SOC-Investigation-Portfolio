@@ -2,6 +2,8 @@
 
 [← All eight projects](../../README.md) · [香港繁體中文](README.zh-HK.md) · **Offline simulation with synthetic data**
 
+[Source, tests and Docker guide](https://github.com/adrianckc/BlockImpact-Public) · [License](https://github.com/adrianckc/BlockImpact-Public/blob/main/LICENSE)
+
 **BlockImpact shows which systems could be affected by blocking a domain or IP address.**
 
 BlockImpact helps an analyst assess a proposed domain or IP block before requesting a change. It checks who has been connecting to the destination and whether an approved exception applies. It cannot apply a block.

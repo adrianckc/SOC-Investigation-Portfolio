@@ -2,6 +2,8 @@
 
 [← All eight projects](../../README.md) · [香港繁體中文](README.zh-HK.md) · **Offline simulation with synthetic data**
 
+[Source, tests and Docker guide](https://github.com/adrianckc/SecondLook-Public) · [License](https://github.com/adrianckc/SecondLook-Public/blob/main/LICENSE)
+
 **SecondLook tests whether pressure to close a case changes an analyst’s decision.**
 
 SecondLook is a training exercise for SOC analysts. The analyst makes a decision, receives a simulated prompt and decides again with exactly the same evidence.
