@@ -2,57 +2,52 @@
 
 [English](README.md) · **香港繁體中文** · [@adrianckc](https://github.com/adrianckc)
 
-**個人項目 · 離線模擬測試**
+我為資訊保安監控中心（SOC）開發了八個工具，協助分析員追查漏報、判斷證據是否足夠結案，以及把未完成的工作交給下一更。
 
-我透過 FastAPI 把八個 Python 工具整合至 React 和 TypeScript 儀表板，以 **IBM QRadar、Microsoft Sentinel、Splunk 和 Elastic** 的模擬匯出資料測試整個調查流程。測試全程離線，沒有連接任何 SIEM。
+**個人項目 · 離線模擬**　示範只用合成資料，沒有連接任何實際運作的 SIEM。
 
-**我的 SOC 實戰經驗**　我帶領分析程式員排查 SIEM 故障及處理保安事故。我在正式環境管理過的 SIEM 只有 IBM QRadar。Elastic 方面，我只有用戶經驗。Microsoft Sentinel 和 Splunk 在這份作品集中只用於模擬測試。
+## 八個工具各自做甚麼？
 
-## 這次登入能解釋第一封郵件為何外寄嗎？
+按項目名稱可查看所需資料、分析結果、模擬個案和水印示範圖。
 
-這宗模擬個案中，財務郵箱有兩封郵件寄到外部。傳送紀錄顯示，第一封郵件早在**登入前 14 分鐘**已送達。我會繼續調查，先翻查更早的登入及工作階段紀錄。
+1. [**MissedSignal｜漏報排查**](projects/MissedSignal/README.zh-HK.md)　重播偵測規則，找出日誌有登入紀錄卻沒有警報的可能原因。
+2. [**ClosureLens｜結案證據覆核**](projects/ClosureLens/README.zh-HK.md)　逐項核對結案報告的說法，指出哪些欠缺證據、哪些與紀錄矛盾。
+3. [**ExposureLedger｜外寄電郵追查**](projects/ExposureLedger/README.zh-HK.md)　比對轉寄規則和郵件傳送紀錄，列出哪些郵件已送達外部地址。
+4. [**BlockImpact｜封鎖影響評估**](projects/BlockImpact/README.zh-HK.md)　在封鎖網域或 IP 前，找出哪些業務服務可能受影響，以及要向誰核實。
+5. [**SightImpact｜日誌保留試算**](projects/SightImpact/README.zh-HK.md)　試算縮短日誌保留期可節省多少儲存費，哪些偵測規則會因而缺少資料。
+6. [**QueueTwin｜人手與積壓試算**](projects/QueueTwin/README.zh-HK.md)　模擬不同人手安排，估算多少警報會積壓，能否在限時內處理。
+7. [**SecondLook｜結案判斷演練**](projects/SecondLook/README.zh-HK.md)　用同一批證據做兩次判斷，觀察催促結案會否改變分析員的決定。
+8. [**ShiftTrace｜交更工作追蹤**](projects/ShiftTrace/README.zh-HK.md)　把未完成的工作交給下一更，記錄接手人、限期和完成證明。
 
-以下展示由偵測規則重播到交更的過程。按工具或平台名稱，即可查看附有個人水印的示範圖。
+八個工具均可獨立使用。示範圖左上角顯示 **ClosureLens**，因為共用儀表板設於這個工具內。
 
-![財務郵箱調查流程。八個工具分工核對證據、追查外寄影響、試算資源需求，最後把五項未完成工作交給下一更。](images/workflow-zh-HK.png)
+## 同一宗個案，八個工具如何分工？
 
-## 四組模擬匯出資料顯示甚麼？
+財務部的郵箱開始自動把電郵轉寄到公司以外。分析員找到一次成功登入的紀錄。**這次登入能解釋第一封郵件為何外寄嗎？**
 
-我用 [**MissedSignal**](images/qradar-zh-HK.png) 重播四條規則的九次排程執行紀錄，把回溯期由 5 分鐘延長至 10 分鐘，並保留模擬資料中原有的警報數目。QRadar 和 Elastic 的樣本記錄同一次登入，Sentinel 的樣本記錄郵箱規則變更，Splunk 的樣本則記錄郵件轉寄。
+| 香港時間 | 模擬個案的證據 |
+| --- | --- |
+| 17:42 | 有人更改了郵箱的轉寄規則。 |
+| 17:47 | 第一封轉寄郵件已送達外部地址。 |
+| 18:01 | 帳戶成功登入。 |
 
-| 模擬匯出資料 | 重播命中次數（5 → 10 分鐘） | 已記錄警報數目 |
-|---|---:|---:|
-| [IBM QRadar](images/qradar-zh-HK.png) | 0 → 1 | 0 |
-| [Microsoft Sentinel](images/sentinel-zh-HK.png) | 0 → 1 | 0 |
-| [Splunk](images/splunk-zh-HK.png) | 2 → 2 | 2 |
-| [Elastic](images/elastic-zh-HK.png) | 1 → 2 | 0 |
+**我會繼續調查。** 第一封郵件在這次登入前 **14 分鐘** 已經送達。我會翻查更早的登入及工作階段紀錄，追查當時由誰更改轉寄規則。
 
-在這次模擬中，登入紀錄在香港時間 18:04 已可在 Elastic 樣本中搜到，在 QRadar 樣本中則要到 18:08 才搜到。因此，18:05 執行規則時，只有 Elastic 的規則能夠命中。延長回溯期後，QRadar 找回原先漏掉的事件，Elastic 則再命中同一事件。**同一次登入在 Elastic 命中兩次，已記錄警報仍是零。** 要查明原因，我會先核對警報日誌和抑制設定。
+- **還原事發經過。** MissedSignal 解釋規則為何可能漏掉這次登入。ClosureLens 核對兩份日誌，發現兩者記錄同一次登入。即使只計一次，已足以推翻「沒有成功登入」的說法。
+- **查明外寄及封鎖影響。** ExposureLedger 核對 12 封郵件，證實其中兩封已送達外部。BlockImpact 發現兩個關鍵系統也曾連接收件網域。建議封鎖前，我會先向財務部核實用途。
+- **交代未完成的工作。** ShiftTrace 記錄下一更接收了六項工作。其中一項已有完成證明，餘下五項仍須跟進。
+- **用個案改善日常運作。** SightImpact 試算日誌要保留多久，QueueTwin 試算需要多少人手，SecondLook 讓分析員練習判斷應否結案。這三項試算和練習的結果分開處理，不會當作個案證據。
 
-![Elastic 兩個回溯時段重疊，同一次登入命中兩次，已記錄警報仍然是零。](images/elastic-zh-HK.png)
+![財務郵箱調查流程圖，顯示八個工具的分工和五項尚待跟進的工作。](images/workflow-zh-HK.png)
 
-## 新證據如何改變調查方向？
+## 我如何整合和驗證工具？
 
-[**ClosureLens**](images/review-zh-HK.png) 對照原本覆核時可見的證據和其後收到的紀錄。QRadar 和 Elastic 記錄了同一次登入。即使只計一次，已足以推翻「沒有成功登入」的陳述。
+我透過 FastAPI 把八個 Python 工具接到以 React 和 TypeScript 建構的介面。我分別在八個工具開啟同一宗個案，再用各自的匯出結果重建儀表板。這宗個案重建前後的分析結果一致。系統支援中英文報告，可選用本機 AI，這次示範全程關閉 AI。
 
-> **17:42** 郵箱規則變更 → **17:47** 第一封郵件送達 → **18:01** 成功登入。以上均為香港時間。
+**四組模擬匯出資料**　[IBM QRadar](images/qradar-zh-HK.png) · [Microsoft Sentinel](images/sentinel-zh-HK.png) · [Splunk](images/splunk-zh-HK.png) · [Elastic](images/elastic-zh-HK.png) · [查看 MissedSignal 的規則重播比較](projects/MissedSignal/README.zh-HK.md)
 
-[**ExposureLedger**](images/delivery-zh-HK.png) 追查郵件去向。傳送紀錄證實兩封郵件已送達外部，但只有 M02 有另一份覆核紀錄作獨立佐證，M06 仍需跟進。單靠送達紀錄，無法判斷收件人有否閱讀郵件。
-
-[**BlockImpact**](images/impact-zh-HK.png) 把收件網域與歷史連線紀錄比對，發現兩部關鍵系統曾有 57 次獲准連線，另有一項生效中的例外安排。考慮封鎖前，我會先向財務部核實發票服務是否依賴該網域。
-
-## 哪些因素會影響決定？
-
-- [**SightImpact**](images/coverage-zh-HK.png) 試算身分驗證日誌的保留期。在相同取樣比例下，保留 7 日可覆蓋 11 組規則與資產配對中的 6 組，保留 30 日則可覆蓋全部 11 組。
-- [**QueueTwin**](images/staffing-zh-HK.png) 用兩個已記錄警報試算人手。維持一名 L1 分析員，再加一名 L2 分析員，模擬積壓由兩項減至零。
-- [**SecondLook**](images/practice-zh-HK.png) 保持證據不變，加入因工作繁忙而提早結案的建議。這次演練前後都選擇「繼續調查」。練習答案與個案證據分開處理。
-
-## 下一更要跟進甚麼？
-
-[**ShiftTrace**](images/handover-zh-HK.png) 記錄 Gold 更組確認接收六項工作。補回傳送證明後，完成了一項郵件跟進。**餘下五項工作，包括四項未通過的結案檢查，以及一項服務負責人核對工作。** Gold 更組仍須查證餘下的證據，並確認對業務的影響。
+**我的 SOC 實戰經驗**　我在正式環境管理過的 SIEM 只有 IBM QRadar。我帶領分析程式員排查 SIEM 故障及處理資訊保安事故。Elastic 方面，我只有用戶經驗。Microsoft Sentinel 和 Splunk 在這份作品集中只用於模擬測試。
 
 ---
 
-**驗證範圍**　我分別在八個獨立工具開啟這宗合成個案的輸入資料，再用匯出結果重建 Dashboard。重建前後的分析結果一致。演練全程沒有連接正式 SIEM，亦沒有啟用 AI。系統支援中英文報告，可按需要選用本機 AI。
-
-**面試展示**　我可以即場操作完整系統。此作品集只提供介紹和水印圖片，原始碼和可執行版本均不公開。分享作品集時，請保留 [@adrianckc](https://github.com/adrianckc) 署名。
+面試時，我可以即場操作完整系統。這個公開作品集只提供介紹和水印示範圖。原始碼和可執行版本均不公開。分享時請保留 [@adrianckc](https://github.com/adrianckc) 署名。

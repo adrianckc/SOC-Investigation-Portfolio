@@ -1,0 +1,22 @@
+# BlockImpact · Business impact of a proposed block
+
+[← All eight projects](../../README.md) · [香港繁體中文](README.zh-HK.md) · **Offline simulation with synthetic data**
+
+**A suspicious email went to this domain. What else would stop working if we blocked it?**
+
+BlockImpact helps an analyst assess a proposed domain or IP block before requesting a change. It checks who has been connecting to the destination and whether an approved exception applies. It cannot apply a block.
+
+- **Input** · A proposed destination, historical connection records, system criticality, service owners and exceptions with expiry dates.
+- **Output** · A list of potentially affected systems, their past connections and the owners and exceptions to check.
+
+## Two critical systems also used the domain
+
+[ExposureLedger](../ExposureLedger/README.md) identified the destination of the forwarded mail. The connection history shows **57 permitted connections from two critical systems** to that same domain, with **one active exception**.
+
+Those records establish past use. They cannot tell us whether blocking the domain today would interrupt invoicing or whether the destination is safe.
+
+**My decision** · Ask Finance to verify the invoicing dependency and confirm the scope and expiry of the exception. Record the service-owner check in [ShiftTrace](../ShiftTrace/README.md) before making a recommendation.
+
+![BlockImpact lists the systems that contacted the destination and the exception to review.](../../images/impact-en.png)
+
+[Next → SightImpact](../SightImpact/README.md) · [Back to the portfolio](../../README.md) · [@adrianckc](https://github.com/adrianckc)
