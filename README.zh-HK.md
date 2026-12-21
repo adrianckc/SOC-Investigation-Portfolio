@@ -2,24 +2,28 @@
 
 [English](README.md) · **香港繁體中文** · [@adrianckc](https://github.com/adrianckc)
 
-我為資訊保安監控中心（SOC）開發了八個工具，協助分析員追查漏報、判斷證據是否足夠結案，以及把未完成的工作交給下一更。
+我開發了八個 Python 工具，讓資訊保安監控中心（SOC）的分析員在同一個儀表板調查警報，並把未完成的工作交給下一更。
 
-**個人項目 · 離線模擬**　示範只用合成資料，沒有連接任何實際運作的 SIEM。
+**離線模擬**　IBM QRadar · Microsoft Sentinel · Splunk · Elastic
+
+四個平台的測試都只用模擬資料，沒有連接實際運作的 SIEM。
 
 ## 八個工具各自做甚麼？
 
-按項目名稱可查看所需資料、分析結果、模擬個案和水印示範圖。
+按工具名稱即可查看中文示範和個案截圖。
 
-1. [**MissedSignal｜漏報排查**](projects/MissedSignal/README.zh-HK.md)　重播偵測規則，找出日誌有登入紀錄卻沒有警報的可能原因。
-2. [**ClosureLens｜結案證據覆核**](projects/ClosureLens/README.zh-HK.md)　逐項核對結案報告的說法，指出哪些欠缺證據、哪些與紀錄矛盾。
-3. [**ExposureLedger｜外寄電郵追查**](projects/ExposureLedger/README.zh-HK.md)　比對轉寄規則和郵件傳送紀錄，列出哪些郵件已送達外部地址。
-4. [**BlockImpact｜封鎖影響評估**](projects/BlockImpact/README.zh-HK.md)　在封鎖網域或 IP 前，找出哪些業務服務可能受影響，以及要向誰核實。
-5. [**SightImpact｜日誌保留試算**](projects/SightImpact/README.zh-HK.md)　試算縮短日誌保留期可節省多少儲存費，哪些偵測規則會因而缺少資料。
-6. [**QueueTwin｜人手與積壓試算**](projects/QueueTwin/README.zh-HK.md)　模擬不同人手安排，估算多少警報會積壓，能否在限時內處理。
-7. [**SecondLook｜結案判斷演練**](projects/SecondLook/README.zh-HK.md)　用同一批證據做兩次判斷，觀察催促結案會否改變分析員的決定。
-8. [**ShiftTrace｜交更工作追蹤**](projects/ShiftTrace/README.zh-HK.md)　把未完成的工作交給下一更，記錄接手人、限期和完成證明。
+| 工具 | 解決甚麼問題？ |
+| --- | --- |
+| [**MissedSignal**](projects/MissedSignal/README.zh-HK.md)<br>漏報排查 | 協助分析員查明 SIEM 為何沒有發出警報。 |
+| [**ClosureLens**](projects/ClosureLens/README.zh-HK.md)<br>結案證據覆核 | 檢查現有證據是否足以結案。 |
+| [**ExposureLedger**](projects/ExposureLedger/README.zh-HK.md)<br>外寄電郵追查 | 追查哪些電郵已送達外部地址。 |
+| [**BlockImpact**](projects/BlockImpact/README.zh-HK.md)<br>封鎖影響評估 | 列出封鎖網域或 IP 地址後可能受影響的系統。 |
+| [**SightImpact**](projects/SightImpact/README.zh-HK.md)<br>日誌保留試算 | 指出提早刪除日誌可能令哪些警報無法觸發。 |
+| [**QueueTwin**](projects/QueueTwin/README.zh-HK.md)<br>人手與積壓試算 | 估算不同人手安排下，會有多少警報仍待處理。 |
+| [**SecondLook**](projects/SecondLook/README.zh-HK.md)<br>結案判斷演練 | 測試催促結案會否改變分析員的判斷。 |
+| [**ShiftTrace**](projects/ShiftTrace/README.zh-HK.md)<br>交更工作追蹤 | 列出每項未完成工作的負責人和限期，方便下一更跟進。 |
 
-八個工具均可獨立使用。示範圖左上角顯示 **ClosureLens**，因為共用儀表板設於這個工具內。
+八個工具也可以獨立使用。示範圖中的共用儀表板設於 **ClosureLens**。
 
 ## 同一宗個案，八個工具如何分工？
 

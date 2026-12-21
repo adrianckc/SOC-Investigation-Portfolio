@@ -2,7 +2,7 @@
 
 [← All eight projects](../../README.md) · [香港繁體中文](README.zh-HK.md) · **Offline simulation with synthetic data**
 
-**Would you close the case sooner if a colleague said the queue was getting too long?**
+**SecondLook tests whether pressure to close a case changes an analyst’s decision.**
 
 SecondLook is a training exercise for SOC analysts. The analyst makes a decision, receives a simulated prompt and decides again with exactly the same evidence.
 

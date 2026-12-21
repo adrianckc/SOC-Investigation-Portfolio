@@ -2,7 +2,7 @@
 
 [← All eight projects](../../README.md) · [香港繁體中文](README.zh-HK.md) · **Offline simulation with synthetic data**
 
-**How much can we save on log storage before a detection rule loses the history it needs?**
+**SightImpact shows which alerts could be missed if logs are deleted sooner.**
 
 SightImpact lets a team compare log collection and retention options. It checks whether each rule still has the data it needs for each system it monitors. For example, a rule that needs a month of sign-ins cannot run its full check with a week of history.
 

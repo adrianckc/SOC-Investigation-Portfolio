@@ -2,7 +2,7 @@
 
 [← All eight projects](../../README.md) · [香港繁體中文](README.zh-HK.md) · **Offline simulation with synthetic data**
 
-**The report says there were no successful sign-ins. Does the evidence support closing the case?**
+**ClosureLens checks whether there is enough evidence to close a case.**
 
 ClosureLens helps a reviewer check each claim against the records it cites. It shows what was available at the original review and what changed when more evidence arrived. It also hosts the dashboard that brings the eight tools together.
 

@@ -2,24 +2,28 @@
 
 **English** · [香港繁體中文](README.zh-HK.md) · [@adrianckc](https://github.com/adrianckc)
 
-I built eight tools for security operations centre (SOC) teams. An analyst can investigate a missing alert, check the evidence for closing a case and hand unfinished work to the next shift.
+I built eight Python tools to help security operations centre (SOC) analysts investigate alerts and hand over open cases. The tools share one dashboard.
 
-**Personal project · Offline simulation** using synthetic data. No live SIEM connection.
+**Offline simulation** · IBM QRadar · Microsoft Sentinel · Splunk · Elastic
+
+I tested the tools with simulated data only. No live SIEM was connected.
 
 ## What does each tool do?
 
-Select a tool for an example and screenshot. Each Chinese title opens the guide in Traditional Chinese.
+Select a tool name for an example or its Chinese title for the Traditional Chinese guide.
 
-1. [**MissedSignal**](projects/MissedSignal/README.md) · [漏報排查](projects/MissedSignal/README.zh-HK.md) — Replay a rule to see why it missed a sign-in or counted it twice.
-2. [**ClosureLens**](projects/ClosureLens/README.md) · [結案證據覆核](projects/ClosureLens/README.zh-HK.md) — Flag claims in a case report that lack evidence or conflict with the logs.
-3. [**ExposureLedger**](projects/ExposureLedger/README.md) · [外寄電郵追查](projects/ExposureLedger/README.zh-HK.md) — Identify which forwarded emails reached an external address.
-4. [**BlockImpact**](projects/BlockImpact/README.md) · [封鎖影響評估](projects/BlockImpact/README.zh-HK.md) — Find the services a proposed domain or IP block could disrupt.
-5. [**SightImpact**](projects/SightImpact/README.md) · [日誌保留試算](projects/SightImpact/README.zh-HK.md) — Weigh storage savings against the detections that need older logs.
-6. [**QueueTwin**](projects/QueueTwin/README.md) · [人手與積壓試算](projects/QueueTwin/README.zh-HK.md) — Test staffing options and count alerts still waiting at shift end.
-7. [**SecondLook**](projects/SecondLook/README.md) · [結案判斷演練](projects/SecondLook/README.zh-HK.md) — Practise a closure decision with and without pressure to clear the queue.
-8. [**ShiftTrace**](projects/ShiftTrace/README.md) · [交更工作追蹤](projects/ShiftTrace/README.zh-HK.md) — Track unfinished tasks, owners, deadlines and proof of completion.
+| Tool | How it helps |
+| --- | --- |
+| [**MissedSignal**](projects/MissedSignal/README.md)<br>[漏報排查](projects/MissedSignal/README.zh-HK.md) | Helps analysts find out why the SIEM did not trigger an alert. |
+| [**ClosureLens**](projects/ClosureLens/README.md)<br>[結案證據覆核](projects/ClosureLens/README.zh-HK.md) | Checks whether there is enough evidence to close a case. |
+| [**ExposureLedger**](projects/ExposureLedger/README.md)<br>[外寄電郵追查](projects/ExposureLedger/README.zh-HK.md) | Traces emails to confirm which ones reached an external address. |
+| [**BlockImpact**](projects/BlockImpact/README.md)<br>[封鎖影響評估](projects/BlockImpact/README.zh-HK.md) | Shows which systems could be affected by blocking a domain or IP address. |
+| [**SightImpact**](projects/SightImpact/README.md)<br>[日誌保留試算](projects/SightImpact/README.zh-HK.md) | Shows which alerts could be missed if logs are deleted sooner. |
+| [**QueueTwin**](projects/QueueTwin/README.md)<br>[人手與積壓試算](projects/QueueTwin/README.zh-HK.md) | Estimates how team size affects the number of alerts waiting for review. |
+| [**SecondLook**](projects/SecondLook/README.md)<br>[結案判斷演練](projects/SecondLook/README.zh-HK.md) | Tests whether pressure to close a case changes an analyst’s decision. |
+| [**ShiftTrace**](projects/ShiftTrace/README.md)<br>[交更工作追蹤](projects/ShiftTrace/README.zh-HK.md) | Shows the next shift who owns each open task and when it is due. |
 
-Each tool works independently. The screenshots show the shared dashboard hosted by **ClosureLens**.
+Each tool also works on its own. **ClosureLens** hosts the shared dashboard shown in the screenshots.
 
 ## One case, eight different jobs
 

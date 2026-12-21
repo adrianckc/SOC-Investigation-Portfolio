@@ -2,7 +2,7 @@
 
 [← All eight projects](../../README.md) · [香港繁體中文](README.zh-HK.md) · **Offline simulation with synthetic data**
 
-**The next shift accepted the handover. Which checks have actually been completed?**
+**ShiftTrace shows the next shift who owns each open task and when it is due.**
 
 ShiftTrace follows outstanding work across shifts. It keeps a record of the owner, deadline and supporting evidence for each task, so an item left out of a later handover can still be found.
 
