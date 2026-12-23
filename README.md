@@ -6,16 +6,31 @@ I built eight Python tools to help security operations centre (SOC) analysts inv
 
 **Offline simulation** · IBM QRadar · Microsoft Sentinel · Splunk · Elastic
 
-I tested the tools with simulated data only. No live SIEM was connected.
+All four sets of records are synthetic. No live SIEM was connected.
+
+## ClosureLens v2.0 · Interactive Investigation Graph
+
+**Four records, three events.** In this finance mailbox case, Sentinel recorded a forwarding rule and Splunk recorded a delivery. QRadar and Elastic both recorded the **same sign-in**. The graph lets a reviewer follow that sign-in back to both records without counting it twice.
+
+<a href="images/graph-evidence-en.png">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/adrianckc/SOC-Investigation-Portfolio/main/images/graph-evidence-en-mobile.png">
+    <img src="images/graph-evidence-en.png" alt="ClosureLens v2.0 evidence view. The QRadar and Elastic lines meet at one sign-in at 10:01 UTC, 14 minutes after the 09:47 delivery.">
+  </picture>
+</a>
+
+Switch from **Evidence** to **Tools** in the local dashboard to open any of the eight tools. For example, follow a delivered message from ExposureLedger to BlockImpact to see which services might be affected by blocking its destination.
+
+[Follow the case](projects/ClosureLens/README.md) · [View all eight tools on the graph](images/graph-tools-en.png) · [Run the 90-second demo locally](https://github.com/adrianckc/ClosureLens-Public/blob/main/INVESTIGATION_GRAPH.md)
 
 ## What does each tool do?
 
-Select a tool for a worked example, or GitHub for its code, tests and Docker setup. To try all eight in one case, start [ClosureLens](https://github.com/adrianckc/ClosureLens-Public) and open `/workflow/interview`. Local AI is off by default.
+Select a tool for a worked example, or GitHub for its code, tests and Docker setup. [ClosureLens](https://github.com/adrianckc/ClosureLens-Public) hosts the dashboard and a guided interview at `/workflow/interview`. Local AI is off by default.
 
 | Tool | How it helps | Source & tests |
 | --- | --- | --- |
 | [**MissedSignal**](projects/MissedSignal/README.md)<br>[漏報排查](projects/MissedSignal/README.zh-HK.md) | Helps analysts find out why the SIEM did not trigger an alert. | [GitHub](https://github.com/adrianckc/MissedSignal-Public) |
-| [**ClosureLens**](projects/ClosureLens/README.md)<br>[結案證據覆核](projects/ClosureLens/README.zh-HK.md) | Checks whether there is enough evidence to close a case. | [GitHub](https://github.com/adrianckc/ClosureLens-Public) |
+| [**ClosureLens v2.0**](projects/ClosureLens/README.md)<br>[結案證據覆核](projects/ClosureLens/README.zh-HK.md) | Links each finding to its evidence so a reviewer can decide whether to close the case. | [GitHub](https://github.com/adrianckc/ClosureLens-Public) |
 | [**ExposureLedger**](projects/ExposureLedger/README.md)<br>[外寄電郵追查](projects/ExposureLedger/README.zh-HK.md) | Traces emails to confirm which ones reached an external address. | [GitHub](https://github.com/adrianckc/ExposureLedger-Public) |
 | [**BlockImpact**](projects/BlockImpact/README.md)<br>[封鎖影響評估](projects/BlockImpact/README.zh-HK.md) | Shows which systems could be affected by blocking a domain or IP address. | [GitHub](https://github.com/adrianckc/BlockImpact-Public) |
 | [**SightImpact**](projects/SightImpact/README.md)<br>[日誌保留試算](projects/SightImpact/README.zh-HK.md) | Shows which alerts could be missed if logs are deleted sooner. | [GitHub](https://github.com/adrianckc/SightImpact-Public) |
@@ -23,7 +38,7 @@ Select a tool for a worked example, or GitHub for its code, tests and Docker set
 | [**SecondLook**](projects/SecondLook/README.md)<br>[結案判斷演練](projects/SecondLook/README.zh-HK.md) | Tests whether pressure to close a case changes an analyst’s decision. | [GitHub](https://github.com/adrianckc/SecondLook-Public) |
 | [**ShiftTrace**](projects/ShiftTrace/README.md)<br>[交更工作追蹤](projects/ShiftTrace/README.zh-HK.md) | Shows the next shift who owns each open task and when it is due. | [GitHub](https://github.com/adrianckc/ShiftTrace-Public) |
 
-Each tool also works on its own. **ClosureLens** hosts the shared dashboard shown in the screenshots.
+Each tool also works on its own.
 
 ## One case, eight different jobs
 
@@ -39,7 +54,7 @@ A finance mailbox started forwarding email outside the company. The analyst foun
 
 - **Investigate the timeline.** MissedSignal shows why a search could miss the sign-in. ClosureLens finds that the sign-in contradicts the claim that nobody signed in successfully. Two logs describe the same event.
 - **Check the impact.** ExposureLedger confirms two deliveries out of 12 messages reviewed. BlockImpact finds that two critical systems also contacted the destination domain. I would check with Finance before proposing a block.
-- **Hand over the work.** ShiftTrace records six tasks accepted by the next shift. One has proof of completion. Five still need attention.
+- **Hand over the work.** The graph shows the case before handover. Later in the walkthrough, the next shift accepts six tasks in ShiftTrace. One has proof of completion. Five still need attention.
 - **Learn from the case.** SightImpact tests how long to keep logs, QueueTwin tests staffing, and SecondLook lets an analyst practise the closure decision. These exercises stay separate from the evidence.
 
 ![Finance mailbox workflow showing how the eight tools fit together and why five tasks remain open.](images/workflow-en.png)

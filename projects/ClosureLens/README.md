@@ -1,25 +1,53 @@
-# ClosureLens · Case closure review
+# ClosureLens v2.0
 
-[← All eight projects](../../README.md) · [香港繁體中文](README.zh-HK.md) · **Offline simulation with synthetic data**
+[← All eight projects](../../README.md) · [香港繁體中文](README.zh-HK.md)
 
 [Source, tests and Docker guide](https://github.com/adrianckc/ClosureLens-Public) · [License](https://github.com/adrianckc/ClosureLens-Public/blob/main/LICENSE)
 
 **ClosureLens checks whether there is enough evidence to close a case.**
 
-ClosureLens helps a reviewer check each claim against the records it cites. It shows what was available at the original review and what changed when more evidence arrived. It also hosts the dashboard that brings the eight tools together.
+The dashboard brings eight SOC tools together. A reviewer can trace a finding back to its sources, check what was available at the first review and see what changed when more evidence arrived.
 
-- **Input** · The proposed findings, the supporting records, the periods those records cover and the review times.
-- **Output** · A list of supported claims, contradictions and gaps, with the evidence behind each finding and the checks still outstanding.
+**Four-platform offline simulation** · IBM QRadar · Microsoft Sentinel · Splunk · Elastic<br>
+LAB-008 uses synthetic exports only. No live SIEM or AI model is required.
 
-## Two log entries, one sign-in
+## Interactive Investigation Graph
 
-In the finance mailbox case, the IBM QRadar and Elastic samples describe the **same successful sign-in at 10:01 UTC**. Counting that event once is enough to contradict the claim of zero successful sign-ins.
+**Could the sign-in explain the forwarded email?** The draft closure report for this finance mailbox says there were no successful sign-ins. Use the graph to check that claim.
 
-The timeline raises a second question. The first confirmed delivery was at 09:47, so the 10:01 sign-in cannot explain it. Gaps in the records also leave earlier activity unresolved.
+<a href="../../images/graph-evidence-en.png">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/adrianckc/SOC-Investigation-Portfolio/main/images/graph-evidence-en-mobile.png">
+    <img src="../../images/graph-evidence-en.png" alt="Evidence view of LAB-008 in UTC. QRadar E2 and Elastic E3 both point to AR-11, one successful sign-in.">
+  </picture>
+</a>
 
-**My decision** · Keep the case open. Request earlier session records, check who changed the forwarding rule and review the claim again. The reviewer makes the closure decision.
+1. Select **Sign-in** under **Evidence**. QRadar E2 and Elastic E3 both describe event `AR-11` at **10:01 UTC**. One observed sign-in is enough to contradict the claim. Open [MissedSignal](../MissedSignal/README.md) to inspect the rule replay.
+2. Compare **Delivery** with **Sign-in**. Sentinel recorded the forwarding rule at 09:42 and Splunk recorded delivery at 09:47. The message arrived **14 minutes before** the sign-in. The sequence alone cannot identify who changed the rule.
+3. Select **Destination**. [ExposureLedger](../ExposureLedger/README.md) confirms two external deliveries. Only one has a matching independent record. Message `M06` still needs corroboration.
 
-[ExposureLedger](../ExposureLedger/README.md) checks which emails reached the destination. [ShiftTrace](../ShiftTrace/README.md) carries open checks to the next shift. To practise the decision under pressure, use [SecondLook](../SecondLook/README.md).
+**My decision** · Keep the case open. I would request earlier session records, check who changed the forwarding rule and ask the mail team to verify `M06`.
+
+## Follow the case across eight tools
+
+Switch to **Tools** and select **ExposureLedger**. Follow the shared domain to [BlockImpact](../BlockImpact/README.md). Two critical systems had contacted that domain, so I would check with their owners before proposing a block.
+
+<a href="../../images/graph-tools-en.png">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/adrianckc/SOC-Investigation-Portfolio/main/images/graph-tools-en-mobile.png">
+    <img src="../../images/graph-tools-en.png" alt="Tools view before handover. ExposureLedger connects to ClosureLens through a matching trace and to BlockImpact through the destination domain.">
+  </picture>
+</a>
+
+The graph starts **before handover**. [ShiftTrace](../ShiftTrace/README.md) records the follow-up tasks when the next shift takes over. [SightImpact](../SightImpact/README.md) models log retention, [QueueTwin](../QueueTwin/README.md) models staffing and [SecondLook](../SecondLook/README.md) lets analysts practise the decision. These simulations and exercises stay separate from case evidence.
+
+## Try it locally
+
+The screenshots are previews. [Start ClosureLens](https://github.com/adrianckc/ClosureLens-Public#readme), open `/workflow?case=05-soc&tab=graph` and choose **Evidence** or **Tools**. The **Graph** link in the local interview demo opens a fresh LAB-008 case. Local AI is off by default.
+
+[90-second walkthrough](https://github.com/adrianckc/ClosureLens-Public/blob/main/INVESTIGATION_GRAPH.md) · [Masked report in English](https://github.com/adrianckc/ClosureLens-Public/blob/main/samples/workflow/eight-en.pdf) · [繁中報告](https://github.com/adrianckc/ClosureLens-Public/blob/main/samples/workflow/eight-zh-HK.pdf)
+
+### Compare the two review times
 
 ![ClosureLens checks the claim of zero successful sign-ins against records available at two review times.](../../images/review-en.png)
 

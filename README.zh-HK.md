@@ -6,16 +6,31 @@
 
 **離線模擬**　IBM QRadar · Microsoft Sentinel · Splunk · Elastic
 
-四個平台的測試都只用模擬資料，沒有連接實際運作的 SIEM。
+四組匯出紀錄均為合成資料，沒有連接實際運作的 SIEM。
+
+## ClosureLens v2.0 · 互動關聯圖
+
+**四份紀錄，三個事件。** 在這宗財務郵箱個案中，Sentinel 記錄了轉寄規則，Splunk 記錄了郵件送達。QRadar 和 Elastic 則記錄了 **同一次登入**。在互動調查關聯圖（Interactive Investigation Graph）選取「成功登入」，就能核對兩份紀錄，避免重複計算。
+
+<a href="images/graph-evidence-zh-HK.png">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/adrianckc/SOC-Investigation-Portfolio/main/images/graph-evidence-zh-HK-mobile.png">
+    <img src="images/graph-evidence-zh-HK.png" alt="ClosureLens v2.0 證據圖。QRadar 和 Elastic 兩條線都指向香港時間 18:01 的同一次登入，比 17:47 的郵件送達時間遲 14 分鐘。">
+  </picture>
+</a>
+
+在本機儀表板由「證據」切換到「工具」，便可開啟八個工具。例如先用 ExposureLedger 核實郵件已送達，再到 BlockImpact 查看封鎖收件網域可能影響哪些服務。
+
+[跟進這宗個案](projects/ClosureLens/README.zh-HK.md) · [查看八個工具的關聯圖](images/graph-tools-zh-HK.png) · [在本機試用 90 秒示範](https://github.com/adrianckc/ClosureLens-Public/blob/main/INVESTIGATION_GRAPH.md)
 
 ## 八個工具各自做甚麼？
 
-按工具名稱查看個案和截圖，或按 GitHub 閱讀原始碼、測試及 Docker 部署說明。要一次示範八個工具，只需啟動 [ClosureLens 公開版](https://github.com/adrianckc/ClosureLens-Public/blob/main/README.zh-HK.md)，打開 `/workflow/interview`。本機 AI 預設關閉。
+按工具名稱查看個案和截圖，或按 GitHub 閱讀原始碼、測試及 Docker 部署說明。[ClosureLens 公開版](https://github.com/adrianckc/ClosureLens-Public/blob/main/README.zh-HK.md) 提供統一儀表板及面試導覽 `/workflow/interview`。本機 AI 預設關閉。
 
 | 工具 | 解決甚麼問題？ | 原始碼與測試 |
 | --- | --- | --- |
 | [**MissedSignal**](projects/MissedSignal/README.zh-HK.md)<br>漏報排查 | 協助分析員查明 SIEM 為何沒有發出警報。 | [GitHub](https://github.com/adrianckc/MissedSignal-Public/blob/main/README.zh-HK.md) |
-| [**ClosureLens**](projects/ClosureLens/README.zh-HK.md)<br>結案證據覆核 | 檢查現有證據是否足以結案。 | [GitHub](https://github.com/adrianckc/ClosureLens-Public/blob/main/README.zh-HK.md) |
+| [**ClosureLens v2.0**](projects/ClosureLens/README.zh-HK.md)<br>結案證據覆核 | 把每項調查結論連到相關證據，讓覆核員判斷能否結案。 | [GitHub](https://github.com/adrianckc/ClosureLens-Public/blob/main/README.zh-HK.md) |
 | [**ExposureLedger**](projects/ExposureLedger/README.zh-HK.md)<br>外寄電郵追查 | 追查哪些電郵已送達外部地址。 | [GitHub](https://github.com/adrianckc/ExposureLedger-Public/blob/main/README.zh-HK.md) |
 | [**BlockImpact**](projects/BlockImpact/README.zh-HK.md)<br>封鎖影響評估 | 列出封鎖網域或 IP 地址後可能受影響的系統。 | [GitHub](https://github.com/adrianckc/BlockImpact-Public/blob/main/README.zh-HK.md) |
 | [**SightImpact**](projects/SightImpact/README.zh-HK.md)<br>日誌保留試算 | 指出提早刪除日誌可能令哪些警報無法觸發。 | [GitHub](https://github.com/adrianckc/SightImpact-Public/blob/main/README.zh-HK.md) |
@@ -23,7 +38,7 @@
 | [**SecondLook**](projects/SecondLook/README.zh-HK.md)<br>結案判斷演練 | 測試催促結案會否改變分析員的判斷。 | [GitHub](https://github.com/adrianckc/SecondLook-Public/blob/main/README.zh-HK.md) |
 | [**ShiftTrace**](projects/ShiftTrace/README.zh-HK.md)<br>交更工作追蹤 | 列出每項未完成工作的負責人和限期，方便下一更跟進。 | [GitHub](https://github.com/adrianckc/ShiftTrace-Public/blob/main/README.zh-HK.md) |
 
-八個工具也可以獨立使用。示範圖中的共用儀表板設於 **ClosureLens**。
+八個工具也可以獨立使用。
 
 ## 同一宗個案，八個工具如何分工？
 
@@ -39,7 +54,7 @@
 
 - **還原事發經過。** MissedSignal 解釋規則為何可能漏掉這次登入。ClosureLens 核對兩份日誌，發現兩者記錄同一次登入。即使只計一次，已足以推翻「沒有成功登入」的說法。
 - **查明外寄及封鎖影響。** ExposureLedger 核對 12 封郵件，證實其中兩封已送達外部。BlockImpact 發現兩個關鍵系統也曾連接收件網域。建議封鎖前，我會先向財務部核實用途。
-- **交代未完成的工作。** ShiftTrace 記錄下一更接收了六項工作。其中一項已有完成證明，餘下五項仍須跟進。
+- **交代未完成的工作。** 關聯圖顯示交更前的狀態。示範進入交更階段後，下一更在 ShiftTrace 接收了六項工作。其中一項已有完成證明，餘下五項仍須跟進。
 - **用個案改善日常運作。** SightImpact 試算日誌要保留多久，QueueTwin 試算需要多少人手，SecondLook 讓分析員練習判斷應否結案。這三項試算和練習的結果分開處理，不會當作個案證據。
 
 ![財務郵箱調查流程圖，顯示八個工具的分工和五項尚待跟進的工作。](images/workflow-zh-HK.png)
