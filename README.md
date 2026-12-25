@@ -8,20 +8,28 @@ I built eight Python tools to help security operations centre (SOC) analysts inv
 
 All four sets of records are synthetic. No live SIEM was connected.
 
-## ClosureLens v2.0 · Interactive Investigation Graph
+## ClosureLens v2.1.0 Stable
+
+**Can the evidence support closing the case?** ClosureLens shows which claims still hold when new records arrive, what is missing and what a reviewer needs to check next. The reviewer makes the final decision.
+
+[**Download the source ZIP**](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.1.0/ClosureLens-2.1.0-source.zip) · [SHA-256](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.1.0/SHA256SUMS.txt) · [Release notes](https://github.com/adrianckc/ClosureLens-Public/releases/tag/v2.1.0) · [Windows and Linux setup](https://github.com/adrianckc/ClosureLens-Public/blob/v2.1.0/README.md)
+
+**Release checks · 25 December 2026** — The same [146 ClosureLens tests](https://github.com/adrianckc/ClosureLens-Public/actions/runs/51705598828) passed on Windows and Linux. [CodeQL](https://github.com/adrianckc/ClosureLens-Public/actions/runs/51705191290) and Gitleaks reported no findings. Neither pip-audit nor npm audit reported known vulnerabilities in the dependencies checked.
+
+### Interactive Investigation Graph
 
 **Four records, three events.** In this finance mailbox case, Sentinel recorded a forwarding rule and Splunk recorded a delivery. QRadar and Elastic both recorded the **same sign-in**. The graph lets a reviewer follow that sign-in back to both records without counting it twice.
 
 <a href="images/graph-evidence-en.png">
   <picture>
     <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/adrianckc/SOC-Investigation-Portfolio/main/images/graph-evidence-en-mobile.png">
-    <img src="images/graph-evidence-en.png" alt="ClosureLens v2.0 evidence view. The QRadar and Elastic lines meet at one sign-in at 10:01 UTC, 14 minutes after the 09:47 delivery.">
+    <img src="images/graph-evidence-en.png" alt="ClosureLens evidence view (v2.0 preview). The QRadar and Elastic lines meet at one sign-in at 10:01 UTC, 14 minutes after the 09:47 delivery.">
   </picture>
 </a>
 
 Switch from **Evidence** to **Tools** in the local dashboard to open any of the eight tools. For example, follow a delivered message from ExposureLedger to BlockImpact to see which services might be affected by blocking its destination.
 
-[Follow the case](projects/ClosureLens/README.md) · [View all eight tools on the graph](images/graph-tools-en.png) · [Run the 90-second demo locally](https://github.com/adrianckc/ClosureLens-Public/blob/main/INVESTIGATION_GRAPH.md)
+[Follow the case](projects/ClosureLens/README.md) · [View all eight tools on the graph](images/graph-tools-en.png) · [Run the 90-second demo locally](https://github.com/adrianckc/ClosureLens-Public/blob/v2.1.0/INVESTIGATION_GRAPH.md)
 
 ## What does each tool do?
 
@@ -30,7 +38,7 @@ Select a tool for a worked example, or GitHub for its code, tests and Docker set
 | Tool | How it helps | Source & tests |
 | --- | --- | --- |
 | [**MissedSignal**](projects/MissedSignal/README.md)<br>[漏報排查](projects/MissedSignal/README.zh-HK.md) | Helps analysts find out why the SIEM did not trigger an alert. | [GitHub](https://github.com/adrianckc/MissedSignal-Public) |
-| [**ClosureLens v2.0**](projects/ClosureLens/README.md)<br>[結案證據覆核](projects/ClosureLens/README.zh-HK.md) | Links each finding to its evidence so a reviewer can decide whether to close the case. | [GitHub](https://github.com/adrianckc/ClosureLens-Public) |
+| [**ClosureLens v2.1.0**](projects/ClosureLens/README.md)<br>[結案證據覆核](projects/ClosureLens/README.zh-HK.md) | Links each finding to its evidence so a reviewer can decide whether to close the case. | [GitHub](https://github.com/adrianckc/ClosureLens-Public) |
 | [**ExposureLedger**](projects/ExposureLedger/README.md)<br>[外寄電郵追查](projects/ExposureLedger/README.zh-HK.md) | Traces emails to confirm which ones reached an external address. | [GitHub](https://github.com/adrianckc/ExposureLedger-Public) |
 | [**BlockImpact**](projects/BlockImpact/README.md)<br>[封鎖影響評估](projects/BlockImpact/README.zh-HK.md) | Shows which systems could be affected by blocking a domain or IP address. | [GitHub](https://github.com/adrianckc/BlockImpact-Public) |
 | [**SightImpact**](projects/SightImpact/README.md)<br>[日誌保留試算](projects/SightImpact/README.zh-HK.md) | Shows which alerts could be missed if logs are deleted sooner. | [GitHub](https://github.com/adrianckc/SightImpact-Public) |

@@ -1,15 +1,23 @@
-# ClosureLens v2.0
+# ClosureLens v2.1.0 Stable
 
 [← All eight projects](../../README.md) · [香港繁體中文](README.zh-HK.md)
 
-[Source, tests and Docker guide](https://github.com/adrianckc/ClosureLens-Public) · [License](https://github.com/adrianckc/ClosureLens-Public/blob/main/LICENSE)
+[**Download the source ZIP**](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.1.0/ClosureLens-2.1.0-source.zip) · [SHA-256](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.1.0/SHA256SUMS.txt) · [Release notes](https://github.com/adrianckc/ClosureLens-Public/releases/tag/v2.1.0) · [Source, tests and Docker guide](https://github.com/adrianckc/ClosureLens-Public) · [License](https://github.com/adrianckc/ClosureLens-Public/blob/v2.1.0/LICENSE)
 
 **ClosureLens checks whether there is enough evidence to close a case.**
 
 The dashboard brings eight SOC tools together. A reviewer can trace a finding back to its sources, check what was available at the first review and see what changed when more evidence arrived.
 
 **Four-platform offline simulation** · IBM QRadar · Microsoft Sentinel · Splunk · Elastic<br>
-LAB-008 uses synthetic exports only. No live SIEM or AI model is required.
+Both examples use synthetic data. No live SIEM or AI model is required.
+
+## What changed after the first review?
+
+In [Late evidence](https://github.com/adrianckc/ClosureLens-Public/blob/v2.1.0/examples/01%20Late%20evidence.json), a sign-in at 10:01 UTC reached the analyst at 10:08, after the first review. Receipt `E2` links to event `EV-01`. The claim of zero successful sign-ins now fails. The count of denied MFA requests stays at zero.
+
+After [setup](https://github.com/adrianckc/ClosureLens-Public/blob/v2.1.0/README.md), run `python app.py "examples/01 Late evidence.json"` from the extracted folder with the virtual environment active. Expect **1 supported claim, 1 changed claim and 2 blockers**. The review stays pending for a human decision.
+
+The separate **LAB-008** case below shows how the eight tools work together.
 
 ## Interactive Investigation Graph
 
@@ -41,11 +49,17 @@ Switch to **Tools** and select **ExposureLedger**. Follow the shared domain to [
 
 The graph starts **before handover**. [ShiftTrace](../ShiftTrace/README.md) records the follow-up tasks when the next shift takes over. [SightImpact](../SightImpact/README.md) models log retention, [QueueTwin](../QueueTwin/README.md) models staffing and [SecondLook](../SecondLook/README.md) lets analysts practise the decision. These simulations and exercises stay separate from case evidence.
 
-## Try it locally
+## Release checks · 25 December 2026
 
-The screenshots are previews. [Start ClosureLens](https://github.com/adrianckc/ClosureLens-Public#readme), open `/workflow?case=05-soc&tab=graph` and choose **Evidence** or **Tools**. The **Graph** link in the local interview demo opens a fresh LAB-008 case. Local AI is off by default.
+- [Windows and Linux CI](https://github.com/adrianckc/ClosureLens-Public/actions/runs/51705598828) passed the same 146 ClosureLens tests on each platform. The release workflow also verified Docker, bilingual PDF reports and the offline dashboard.
+- [CodeQL](https://github.com/adrianckc/ClosureLens-Public/actions/runs/51705191290) reported no findings for Python, JavaScript/TypeScript or GitHub Actions. Gitleaks found no secrets. pip-audit and npm audit reported no known vulnerabilities in the dependencies checked.
+- At release, GitHub showed zero open code scanning, secret scanning or Dependabot alerts. These results cover the [release commit](https://github.com/adrianckc/ClosureLens-Public/commit/e9c2765113527e4aa65a8103ef7f431a1d02c240) and the checks run at that time.
 
-[90-second walkthrough](https://github.com/adrianckc/ClosureLens-Public/blob/main/INVESTIGATION_GRAPH.md) · [Masked report in English](https://github.com/adrianckc/ClosureLens-Public/blob/main/samples/workflow/eight-en.pdf) · [繁中報告](https://github.com/adrianckc/ClosureLens-Public/blob/main/samples/workflow/eight-zh-HK.pdf)
+## Try the graph locally
+
+The screenshots show the v2.0 graph. [Start ClosureLens](https://github.com/adrianckc/ClosureLens-Public/blob/v2.1.0/README.md), open `/workflow?case=05-soc&tab=graph` and choose **Evidence** or **Tools**. The **Graph** link in the local interview demo opens a fresh LAB-008 case. Local AI is off by default.
+
+[90-second walkthrough](https://github.com/adrianckc/ClosureLens-Public/blob/v2.1.0/INVESTIGATION_GRAPH.md) · [Masked report in English](https://github.com/adrianckc/ClosureLens-Public/blob/v2.1.0/samples/workflow/eight-en.pdf) · [繁中報告](https://github.com/adrianckc/ClosureLens-Public/blob/v2.1.0/samples/workflow/eight-zh-HK.pdf)
 
 ### Compare the two review times
 

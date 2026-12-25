@@ -8,20 +8,28 @@
 
 四組匯出紀錄均為合成資料，沒有連接實際運作的 SIEM。
 
-## ClosureLens v2.0 · 互動關聯圖
+## ClosureLens v2.1.0 Stable · 正式版
+
+**現有證據足夠結案嗎？** 補交紀錄後，ClosureLens 會指出哪些結論仍然成立、還欠哪些證據，以及下一步要核對甚麼。是否結案由覆核員決定。
+
+[**下載正式版原始碼 ZIP**](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.1.0/ClosureLens-2.1.0-source.zip) · [SHA-256 校驗碼](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.1.0/SHA256SUMS.txt) · [中英文版本說明](https://github.com/adrianckc/ClosureLens-Public/releases/tag/v2.1.0) · [Windows 及 Linux 安裝指南](https://github.com/adrianckc/ClosureLens-Public/blob/v2.1.0/README.zh-HK.md)
+
+**發佈驗證 · 2026 年 12 月 25 日**　Windows 和 Linux 均通過同一套 [146 項 ClosureLens 測試](https://github.com/adrianckc/ClosureLens-Public/actions/runs/51705598828)。[CodeQL](https://github.com/adrianckc/ClosureLens-Public/actions/runs/51705191290) 和 Gitleaks 均無發現。pip-audit 和 npm audit 在受檢套件中未發現已知漏洞。
+
+### 互動調查關聯圖
 
 **四份紀錄，三個事件。** 在這宗財務郵箱個案中，Sentinel 記錄了轉寄規則，Splunk 記錄了郵件送達。QRadar 和 Elastic 則記錄了 **同一次登入**。在互動調查關聯圖（Interactive Investigation Graph）選取「成功登入」，就能核對兩份紀錄，避免重複計算。
 
 <a href="images/graph-evidence-zh-HK.png">
   <picture>
     <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/adrianckc/SOC-Investigation-Portfolio/main/images/graph-evidence-zh-HK-mobile.png">
-    <img src="images/graph-evidence-zh-HK.png" alt="ClosureLens v2.0 證據圖。QRadar 和 Elastic 兩條線都指向香港時間 18:01 的同一次登入，比 17:47 的郵件送達時間遲 14 分鐘。">
+    <img src="images/graph-evidence-zh-HK.png" alt="ClosureLens 證據圖（v2.0 預覽）。QRadar 和 Elastic 兩條線都指向香港時間 18:01 的同一次登入，比 17:47 的郵件送達時間遲 14 分鐘。">
   </picture>
 </a>
 
 在本機儀表板由「證據」切換到「工具」，便可開啟八個工具。例如先用 ExposureLedger 核實郵件已送達，再到 BlockImpact 查看封鎖收件網域可能影響哪些服務。
 
-[跟進這宗個案](projects/ClosureLens/README.zh-HK.md) · [查看八個工具的關聯圖](images/graph-tools-zh-HK.png) · [在本機試用 90 秒示範](https://github.com/adrianckc/ClosureLens-Public/blob/main/INVESTIGATION_GRAPH.md)
+[跟進這宗個案](projects/ClosureLens/README.zh-HK.md) · [查看八個工具的關聯圖](images/graph-tools-zh-HK.png) · [在本機試用 90 秒示範](https://github.com/adrianckc/ClosureLens-Public/blob/v2.1.0/INVESTIGATION_GRAPH.md)
 
 ## 八個工具各自做甚麼？
 
@@ -30,7 +38,7 @@
 | 工具 | 解決甚麼問題？ | 原始碼與測試 |
 | --- | --- | --- |
 | [**MissedSignal**](projects/MissedSignal/README.zh-HK.md)<br>漏報排查 | 協助分析員查明 SIEM 為何沒有發出警報。 | [GitHub](https://github.com/adrianckc/MissedSignal-Public/blob/main/README.zh-HK.md) |
-| [**ClosureLens v2.0**](projects/ClosureLens/README.zh-HK.md)<br>結案證據覆核 | 把每項調查結論連到相關證據，讓覆核員判斷能否結案。 | [GitHub](https://github.com/adrianckc/ClosureLens-Public/blob/main/README.zh-HK.md) |
+| [**ClosureLens v2.1.0**](projects/ClosureLens/README.zh-HK.md)<br>結案證據覆核 | 把每項調查結論連到相關證據，讓覆核員判斷能否結案。 | [GitHub](https://github.com/adrianckc/ClosureLens-Public/blob/main/README.zh-HK.md) |
 | [**ExposureLedger**](projects/ExposureLedger/README.zh-HK.md)<br>外寄電郵追查 | 追查哪些電郵已送達外部地址。 | [GitHub](https://github.com/adrianckc/ExposureLedger-Public/blob/main/README.zh-HK.md) |
 | [**BlockImpact**](projects/BlockImpact/README.zh-HK.md)<br>封鎖影響評估 | 列出封鎖網域或 IP 地址後可能受影響的系統。 | [GitHub](https://github.com/adrianckc/BlockImpact-Public/blob/main/README.zh-HK.md) |
 | [**SightImpact**](projects/SightImpact/README.zh-HK.md)<br>日誌保留試算 | 指出提早刪除日誌可能令哪些警報無法觸發。 | [GitHub](https://github.com/adrianckc/SightImpact-Public/blob/main/README.zh-HK.md) |
