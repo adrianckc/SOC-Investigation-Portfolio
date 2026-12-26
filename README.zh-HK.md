@@ -8,6 +8,12 @@
 
 四組匯出紀錄均為合成資料，沒有連接實際運作的 SIEM。
 
+## [Signal Desk](https://github.com/adrianckc/SignalDesk-Public/blob/main/README.zh-HK.md) · 漏洞與修補覆核
+
+**清單欠缺完整版本號，應否立即安排修補？** 我另外開發了本機工具，整合 16 個來源的公開情報，比對獲授權的軟件清單。[下載中英文離線示範](https://github.com/adrianckc/SignalDesk-Public/archive/refs/heads/main.zip)，解壓後開啟 `demo.html`，比較已知版本、缺少版本及聲稱已修補三個虛構情境，了解分析員還需要甚麼證據。
+
+**同一批 392 份 HKCERT 及 GovCERT.HK 公告，可比較版本範圍的公告由 59 份增至 283 份。** 由 v1.3.1 到 v1.3.2，覆蓋率由 **15.1% 提升至 72.2%**。每份公告只需一項產品具備可比較的範圍便計入一次。[查看計算方法](https://github.com/adrianckc/SignalDesk-Public/blob/main/docs/method.md)。完整版保持私人，[公開示範另有使用條款](https://github.com/adrianckc/SignalDesk-Public/blob/main/NOTICE.md)。
+
 ## ClosureLens v2.1.0 Stable · 正式版
 
 **現有證據足夠結案嗎？** 補交紀錄後，ClosureLens 會指出哪些結論仍然成立、還欠哪些證據，以及下一步要核對甚麼。是否結案由覆核員決定。
@@ -79,6 +85,6 @@
 
 ## 原始碼及授權
 
-每個 `-Public` 版本提供核心原始碼、測試、Docker 部署及中英文技術文件。原有儲存庫及提交歷史維持私人。這個作品集保留個案解說和有個人水印的示範圖。
+上述八個 SOC 工具的公開版本各自提供核心原始碼、測試、Docker 部署及中英文技術文件。原有儲存庫及提交歷史維持私人。這個作品集保留個案解說和有個人水印的示範圖。
 
 八個公開版本中的原創程式碼採用 [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)。在條款許可的範圍內，可作非商業使用、修改及分享。分享時請附上條款或網址，並保留 `NOTICE` 中的指定署名。第三方內容沿用各自的授權。商業用途請先與 [Adrian Choy（@adrianckc）](https://github.com/adrianckc) 另議。

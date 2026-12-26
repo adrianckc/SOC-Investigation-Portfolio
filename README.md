@@ -8,6 +8,12 @@ I built eight Python tools to help security operations centre (SOC) analysts inv
 
 All four sets of records are synthetic. No live SIEM was connected.
 
+## [Signal Desk](https://github.com/adrianckc/SignalDesk-Public) · Vulnerability review
+
+**What if a software record omits the exact build?** I built a separate local tool that brings together public advisories from 16 sources and authorised inventory records. In the [bilingual offline demo](https://github.com/adrianckc/SignalDesk-Public/archive/refs/heads/main.zip), open `demo.html` and switch between a known build, an incomplete record and a reported patch. Each fictional case shows what an analyst should verify next.
+
+**59 → 283 of 392 notices.** On a fixed HKCERT and GovCERT.HK sample, I improved version-range coverage from **15.1% to 72.2%** between v1.3.1 and v1.3.2. A notice counts once when at least one product has a comparable range. [Recount the observations](https://github.com/adrianckc/SignalDesk-Public/blob/main/docs/method.md). The full implementation remains private. The [public demo has separate terms](https://github.com/adrianckc/SignalDesk-Public/blob/main/NOTICE.md).
+
 ## ClosureLens v2.1.0 Stable
 
 **Can the evidence support closing the case?** ClosureLens shows which claims still hold when new records arrive, what is missing and what a reviewer needs to check next. The reviewer makes the final decision.
@@ -79,6 +85,6 @@ I connected the eight Python tools to a React and TypeScript interface through F
 
 ## Source and license
 
-Each `-Public` repository includes the core source, tests, Docker setup and technical guides in English and Traditional Chinese. The originals and their development histories remain private. This portfolio hosts the case walkthroughs and watermarked screenshots.
+Each of the eight SOC tool repositories includes the core source, tests, Docker setup and technical guides in English and Traditional Chinese. The originals and their development histories remain private. This portfolio hosts the case walkthroughs and watermarked screenshots.
 
 The original code in the eight public editions is available under [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0). Noncommercial use, modification and sharing are subject to its terms. Pass along the license or its URL and keep the required attribution in `NOTICE`. Third-party materials retain their own terms. For commercial use, contact [Adrian Choy (@adrianckc)](https://github.com/adrianckc) separately.
