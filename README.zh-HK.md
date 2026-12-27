@@ -10,7 +10,11 @@
 
 ## [Signal Desk](https://github.com/adrianckc/SignalDesk-Public/blob/main/README.zh-HK.md) · 漏洞與修補覆核
 
-**清單欠缺完整版本號，應否立即安排修補？** 我另外開發了本機工具，整合 16 個來源的公開情報，比對獲授權的軟件清單。[下載中英文離線示範](https://github.com/adrianckc/SignalDesk-Public/archive/refs/heads/main.zip)，解壓後開啟 `demo.html`，比較已知版本、缺少版本及聲稱已修補三個虛構情境，了解分析員還需要甚麼證據。
+**應該先跟進哪項修補？** 我開發了 Signal Desk，比對公開保安公告與獲授權的軟件清單，指出欠缺哪些版本資料，並協助分析員草擬給管理層的中英文回覆。
+
+**私人版 v1.4.5 · 2026 年 12 月 27 日本機驗證。** 我加入七個新聞來源，並修正兩次同步之間可能遺漏 CVE 更新的問題。從空白資料庫開始測試，**23 個來源全部同步成功**，索引收錄 **137,330 個不重複 CVE**，另通過 **242 項自動測試**。索引統計的是公開漏洞紀錄。判斷資產是否受影響仍需核對本機證據。
+
+**公開版只提供獨立示範。** [下載中英文離線示範](https://github.com/adrianckc/SignalDesk-Public/archive/refs/heads/main.zip)，解壓後開啟 `demo.html`，比較已知版本、缺少版本及聲稱已修補三個虛構情境，了解分析員還需要甚麼證據。
 
 **同一批 392 份 HKCERT 及 GovCERT.HK 公告，可比較版本範圍的公告由 59 份增至 283 份。** 由 v1.3.1 到 v1.3.2，覆蓋率由 **15.1% 提升至 72.2%**。每份公告只需一項產品具備可比較的範圍便計入一次。[查看計算方法](https://github.com/adrianckc/SignalDesk-Public/blob/main/docs/method.md)。完整版保持私人，[公開示範另有使用條款](https://github.com/adrianckc/SignalDesk-Public/blob/main/NOTICE.md)。
 
