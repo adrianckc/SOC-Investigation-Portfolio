@@ -12,7 +12,7 @@ All four sets of records are synthetic. No live SIEM was connected.
 
 **Which patch needs attention first?** I built Signal Desk to compare public advisories with authorised software inventories. It flags missing build details and helps analysts draft English and Traditional Chinese replies for management.
 
-**Private v1.4.5 · Local validation on 27 December 2026.** I added seven news feeds and fixed a gap that could skip CVE updates between syncs. In a clean run, all **23 sources** synced and the index held **137,330 distinct CVEs**. The build passed **242 automated tests**. The index counts public vulnerability records. Confirming exposure requires local asset evidence.
+**Private v1.4.6 · Local validation on 27 December 2026.** I added checks for gaps and duplicates in NVD imports. Two reads of the same 90-day window with different page sizes returned the same **112,342 CVE IDs**. Across all **23 sources**, the full index held **137,401 distinct CVEs**. The build passed **251 automated tests**. Confirming exposure still requires local asset evidence.
 
 **Try the separate public demo.** Download the [bilingual offline demo](https://github.com/adrianckc/SignalDesk-Public/archive/refs/heads/main.zip), extract the ZIP, open `demo.html` and switch between a known build, an incomplete record and a reported patch. Each fictional case shows what an analyst should verify next.
 
