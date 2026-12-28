@@ -2,11 +2,28 @@
 
 **English** · [香港繁體中文](README.zh-HK.md) · [@adrianckc](https://github.com/adrianckc)
 
-I built eight Python tools that share a dashboard for security operations centre (SOC) investigations and shift handovers. Two standalone projects cover AI evidence review and vulnerability triage.
+I build local-first security engineering tools for SOC investigations, evidence review, detection replay, vulnerability triage and Linux DFIR. My production SIEM administration experience is IBM QRadar; I use Elastic as an end user. Microsoft Sentinel, Splunk and the other portfolio views are synthetic simulations.
+
+Eight Python tools share the SOC dashboard. Separate projects cover AI evidence review, vulnerability triage, a standalone review engine and Linux DFIR.
 
 **Offline simulation** · IBM QRadar · Microsoft Sentinel · Splunk · Elastic
 
 All four sets of records are synthetic. No live SIEM was connected.
+
+## Start here · selected projects
+
+| Project | Start in | Public scope and verification |
+| --- | --- | --- |
+| [SOC Investigation Portfolio](https://github.com/adrianckc/SOC-Investigation-Portfolio) | [Read a synthetic case](docs/CASE_STUDY.md) | Eight tools under PolyForm Noncommercial; simulated evidence, no live SIEM |
+| [SignalGuard AI v1.9](https://github.com/adrianckc/SignalGuard-AI-Public/releases/tag/v1.9-demo) | [Offline HTML demo](https://github.com/adrianckc/SignalGuard-AI-Public/releases/download/v1.9-demo/demo.html) | Scripted suggestions, public demo terms; README documents 120 Chrome combinations, not AI accuracy |
+| [Signal Desk](https://github.com/adrianckc/SignalDesk-Public) | [Offline demo ZIP](https://github.com/adrianckc/SignalDesk-Public/archive/refs/heads/main.zip) | No software license granted for public demo; six public historical recount tests; 251 tests and 23 sources refer to private v1.4.6 as reported |
+| [ClosureLens dashboard v2.1.0](https://github.com/adrianckc/ClosureLens-Public/releases/tag/v2.1.0) | [Source ZIP](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.1.0/ClosureLens-2.1.0-source.zip) | PolyForm Noncommercial; [146 public release tests](https://github.com/adrianckc/ClosureLens-Public/actions/runs/51705598828) per release documentation; human review |
+| [ClosureLens Review Engine v2.1.1](https://github.com/adrianckc/ClosureLens-Review-Engine/releases/tag/v2.1.1) | [Python CLI/library](https://github.com/adrianckc/ClosureLens-Review-Engine#quick-start) | Apache-2.0 standalone source, [Windows/Linux and supply-chain checks](https://github.com/adrianckc/ClosureLens-Review-Engine/actions/runs/52266575745); separate from dashboard |
+| [DFIR Lab Rust v0.3.0](https://github.com/adrianckc/DFIR-Lab-Rust/releases/tag/v0.3.0) | [Build from source](https://github.com/adrianckc/DFIR-Lab-Rust#build-and-try-the-offline-demo) | Apache-2.0 offline source-only lab; [Windows/Linux checks](https://github.com/adrianckc/DFIR-Lab-Rust/actions/runs/52322608267); bounded synthetic journal, auth and audit exports |
+
+All checks refer to the stated editions and test scenarios. They do not establish production effectiveness or a guarantee of security. No licensing changes are implied.
+
+**Experimental engineering note (2026-12-28):** [MissedSignal indexed replay](https://github.com/adrianckc/MissedSignal-Public/tree/experiment/rust-indexed-replay/experiments/rust-indexed-replay) compared original Python, indexed Python and a Rust CLI on Windows. Both candidates reproduced 3,089 full synthetic reports exactly. Indexed Python was faster than Rust CLI in all three measured workloads; Rust was not integrated. Native Linux and memory were not tested.
 
 ## [SignalGuard AI v1.9](https://github.com/adrianckc/SignalGuard-AI-Public) · Checking AI suggestions against evidence
 
