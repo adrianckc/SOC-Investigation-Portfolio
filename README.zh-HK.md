@@ -76,10 +76,10 @@
 | --- | --- | --- |
 | [**MissedSignal**](projects/MissedSignal/README.zh-HK.md)<br>漏報排查 | 協助分析員查明 SIEM 為何沒有發出警報。 | [GitHub](https://github.com/adrianckc/MissedSignal-Public/blob/main/README.zh-HK.md) |
 | [**ClosureLens v2.1.0**](projects/ClosureLens/README.zh-HK.md)<br>結案證據覆核 | 把每項調查結論連到相關證據，讓覆核員判斷能否結案。 | [GitHub](https://github.com/adrianckc/ClosureLens-Public/blob/main/README.zh-HK.md) |
-| [**ExposureLedger**](projects/ExposureLedger/README.zh-HK.md)<br>外寄電郵追查 | 追查哪些電郵已送達外部地址。 | [GitHub](https://github.com/adrianckc/ExposureLedger-Public/blob/main/README.zh-HK.md) |
+| [**ExposureLedger**](projects/ExposureLedger/README.zh-HK.md)<br>外寄電郵追查 | 追查哪些電郵已送達外部地址。 | [GitHub](https://github.com/adrianckc/ExposureLedger-Public/blob/main/README.zh-HK.md) · [v1.0.1](https://github.com/adrianckc/ExposureLedger-Public/releases/tag/v1.0.1) · [CI 驗收](https://github.com/adrianckc/ExposureLedger-Public/actions/runs/52407761511) |
 | [**BlockImpact**](projects/BlockImpact/README.zh-HK.md)<br>封鎖影響評估 | 列出封鎖網域或 IP 地址後可能受影響的系統。 | [GitHub](https://github.com/adrianckc/BlockImpact-Public/blob/main/README.zh-HK.md) |
 | [**SightImpact**](projects/SightImpact/README.zh-HK.md)<br>日誌保留試算 | 指出提早刪除日誌可能令哪些警報無法觸發。 | [GitHub](https://github.com/adrianckc/SightImpact-Public/blob/main/README.zh-HK.md) · [v1.1.0](https://github.com/adrianckc/SightImpact-Public/releases/tag/v1.1.0) · [CI 驗收](https://github.com/adrianckc/SightImpact-Public/actions/runs/52346863506) |
-| [**QueueTwin**](projects/QueueTwin/README.zh-HK.md)<br>人手與積壓試算 | 估算不同人手安排下，會有多少警報仍待處理。 | [GitHub](https://github.com/adrianckc/QueueTwin-Public/blob/main/README.zh-HK.md) |
+| [**QueueTwin**](projects/QueueTwin/README.zh-HK.md)<br>人手與積壓試算 | 估算不同人手安排下，會有多少警報仍待處理。 | [GitHub](https://github.com/adrianckc/QueueTwin-Public/blob/main/README.zh-HK.md) · [v1.1.0](https://github.com/adrianckc/QueueTwin-Public/releases/tag/v1.1.0) · [CI 驗收](https://github.com/adrianckc/QueueTwin-Public/actions/runs/52408237455) |
 | [**SecondLook**](projects/SecondLook/README.zh-HK.md)<br>結案判斷演練 | 測試催促結案會否改變分析員的判斷。 | [GitHub](https://github.com/adrianckc/SecondLook-Public/blob/main/README.zh-HK.md) |
 | [**ShiftTrace**](projects/ShiftTrace/README.zh-HK.md)<br>交更工作追蹤 | 列出每項未完成工作的負責人和限期，方便下一更跟進。 | [GitHub](https://github.com/adrianckc/ShiftTrace-Public/blob/main/README.zh-HK.md) |
 
