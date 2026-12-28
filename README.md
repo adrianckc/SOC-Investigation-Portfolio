@@ -10,6 +10,8 @@ Eight Python tools share the SOC dashboard. Separate projects cover AI evidence 
 
 All four sets of records are synthetic. No live SIEM was connected.
 
+**Flagship walkthrough (3:50):** [Download the English narrated ClosureLens demo (MP4)](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/download/closurelens-demo-v2.1.0/ClosureLens_Flagship_Demo_EN_Voiceover.mp4) · [Captions, transcript and checksums](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/tag/closurelens-demo-v2.1.0). Actual v2.1.0 application screens; synthetic SOC case only.
+
 **Technical article:** [When AI Says an Alert Is Safe: Why SOC Closure Still Needs Evidence](docs/WHEN_AI_SAYS_AN_ALERT_IS_SAFE.md)
 
 **Engineering evidence:** [Version-pinned validation, CI and benchmarks](docs/VALIDATION.md)
