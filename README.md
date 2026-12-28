@@ -10,6 +10,8 @@ Eight Python tools share the SOC dashboard. Separate projects cover AI evidence 
 
 All four sets of records are synthetic. No live SIEM was connected.
 
+**Technical article:** [When AI Says an Alert Is Safe: Why SOC Closure Still Needs Evidence](docs/WHEN_AI_SAYS_AN_ALERT_IS_SAFE.md)
+
 ## Start here · selected projects
 
 | Project | Start in | Public scope and verification |
