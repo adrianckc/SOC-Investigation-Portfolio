@@ -19,7 +19,7 @@
 | [Signal Desk](https://github.com/adrianckc/SignalDesk-Public/blob/main/README.zh-HK.md) | [離線示範 ZIP](https://github.com/adrianckc/SignalDesk-Public/archive/refs/heads/main.zip) | 公開示範沒有授予軟件授權；六項歷史統計重算測試；私人版 v1.4.6 記錄的 251 項測試及 23 個來源另計 |
 | [ClosureLens 儀表板 v2.1.0](https://github.com/adrianckc/ClosureLens-Public/releases/tag/v2.1.0) | [原始碼 ZIP](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.1.0/ClosureLens-2.1.0-source.zip) | PolyForm Noncommercial；版本文件記錄 [146 項公開發佈測試](https://github.com/adrianckc/ClosureLens-Public/actions/runs/51705598828)；人工覆核 |
 | [ClosureLens Review Engine v2.1.1](https://github.com/adrianckc/ClosureLens-Review-Engine/releases/tag/v2.1.1) | [Python CLI／程式庫](https://github.com/adrianckc/ClosureLens-Review-Engine#quick-start) | Apache-2.0 獨立原始碼；[Windows/Linux 及供應鏈檢查](https://github.com/adrianckc/ClosureLens-Review-Engine/actions/runs/52266575745)；與儀表板分開 |
-| [DFIR Lab Rust v0.3.0](https://github.com/adrianckc/DFIR-Lab-Rust/releases/tag/v0.3.0) | [原始碼建置](https://github.com/adrianckc/DFIR-Lab-Rust#build-and-try-the-offline-demo) | Apache-2.0 離線原始碼 lab；[Windows/Linux 檢查](https://github.com/adrianckc/DFIR-Lab-Rust/actions/runs/52322608267)；有限範圍的合成 journal、auth、audit 紀錄 |
+| [DFIR Lab Rust v0.3.1](https://github.com/adrianckc/DFIR-Lab-Rust/releases/tag/v0.3.1) | [原始碼建置](https://github.com/adrianckc/DFIR-Lab-Rust#build-and-try-the-offline-demo) | Apache-2.0 離線原始碼 lab；[Windows/Linux 檢查](https://github.com/adrianckc/DFIR-Lab-Rust/actions/runs/52346728368)；有限範圍的合成 journal、auth、audit 紀錄 |
 
 以上驗證只適用所列版本及測試情境，並非正式環境成效或安全保證；原有授權不變。
 
@@ -78,7 +78,7 @@
 | [**ClosureLens v2.1.0**](projects/ClosureLens/README.zh-HK.md)<br>結案證據覆核 | 把每項調查結論連到相關證據，讓覆核員判斷能否結案。 | [GitHub](https://github.com/adrianckc/ClosureLens-Public/blob/main/README.zh-HK.md) |
 | [**ExposureLedger**](projects/ExposureLedger/README.zh-HK.md)<br>外寄電郵追查 | 追查哪些電郵已送達外部地址。 | [GitHub](https://github.com/adrianckc/ExposureLedger-Public/blob/main/README.zh-HK.md) |
 | [**BlockImpact**](projects/BlockImpact/README.zh-HK.md)<br>封鎖影響評估 | 列出封鎖網域或 IP 地址後可能受影響的系統。 | [GitHub](https://github.com/adrianckc/BlockImpact-Public/blob/main/README.zh-HK.md) |
-| [**SightImpact**](projects/SightImpact/README.zh-HK.md)<br>日誌保留試算 | 指出提早刪除日誌可能令哪些警報無法觸發。 | [GitHub](https://github.com/adrianckc/SightImpact-Public/blob/main/README.zh-HK.md) |
+| [**SightImpact**](projects/SightImpact/README.zh-HK.md)<br>日誌保留試算 | 指出提早刪除日誌可能令哪些警報無法觸發。 | [GitHub](https://github.com/adrianckc/SightImpact-Public/blob/main/README.zh-HK.md) · [v1.1.0](https://github.com/adrianckc/SightImpact-Public/releases/tag/v1.1.0) · [CI 驗收](https://github.com/adrianckc/SightImpact-Public/actions/runs/52346863506) |
 | [**QueueTwin**](projects/QueueTwin/README.zh-HK.md)<br>人手與積壓試算 | 估算不同人手安排下，會有多少警報仍待處理。 | [GitHub](https://github.com/adrianckc/QueueTwin-Public/blob/main/README.zh-HK.md) |
 | [**SecondLook**](projects/SecondLook/README.zh-HK.md)<br>結案判斷演練 | 測試催促結案會否改變分析員的判斷。 | [GitHub](https://github.com/adrianckc/SecondLook-Public/blob/main/README.zh-HK.md) |
 | [**ShiftTrace**](projects/ShiftTrace/README.zh-HK.md)<br>交更工作追蹤 | 列出每項未完成工作的負責人和限期，方便下一更跟進。 | [GitHub](https://github.com/adrianckc/ShiftTrace-Public/blob/main/README.zh-HK.md) |
