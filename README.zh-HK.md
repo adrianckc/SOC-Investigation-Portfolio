@@ -12,6 +12,8 @@
 
 **技術文章（英文）：** [When AI Says an Alert Is Safe: Why SOC Closure Still Needs Evidence](docs/WHEN_AI_SAYS_AN_ALERT_IS_SAFE.md) · 以合成案例說明 AI 建議結案時為何仍須核對證據。
 
+**驗收證據：** [固定版本、CI、基準及限制](docs/VALIDATION.md)
+
 ## 快速入門 · 精選項目
 
 | 項目 | 入門方式 | 公開範圍及驗證 |
@@ -25,7 +27,7 @@
 
 以上驗證只適用所列版本及測試情境，並非正式環境成效或安全保證；原有授權不變。
 
-**工程實驗（2026-12-28）：** [MissedSignal 索引重播](https://github.com/adrianckc/MissedSignal-Public/tree/experiment/rust-indexed-replay/experiments/rust-indexed-replay) 在 Windows 比較原有 Python、Python 索引及 Rust CLI。兩個候選版本均完整重現 3,089 份合成測試報告，Python 索引在三組實測均比 Rust CLI 快，因此沒有整合 Rust；Linux 原生及記憶體尚未測試。
+**工程更新（2026-12-29）：** [MissedSignal v1.0.1](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.0.1) 採用 Python 索引，沒有加入 Rust。Windows 合成重播實測稀疏情境快 9.90 倍、密集快 3.54 倍，小型接近原速；[Windows/Linux 各 192 項測試、3,131 組完整報告對照，以及瀏覽器和 Docker 驗收](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52411118276)。並非整個應用程式速度保證。
 
 ## [SignalGuard AI v1.9](https://github.com/adrianckc/SignalGuard-AI-Public/blob/main/README.zh-HK.md) · 用證據覆核 AI 建議
 
@@ -76,7 +78,7 @@
 
 | 工具 | 解決甚麼問題？ | 原始碼與測試 |
 | --- | --- | --- |
-| [**MissedSignal**](projects/MissedSignal/README.zh-HK.md)<br>漏報排查 | 協助分析員查明 SIEM 為何沒有發出警報。 | [GitHub](https://github.com/adrianckc/MissedSignal-Public/blob/main/README.zh-HK.md) |
+| [**MissedSignal**](projects/MissedSignal/README.zh-HK.md)<br>漏報排查 | 協助分析員查明 SIEM 為何沒有發出警報。 | [GitHub](https://github.com/adrianckc/MissedSignal-Public/blob/main/README.zh-HK.md) · [v1.0.1](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.0.1) · [CI 驗收](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52411118276) |
 | [**ClosureLens v2.1.0**](projects/ClosureLens/README.zh-HK.md)<br>結案證據覆核 | 把每項調查結論連到相關證據，讓覆核員判斷能否結案。 | [GitHub](https://github.com/adrianckc/ClosureLens-Public/blob/main/README.zh-HK.md) |
 | [**ExposureLedger**](projects/ExposureLedger/README.zh-HK.md)<br>外寄電郵追查 | 追查哪些電郵已送達外部地址。 | [GitHub](https://github.com/adrianckc/ExposureLedger-Public/blob/main/README.zh-HK.md) · [v1.0.1](https://github.com/adrianckc/ExposureLedger-Public/releases/tag/v1.0.1) · [CI 驗收](https://github.com/adrianckc/ExposureLedger-Public/actions/runs/52407761511) |
 | [**BlockImpact**](projects/BlockImpact/README.zh-HK.md)<br>封鎖影響評估 | 列出封鎖網域或 IP 地址後可能受影響的系統。 | [GitHub](https://github.com/adrianckc/BlockImpact-Public/blob/main/README.zh-HK.md) |
