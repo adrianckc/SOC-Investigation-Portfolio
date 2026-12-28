@@ -12,6 +12,8 @@ All four sets of records are synthetic. No live SIEM was connected.
 
 **Technical article:** [When AI Says an Alert Is Safe: Why SOC Closure Still Needs Evidence](docs/WHEN_AI_SAYS_AN_ALERT_IS_SAFE.md)
 
+**Engineering evidence:** [Version-pinned validation, CI and benchmarks](docs/VALIDATION.md)
+
 ## Start here · selected projects
 
 | Project | Start in | Public scope and verification |
@@ -25,7 +27,7 @@ All four sets of records are synthetic. No live SIEM was connected.
 
 All checks refer to the stated editions and test scenarios. They do not establish production effectiveness or a guarantee of security. No licensing changes are implied.
 
-**Experimental engineering note (2026-12-28):** [MissedSignal indexed replay](https://github.com/adrianckc/MissedSignal-Public/tree/experiment/rust-indexed-replay/experiments/rust-indexed-replay) compared original Python, indexed Python and a Rust CLI on Windows. Both candidates reproduced 3,089 full synthetic reports exactly. Indexed Python was faster than Rust CLI in all three measured workloads; Rust was not integrated. Native Linux and memory were not tested.
+**Engineering update (2026-12-29):** [MissedSignal v1.0.1](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.0.1) now integrates indexed Python (no Rust). Windows replay-only benchmarks measured 9.90× sparse and 3.54× dense speedups; small cases are nearly unchanged. [192 regression tests per OS, 3,131 frozen report comparisons, browser and Docker](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52411118276). Synthetic results are not end-to-end speed claims.
 
 ## [SignalGuard AI v1.9](https://github.com/adrianckc/SignalGuard-AI-Public) · Checking AI suggestions against evidence
 
@@ -76,7 +78,7 @@ Select a tool for a worked example, or GitHub for its code, tests and Docker set
 
 | Tool | How it helps | Source & tests |
 | --- | --- | --- |
-| [**MissedSignal**](projects/MissedSignal/README.md)<br>[漏報排查](projects/MissedSignal/README.zh-HK.md) | Helps analysts find out why the SIEM did not trigger an alert. | [GitHub](https://github.com/adrianckc/MissedSignal-Public) |
+| [**MissedSignal**](projects/MissedSignal/README.md)<br>[漏報排查](projects/MissedSignal/README.zh-HK.md) | Helps analysts find out why the SIEM did not trigger an alert. | [GitHub](https://github.com/adrianckc/MissedSignal-Public) · [v1.0.1](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.0.1) · [CI](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52411118276) |
 | [**ClosureLens v2.1.0**](projects/ClosureLens/README.md)<br>[結案證據覆核](projects/ClosureLens/README.zh-HK.md) | Links each finding to its evidence so a reviewer can decide whether to close the case. | [GitHub](https://github.com/adrianckc/ClosureLens-Public) |
 | [**ExposureLedger**](projects/ExposureLedger/README.md)<br>[外寄電郵追查](projects/ExposureLedger/README.zh-HK.md) | Traces emails to confirm which ones reached an external address. | [GitHub](https://github.com/adrianckc/ExposureLedger-Public) · [v1.0.1](https://github.com/adrianckc/ExposureLedger-Public/releases/tag/v1.0.1) · [CI](https://github.com/adrianckc/ExposureLedger-Public/actions/runs/52407761511) |
 | [**BlockImpact**](projects/BlockImpact/README.md)<br>[封鎖影響評估](projects/BlockImpact/README.zh-HK.md) | Shows which systems could be affected by blocking a domain or IP address. | [GitHub](https://github.com/adrianckc/BlockImpact-Public) |
