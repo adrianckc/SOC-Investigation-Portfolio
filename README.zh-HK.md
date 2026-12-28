@@ -10,6 +10,8 @@
 
 四組匯出紀錄均為合成資料，沒有連接實際運作的 SIEM。
 
+**技術文章（英文）：** [When AI Says an Alert Is Safe: Why SOC Closure Still Needs Evidence](docs/WHEN_AI_SAYS_AN_ALERT_IS_SAFE.md) · 以合成案例說明 AI 建議結案時為何仍須核對證據。
+
 ## 快速入門 · 精選項目
 
 | 項目 | 入門方式 | 公開範圍及驗證 |
