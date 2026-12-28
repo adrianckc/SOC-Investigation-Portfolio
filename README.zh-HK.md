@@ -2,11 +2,28 @@
 
 [English](README.md) · **香港繁體中文** · [@adrianckc](https://github.com/adrianckc)
 
-我開發了八個共用同一個儀表板的 Python 工具，協助資訊保安監控中心（SOC）的分析員調查警報和交更。另外兩個獨立項目分別用於覆核 AI 建議和評估漏洞。
+我開發本機優先的資訊保安工程工具，涵蓋 SOC 調查、證據覆核、偵測重播、漏洞評估及 Linux DFIR。我在正式環境管理過的 SIEM 是 IBM QRadar；Elastic 方面屬用戶經驗，Microsoft Sentinel、Splunk 及其他作品集視圖均屬合成模擬。
+
+八個 Python 工具共用 SOC 儀表板；另外的獨立項目涵蓋 AI 證據覆核、漏洞評估、獨立審核引擎及 Linux DFIR。
 
 **離線模擬**　IBM QRadar · Microsoft Sentinel · Splunk · Elastic
 
 四組匯出紀錄均為合成資料，沒有連接實際運作的 SIEM。
+
+## 快速入門 · 精選項目
+
+| 項目 | 入門方式 | 公開範圍及驗證 |
+| --- | --- | --- |
+| [SOC 調查作品集](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/README.zh-HK.md) | [直接閱讀合成案例](docs/CASE_STUDY.zh-HK.md) | 八個工具採用 PolyForm Noncommercial；合成紀錄，沒有正式 SIEM 連線 |
+| [SignalGuard AI v1.9](https://github.com/adrianckc/SignalGuard-AI-Public/releases/tag/v1.9-demo) | [離線 HTML 示範](https://github.com/adrianckc/SignalGuard-AI-Public/releases/download/v1.9-demo/demo.html) | 預設提示、公開示範使用條款；README 記錄 120 種 Chrome 功能組合，非模型準確率 |
+| [Signal Desk](https://github.com/adrianckc/SignalDesk-Public/blob/main/README.zh-HK.md) | [離線示範 ZIP](https://github.com/adrianckc/SignalDesk-Public/archive/refs/heads/main.zip) | 公開示範沒有授予軟件授權；六項歷史統計重算測試；私人版 v1.4.6 記錄的 251 項測試及 23 個來源另計 |
+| [ClosureLens 儀表板 v2.1.0](https://github.com/adrianckc/ClosureLens-Public/releases/tag/v2.1.0) | [原始碼 ZIP](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.1.0/ClosureLens-2.1.0-source.zip) | PolyForm Noncommercial；版本文件記錄 [146 項公開發佈測試](https://github.com/adrianckc/ClosureLens-Public/actions/runs/51705598828)；人工覆核 |
+| [ClosureLens Review Engine v2.1.1](https://github.com/adrianckc/ClosureLens-Review-Engine/releases/tag/v2.1.1) | [Python CLI／程式庫](https://github.com/adrianckc/ClosureLens-Review-Engine#quick-start) | Apache-2.0 獨立原始碼；[Windows/Linux 及供應鏈檢查](https://github.com/adrianckc/ClosureLens-Review-Engine/actions/runs/52266575745)；與儀表板分開 |
+| [DFIR Lab Rust v0.3.0](https://github.com/adrianckc/DFIR-Lab-Rust/releases/tag/v0.3.0) | [原始碼建置](https://github.com/adrianckc/DFIR-Lab-Rust#build-and-try-the-offline-demo) | Apache-2.0 離線原始碼 lab；[Windows/Linux 檢查](https://github.com/adrianckc/DFIR-Lab-Rust/actions/runs/52322608267)；有限範圍的合成 journal、auth、audit 紀錄 |
+
+以上驗證只適用所列版本及測試情境，並非正式環境成效或安全保證；原有授權不變。
+
+**工程實驗（2026-12-28）：** [MissedSignal 索引重播](https://github.com/adrianckc/MissedSignal-Public/tree/experiment/rust-indexed-replay/experiments/rust-indexed-replay) 在 Windows 比較原有 Python、Python 索引及 Rust CLI。兩個候選版本均完整重現 3,089 份合成測試報告，Python 索引在三組實測均比 Rust CLI 快，因此沒有整合 Rust；Linux 原生及記憶體尚未測試。
 
 ## [SignalGuard AI v1.9](https://github.com/adrianckc/SignalGuard-AI-Public/blob/main/README.zh-HK.md) · 用證據覆核 AI 建議
 
