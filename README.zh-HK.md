@@ -2,11 +2,21 @@
 
 [English](README.md) · **香港繁體中文** · [@adrianckc](https://github.com/adrianckc)
 
-我開發了八個 Python 工具，讓資訊保安監控中心（SOC）的分析員在同一個儀表板調查警報，並把未完成的工作交給下一更。
+我開發了八個共用同一個儀表板的 Python 工具，協助資訊保安監控中心（SOC）的分析員調查警報和交更。另外兩個獨立項目分別用於覆核 AI 建議和評估漏洞。
 
 **離線模擬**　IBM QRadar · Microsoft Sentinel · Splunk · Elastic
 
 四組匯出紀錄均為合成資料，沒有連接實際運作的 SIEM。
+
+## [SignalGuard AI v1.9](https://github.com/adrianckc/SignalGuard-AI-Public/blob/main/README.zh-HK.md) · 用證據覆核 AI 建議
+
+**閘道顯示已攔截，足以結案嗎？** 09:05，分析員看到一條攔截紀錄和同一決策的轉送副本。到 09:12，遲來的代理紀錄卻顯示放行。我設計 SignalGuard AI，讓分析員逐項核對建議和證據，交代還需查證甚麼。
+
+**[下載中英文離線示範](https://github.com/adrianckc/SignalGuard-AI-Public/releases/download/v1.9-demo/demo.html)**，在本機開啟 HTML 檔。試做網站閘道和帳戶兩宗案例，引用紀錄並匯出雙語交接摘要。可以自行分析、查看證據提示，或核對預設 AI 建議。
+
+公開版以合成資料模擬 IBM QRadar、Microsoft Sentinel、Splunk 和 Elastic，不會執行模型或自動處置。支援選用本機 AI 的完整版維持私人。[示範使用條款](https://github.com/adrianckc/SignalGuard-AI-Public/blob/main/NOTICE.md) · [版本及校驗碼](https://github.com/adrianckc/SignalGuard-AI-Public/releases/tag/v1.9-demo)
+
+[![SignalGuard AI v1.9 顯示遲來的紀錄如何改變判斷。Adrian Choy 製作的離線模擬。](https://raw.githubusercontent.com/adrianckc/SignalGuard-AI-Public/main/preview-zh-HK.png)](https://github.com/adrianckc/SignalGuard-AI-Public/blob/main/README.zh-HK.md)
 
 ## [Signal Desk](https://github.com/adrianckc/SignalDesk-Public/blob/main/README.zh-HK.md) · 漏洞與修補覆核
 

@@ -2,11 +2,21 @@
 
 **English** · [香港繁體中文](README.zh-HK.md) · [@adrianckc](https://github.com/adrianckc)
 
-I built eight Python tools to help security operations centre (SOC) analysts investigate alerts and hand over open cases. The tools share one dashboard.
+I built eight Python tools that share a dashboard for security operations centre (SOC) investigations and shift handovers. Two standalone projects cover AI evidence review and vulnerability triage.
 
 **Offline simulation** · IBM QRadar · Microsoft Sentinel · Splunk · Elastic
 
 All four sets of records are synthetic. No live SIEM was connected.
+
+## [SignalGuard AI v1.9](https://github.com/adrianckc/SignalGuard-AI-Public) · Checking AI suggestions against evidence
+
+**Can a gateway block justify closing an alert?** At 09:05, the analyst sees a block and a forwarded copy of the same decision. At 09:12, a late proxy record shows an allow. I built SignalGuard AI to help analysts check the suggestion against each record and explain what they still need to verify.
+
+**[Download the bilingual offline demo](https://github.com/adrianckc/SignalGuard-AI-Public/releases/download/v1.9-demo/demo.html)** and open the saved HTML file. Try the gateway and account cases, cite a record and save a bilingual handover. Choose an unaided review, evidence hints or a scripted AI example.
+
+The public demo uses synthetic IBM QRadar, Microsoft Sentinel, Splunk and Elastic views. It runs no model and takes no action. The full implementation with optional local AI stays private. [Demo terms](https://github.com/adrianckc/SignalGuard-AI-Public/blob/main/NOTICE.md) · [Release and checksum](https://github.com/adrianckc/SignalGuard-AI-Public/releases/tag/v1.9-demo)
+
+[![SignalGuard AI v1.9 showing a late record that changes the analyst's review. Offline simulation by Adrian Choy.](https://raw.githubusercontent.com/adrianckc/SignalGuard-AI-Public/main/preview.png)](https://github.com/adrianckc/SignalGuard-AI-Public)
 
 ## [Signal Desk](https://github.com/adrianckc/SignalDesk-Public) · Vulnerability review
 
