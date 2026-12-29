@@ -10,7 +10,7 @@
 
 四組匯出紀錄均為合成資料，沒有連接實際運作的 SIEM。
 
-**旗艦示範（3 分 50 秒）：** [下載 ClosureLens 英文配音示範（MP4）](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/download/closurelens-demo-v2.1.0/ClosureLens_Flagship_Demo_EN_Voiceover.mp4) · [字幕、講稿及校驗碼](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/tag/closurelens-demo-v2.1.0)。以實際 v2.1.0 程式畫面演示合成 SOC 案例。
+**旗艦示範（ClosureLens v2.2.0）：** [55 秒求職精華（MP4）](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/download/closurelens-demo-v2.2.0-cinetic/ClosureLens_v2.2.0_Cinetic_LinkedIn_55s.mp4) · [3 分 50 秒完整英文配音示範（MP4）](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/download/closurelens-demo-v2.2.0-cinetic/ClosureLens_v2.2.0_Cinetic_Full_Demo.mp4) · [字幕及 SHA-256 校驗碼](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/tag/closurelens-demo-v2.2.0-cinetic)。以實際 v2.2.0 程式畫面演示合成 SOC 案例。[歷史 v2.1.0 示範](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/tag/closurelens-demo-v2.1.0)。
 
 **技術文章（英文）：** [When AI Says an Alert Is Safe: Why SOC Closure Still Needs Evidence](docs/WHEN_AI_SAYS_AN_ALERT_IS_SAFE.md) · 以合成案例說明 AI 建議結案時為何仍須核對證據。
 

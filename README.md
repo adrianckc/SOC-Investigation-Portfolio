@@ -10,7 +10,7 @@ Eight Python tools share the SOC dashboard. Separate projects cover AI evidence 
 
 All four sets of records are synthetic. No live SIEM was connected.
 
-**Flagship walkthrough (3:50):** [Download the English narrated ClosureLens demo (MP4)](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/download/closurelens-demo-v2.1.0/ClosureLens_Flagship_Demo_EN_Voiceover.mp4) · [Captions, transcript and checksums](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/tag/closurelens-demo-v2.1.0). Actual v2.1.0 application screens; synthetic SOC case only.
+**Flagship demo (ClosureLens v2.2.0):** [55-second recruiter cut (MP4)](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/download/closurelens-demo-v2.2.0-cinetic/ClosureLens_v2.2.0_Cinetic_LinkedIn_55s.mp4) · [Full English narrated walkthrough (3:50, MP4)](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/download/closurelens-demo-v2.2.0-cinetic/ClosureLens_v2.2.0_Cinetic_Full_Demo.mp4) · [Captions and SHA-256 checksums](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/tag/closurelens-demo-v2.2.0-cinetic). Actual v2.2.0 application screens; synthetic SOC case only. [Historical v2.1.0 demo](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/tag/closurelens-demo-v2.1.0).
 
 **Technical article:** [When AI Says an Alert Is Safe: Why SOC Closure Still Needs Evidence](docs/WHEN_AI_SAYS_AN_ALERT_IS_SAFE.md)
 
