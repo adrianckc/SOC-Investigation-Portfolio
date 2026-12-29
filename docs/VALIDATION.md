@@ -68,6 +68,20 @@ Native libraries must be trusted local builds and explicitly selected. Failed na
 
 For each future release record **exact version/commit, observed CI run, test coverage, environment, parity evidence, benchmark method and limitations, and rollback instructions**. Preserve historical evidence rather than extrapolating it to later versions.
 
+## 2026-12-29: three Apache-2.0 independent release candidates
+
+The following public prereleases are version-pinned. Source ZIP and offline synthetic report downloaded from GitHub matched their release SHA-256 checksums. Each run completed four Windows/Linux × Python 3.12/3.14 jobs; local prior acceptance reproduced 37, 36 and 33 unittest methods on each OS. Scope is laboratory evidence; no live integration or production assurance.
+
+| Project | Local evidence and purpose | GitHub CI |
+| --- | --- | --- |
+| [SIEM Telemetry Health Auditor](https://github.com/adrianckc/SIEM-Telemetry-Health-Auditor/releases/tag/v0.1.0-rc.1) | 14 required expectations; 10 uniquely mapped and 1 healthy, not detection coverage. [37 tests per OS](https://github.com/adrianckc/SIEM-Telemetry-Health-Auditor/blob/v0.1.0-rc.1/docs/VALIDATION.md) | [4/4](https://github.com/adrianckc/SIEM-Telemetry-Health-Auditor/actions/runs/52483075800) |
+| [Detection Engineering Graph](https://github.com/adrianckc/Detection-Engineering-Graph/releases/tag/v0.1.0-rc.1) | Five node and six relationship changes; three conservative rule review candidates, not causal impact. [36 tests per OS](https://github.com/adrianckc/Detection-Engineering-Graph/blob/v0.1.0-rc.1/docs/VALIDATION.md) | [4/4](https://github.com/adrianckc/Detection-Engineering-Graph/actions/runs/52483213130) |
+| [AI Log Parser Evaluation Lab](https://github.com/adrianckc/AI-Log-Parser-Evaluation-Lab/releases/tag/v0.1.0-rc.1) | Local Qwen3.8: 104/104 expected fields, 0/64 negative matches across two repeats; manual baseline also exact. 48 unique supported holdouts, not production accuracy. [33 tests per OS](https://github.com/adrianckc/AI-Log-Parser-Evaluation-Lab/blob/v0.1.0-rc.1/docs/VALIDATION.md) | [4/4](https://github.com/adrianckc/AI-Log-Parser-Evaluation-Lab/actions/runs/52483439822) |
+
+The AI parser baseline was hand-authored; no model superiority or DSM/Java compatibility is demonstrated. Graph mapping is not detection coverage, and telemetry health auditing is not a live QRadar appliance test.
+
 ## 香港繁體中文摘要
 
 本頁區分公開 CI、文件記錄嘅功能測試、合成效能基準同私人版自述數據。各項目測試範圍不同，涵蓋 Windows/Linux、實際瀏覽器、雙語報告、Docker、本機 Rust 編譯及完整輸出一致性。Rust 只喺有實測價值時採用，保留 Python 預設或回退方案。公開版、私人完整版同獨立開源引擎的授權及測試證據分開；所有 SOC 例子均使用合成資料，測試通過不代表正式環境安全保證、實際偵測成效或可以自動結案。
+
+三個新增 Apache-2.0 公開候選版各 4/4 GitHub CI 成功，共 12/12。獨立合成測試與限制見上方版本固定連結；未連接正式環境，並非驗證實際偵測率、Java/DSM 相容性或正式系統成效。

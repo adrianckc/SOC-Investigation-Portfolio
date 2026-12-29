@@ -33,6 +33,18 @@ All checks refer to the stated editions and test scenarios. They do not establis
 
 **Engineering update (2026-12-29):** [MissedSignal v1.0.1](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.0.1) now integrates indexed Python (no Rust). Windows replay-only benchmarks measured 9.90× sparse and 3.54× dense speedups; small cases are nearly unchanged. [192 regression tests per OS, 3,131 frozen report comparisons, browser and Docker](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52411118276). Synthetic results are not end-to-end speed claims.
 
+## Three independent security-engineering labs (public release candidates)
+
+These local-first Apache-2.0 projects extend the portfolio upstream of investigation: verify that telemetry is healthy, review detection dependencies, and test AI-proposed parsers before relying on their outputs. All three are **v0.1.0-rc.1**, use synthetic evidence only, and passed Windows/Linux × Python 3.12/3.14 CI. They are not connected to production systems; the original personal tools and data remain private.
+
+| Project | Local evidence and purpose | GitHub CI |
+| --- | --- | --- |
+| [SIEM Telemetry Health Auditor](https://github.com/adrianckc/SIEM-Telemetry-Health-Auditor/releases/tag/v0.1.0-rc.1) | 14 required expectations; 10 uniquely mapped and 1 healthy, not detection coverage. [37 tests per OS](https://github.com/adrianckc/SIEM-Telemetry-Health-Auditor/blob/v0.1.0-rc.1/docs/VALIDATION.md) | [4/4](https://github.com/adrianckc/SIEM-Telemetry-Health-Auditor/actions/runs/52483075800) |
+| [Detection Engineering Graph](https://github.com/adrianckc/Detection-Engineering-Graph/releases/tag/v0.1.0-rc.1) | Five node and six relationship changes; three conservative rule review candidates, not causal impact. [36 tests per OS](https://github.com/adrianckc/Detection-Engineering-Graph/blob/v0.1.0-rc.1/docs/VALIDATION.md) | [4/4](https://github.com/adrianckc/Detection-Engineering-Graph/actions/runs/52483213130) |
+| [AI Log Parser Evaluation Lab](https://github.com/adrianckc/AI-Log-Parser-Evaluation-Lab/releases/tag/v0.1.0-rc.1) | Local Qwen3.8: 104/104 expected fields, 0/64 negative matches across two repeats; manual baseline also exact. 48 unique supported holdouts, not production accuracy. [33 tests per OS](https://github.com/adrianckc/AI-Log-Parser-Evaluation-Lab/blob/v0.1.0-rc.1/docs/VALIDATION.md) | [4/4](https://github.com/adrianckc/AI-Log-Parser-Evaluation-Lab/actions/runs/52483439822) |
+
+Each release includes source ZIP, offline synthetic report and SHA-256 checksums. These are separate labs, not additional tools in the existing ClosureLens dashboard.
+
 ## [SignalGuard AI v1.9](https://github.com/adrianckc/SignalGuard-AI-Public) · Checking AI suggestions against evidence
 
 **Can a gateway block justify closing an alert?** At 09:05, the analyst sees a block and a forwarded copy of the same decision. At 09:12, a late proxy record shows an allow. I built SignalGuard AI to help analysts check the suggestion against each record and explain what they still need to verify.

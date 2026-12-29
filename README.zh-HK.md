@@ -33,6 +33,18 @@
 
 **工程更新（2026-12-29）：** [MissedSignal v1.0.1](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.0.1) 採用 Python 索引，沒有加入 Rust。Windows 合成重播實測稀疏情境快 9.90 倍、密集快 3.54 倍，小型接近原速；[Windows/Linux 各 192 項測試、3,131 組完整報告對照，以及瀏覽器和 Docker 驗收](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52411118276)。並非整個應用程式速度保證。
 
+## 三個獨立安全工程實驗項目（公開候選版）
+
+以下三個 Apache-2.0 本地優先項目補充調查前的工作：確認遙測健康、核對偵測依賴變更，以及在依賴 AI parser 草稿前進行獨立驗證。全部為 **v0.1.0-rc.1**，只使用合成證據，Windows/Linux × Python 3.12/3.14 CI 通過。並未連接正式系統；原私人工具與資料保留。
+
+| 項目 | 本地驗證及用途 | GitHub CI |
+| --- | --- | --- |
+| [SIEM Telemetry Health Auditor](https://github.com/adrianckc/SIEM-Telemetry-Health-Auditor/releases/tag/v0.1.0-rc.1) | 14 個必要預期來源，10 個唯一映射、1 個健康；並非偵測覆蓋。 [37 測試/平台](https://github.com/adrianckc/SIEM-Telemetry-Health-Auditor/blob/v0.1.0-rc.1/docs/VALIDATION.md) | [4/4](https://github.com/adrianckc/SIEM-Telemetry-Health-Auditor/actions/runs/52483075800) |
+| [Detection Engineering Graph](https://github.com/adrianckc/Detection-Engineering-Graph/releases/tag/v0.1.0-rc.1) | 5 節點與 6 關聯變更、3 條保守覆核候選；非因果影響。 [36 測試/平台](https://github.com/adrianckc/Detection-Engineering-Graph/blob/v0.1.0-rc.1/docs/VALIDATION.md) | [4/4](https://github.com/adrianckc/Detection-Engineering-Graph/actions/runs/52483213130) |
+| [AI Log Parser Evaluation Lab](https://github.com/adrianckc/AI-Log-Parser-Evaluation-Lab/releases/tag/v0.1.0-rc.1) | 本地 Qwen3.8 兩輪 104/104 欄位、0/64 負例誤匹配；人工 baseline 同樣準確，48 個獨特支援 holdout，非正式環境準確率。 [33 測試/平台](https://github.com/adrianckc/AI-Log-Parser-Evaluation-Lab/blob/v0.1.0-rc.1/docs/VALIDATION.md) | [4/4](https://github.com/adrianckc/AI-Log-Parser-Evaluation-Lab/actions/runs/52483439822) |
+
+每個 Release 均提供 source ZIP、離線合成報告及 SHA-256 校驗碼；這三個獨立 lab 不屬於 ClosureLens dashboard 原有八個工具。
+
 ## [SignalGuard AI v1.9](https://github.com/adrianckc/SignalGuard-AI-Public/blob/main/README.zh-HK.md) · 用證據覆核 AI 建議
 
 **閘道顯示已攔截，足以結案嗎？** 09:05，分析員看到一條攔截紀錄和同一決策的轉送副本。到 09:12，遲來的代理紀錄卻顯示放行。我設計 SignalGuard AI，讓分析員逐項核對建議和證據，交代還需查證甚麼。
