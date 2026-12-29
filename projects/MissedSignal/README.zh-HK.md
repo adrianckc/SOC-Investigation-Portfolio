@@ -1,8 +1,14 @@
-# MissedSignal · 漏報排查
+# MissedSignal v1.1.0 · 漏報排查
 
 [← 八個項目總覽](../../README.zh-HK.md) · [English](README.md) · **離線模擬，採用合成資料**
 
 [查看原始碼、測試及 Docker 部署說明](https://github.com/adrianckc/MissedSignal-Public/blob/main/README.zh-HK.md) · [署名及授權](https://github.com/adrianckc/MissedSignal-Public/blob/main/NOTICE)
+
+**MissedSignal v1.1.0 正式版（29/12/2026）：** 選定執行、原始與試行結果分開顯示，支援證據搜尋；模擬命中並非原有警報。正式版 [main CI（6/6）](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52511174209)、[版本標籤 CI（6/6）](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52511827943)。[下載新版離線面試套件](https://github.com/adrianckc/MissedSignal-Public/releases/download/v1.1.0/MissedSignal-v1.1.0-interview.zip) · [正式版](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.1.0) · [中文三頁面試講稿](https://github.com/adrianckc/MissedSignal-Public/blob/v1.1.0/samples/portfolio/MissedSignal-v1.1.0-interview-zh-HK.pdf)。
+
+[![MissedSignal 真實介面改善前後比較，1440、768、390 px（英文合成案例）](../../images/missedsignal-ui-review-20261229.png)](../../images/missedsignal-ui-review-20261229.png)
+
+改善前後實際瀏覽器截圖，攝於 v1.1.0 正式版本標籤更新前；合成資料，非真實 SIEM。[公開驗收記錄](https://github.com/adrianckc/MissedSignal-Public/blob/v1.1.0/docs/UI_REVIEW_CANDIDATE.md)。
 
 **MissedSignal 協助分析員查明 SIEM 為何沒有發出警報。**
 

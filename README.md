@@ -21,9 +21,10 @@ All four sets of records are synthetic. No live SIEM was connected.
 | Project | Start in | Public scope and verification |
 | --- | --- | --- |
 | [SOC Investigation Portfolio](https://github.com/adrianckc/SOC-Investigation-Portfolio) | [Read a synthetic case](docs/CASE_STUDY.md) | Eight tools under PolyForm Noncommercial; simulated evidence, no live SIEM |
-| [SignalGuard AI v1.9](https://github.com/adrianckc/SignalGuard-AI-Public/releases/tag/v1.9-demo) | [Offline HTML demo](https://github.com/adrianckc/SignalGuard-AI-Public/releases/download/v1.9-demo/demo.html) | Scripted suggestions, public demo terms; README documents 120 Chrome combinations, not AI accuracy |
+| [SignalGuard AI v1.10-demo](https://github.com/adrianckc/SignalGuard-AI-Public/releases/tag/v1.10-demo) | [Offline HTML demo](https://github.com/adrianckc/SignalGuard-AI-Public/releases/download/v1.10-demo/demo.html) | Scripted suggestions; 120 offline functional combinations and [CI](https://github.com/adrianckc/SignalGuard-AI-Public/actions/runs/52511185314), not AI accuracy |
 | [Signal Desk](https://github.com/adrianckc/SignalDesk-Public) | [Offline demo ZIP](https://github.com/adrianckc/SignalDesk-Public/archive/refs/heads/main.zip) | No software license granted for public demo; six public historical recount tests; 251 tests and 23 sources refer to private v1.4.6 as reported |
-| [ClosureLens dashboard v2.1.0](https://github.com/adrianckc/ClosureLens-Public/releases/tag/v2.1.0) | [Source ZIP](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.1.0/ClosureLens-2.1.0-source.zip) | PolyForm Noncommercial; [146 public release tests](https://github.com/adrianckc/ClosureLens-Public/actions/runs/51705598828) per release documentation; human review |
+| [ClosureLens dashboard v2.2.0](https://github.com/adrianckc/ClosureLens-Public/releases/tag/v2.2.0) | [Source ZIP](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.2.0/ClosureLens-2.2.0-source.zip) | PolyForm Noncommercial; 146 local regressions and [main CI 5/5](https://github.com/adrianckc/ClosureLens-Public/actions/runs/52511162951); human review |
+| [MissedSignal v1.1.0](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.1.0) | [Offline interview kit](https://github.com/adrianckc/MissedSignal-Public/releases/download/v1.1.0/MissedSignal-v1.1.0-interview.zip) | Indexed Python, evidence search and baseline/trial separation; [main CI 6/6](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52511174209) |
 | [ClosureLens Review Engine v2.2.0](https://github.com/adrianckc/ClosureLens-Review-Engine/releases/tag/v2.2.0) | [Local MCP + Skill](https://github.com/adrianckc/ClosureLens-Review-Engine/blob/v2.2.0/docs/MCP.md) · [Python CLI/library](https://github.com/adrianckc/ClosureLens-Review-Engine#quick-start) | Apache-2.0 standalone source; [Windows/Linux, MCP and supply-chain checks](https://github.com/adrianckc/ClosureLens-Review-Engine/actions/runs/52415064509); [actual Codex invocation](https://github.com/adrianckc/ClosureLens-Review-Engine/blob/v2.2.0/docs/CODEX_SMOKE.md); separate from dashboard |
 | [SOC MCP Hub v1.0.0](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-mcp-v1.0.0) | [Local MCP + Skill](https://github.com/adrianckc/ClosureLens-Public/blob/soc-mcp-v1.0.0/soc_mcp/README.md) | Four pinned standalone analyzers, eight read-only tools; [Windows/Linux CI](https://github.com/adrianckc/ClosureLens-Public/actions/runs/52422402856), 17 full synthetic case comparisons and actual GPT-6.3 Astra calls; lab only |
 | [SOC Event Gateway v1.0.0](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-events-v1.0.0) | [Local signed webhook setup](https://github.com/adrianckc/ClosureLens-Public/blob/soc-events-v1.0.0/soc_events/README.md) | Five pinned analyzers; 34 full synthetic HTTP cases, [Windows/Linux CI](https://github.com/adrianckc/ClosureLens-Public/actions/runs/52435269839), HMAC, replay protection, durable deduplication, queues and native DFIR receipts; local lab only |
@@ -31,7 +32,7 @@ All four sets of records are synthetic. No live SIEM was connected.
 
 All checks refer to the stated editions and test scenarios. They do not establish production effectiveness or a guarantee of security. No licensing changes are implied.
 
-**Engineering update (2026-12-29):** [MissedSignal v1.0.1](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.0.1) now integrates indexed Python (no Rust). Windows replay-only benchmarks measured 9.90× sparse and 3.54× dense speedups; small cases are nearly unchanged. [192 regression tests per OS, 3,131 frozen report comparisons, browser and Docker](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52411118276). Synthetic results are not end-to-end speed claims.
+**Historical performance evidence (v1.0.1, 29 December 2026):** [MissedSignal v1.0.1](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.0.1) introduced indexed Python (no Rust). Windows replay-only benchmarks measured 9.90× sparse and 3.54× dense speedups; small cases are nearly unchanged. [192 regression tests per OS, 3,131 frozen report comparisons, browser and Docker](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52411118276). Synthetic results are not end-to-end speed claims.
 
 ## Three independent security-engineering labs (public release candidates)
 
@@ -45,15 +46,15 @@ These local-first Apache-2.0 projects extend the portfolio upstream of investiga
 
 Each release includes source ZIP, offline synthetic report and SHA-256 checksums. These are separate labs, not additional tools in the existing ClosureLens dashboard.
 
-## [SignalGuard AI v1.9](https://github.com/adrianckc/SignalGuard-AI-Public) · Checking AI suggestions against evidence
+## [SignalGuard AI v1.10](https://github.com/adrianckc/SignalGuard-AI-Public) · Checking AI suggestions against evidence
 
 **Can a gateway block justify closing an alert?** At 09:05, the analyst sees a block and a forwarded copy of the same decision. At 09:12, a late proxy record shows an allow. I built SignalGuard AI to help analysts check the suggestion against each record and explain what they still need to verify.
 
-**[Download the bilingual offline demo](https://github.com/adrianckc/SignalGuard-AI-Public/releases/download/v1.9-demo/demo.html)** and open the saved HTML file. Try the gateway and account cases, cite a record and save a bilingual handover. Choose an unaided review, evidence hints or a scripted AI example.
+**[Download the bilingual offline demo](https://github.com/adrianckc/SignalGuard-AI-Public/releases/download/v1.10-demo/demo.html)** and open the saved HTML file. Try the gateway and account cases, cite a record and save a bilingual handover. Choose an unaided review, evidence hints or a scripted AI example.
 
-The public demo uses synthetic IBM QRadar, Microsoft Sentinel, Splunk and Elastic views. It runs no model and takes no action. The full implementation with optional local AI stays private. [Demo terms](https://github.com/adrianckc/SignalGuard-AI-Public/blob/main/NOTICE.md) · [Release and checksum](https://github.com/adrianckc/SignalGuard-AI-Public/releases/tag/v1.9-demo)
+The public demo uses synthetic IBM QRadar, Microsoft Sentinel, Splunk and Elastic views. It runs no model and takes no action. The full implementation with optional local AI stays private. [Demo terms](https://github.com/adrianckc/SignalGuard-AI-Public/blob/v1.10-demo/NOTICE.md) · [Release and checksum](https://github.com/adrianckc/SignalGuard-AI-Public/releases/tag/v1.10-demo)
 
-[![SignalGuard AI v1.9 showing a late record that changes the analyst's review. Offline simulation by Adrian Choy.](https://raw.githubusercontent.com/adrianckc/SignalGuard-AI-Public/main/preview.png)](https://github.com/adrianckc/SignalGuard-AI-Public)
+[![SignalGuard AI v1.10 showing a late record that changes the analyst's review. Offline simulation by Adrian Choy.](https://raw.githubusercontent.com/adrianckc/SignalGuard-AI-Public/v1.10-demo/preview.png)](https://github.com/adrianckc/SignalGuard-AI-Public)
 
 ## [Signal Desk](https://github.com/adrianckc/SignalDesk-Public) · Vulnerability review
 
@@ -65,13 +66,17 @@ The public demo uses synthetic IBM QRadar, Microsoft Sentinel, Splunk and Elasti
 
 **59 → 283 of 392 notices.** On a fixed HKCERT and GovCERT.HK sample, I improved version-range coverage from **15.1% to 72.2%** between v1.3.1 and v1.3.2. A notice counts once when at least one product has a comparable range. [Recount the observations](https://github.com/adrianckc/SignalDesk-Public/blob/main/docs/method.md). The full implementation remains private. The [public demo has separate terms](https://github.com/adrianckc/SignalDesk-Public/blob/main/NOTICE.md).
 
-## ClosureLens v2.1.0 Stable
+## ClosureLens v2.2.0 Stable
 
 **Can the evidence support closing the case?** ClosureLens shows which claims still hold when new records arrive, what is missing and what a reviewer needs to check next. The reviewer makes the final decision.
 
-[**Download the source ZIP**](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.1.0/ClosureLens-2.1.0-source.zip) · [SHA-256](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.1.0/SHA256SUMS.txt) · [Release notes](https://github.com/adrianckc/ClosureLens-Public/releases/tag/v2.1.0) · [Windows and Linux setup](https://github.com/adrianckc/ClosureLens-Public/blob/v2.1.0/README.md)
+[**Download the source ZIP**](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.2.0/ClosureLens-2.2.0-source.zip) · [SHA-256](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.2.0/SHA256SUMS.txt) · [Release notes](https://github.com/adrianckc/ClosureLens-Public/releases/tag/v2.2.0) · [Windows and Linux setup](https://github.com/adrianckc/ClosureLens-Public/blob/v2.2.0/README.md)
 
-**Release checks · 25 December 2026** — The same [146 ClosureLens tests](https://github.com/adrianckc/ClosureLens-Public/actions/runs/51705598828) passed on Windows and Linux. [CodeQL](https://github.com/adrianckc/ClosureLens-Public/actions/runs/51705191290) and Gitleaks reported no findings. Neither pip-audit nor npm audit reported known vulnerabilities in the dependencies checked.
+**Release checks · 29 December 2026:** The release-labeled Windows build passed 146 regression tests, full browser/PDF workflow and seven offline engines. [Main CI (5/5)](https://github.com/adrianckc/ClosureLens-Public/actions/runs/52511162951) and [release tag CI (5/5)](https://github.com/adrianckc/ClosureLens-Public/actions/runs/52511812340) passed; [optional MCP (4/4)](https://github.com/adrianckc/ClosureLens-Public/actions/runs/52511812268) and [Event Gateway (3/3)](https://github.com/adrianckc/ClosureLens-Public/actions/runs/52511812227) also passed at the tag. LAB-008 review findings remained unchanged. [Detailed validation](docs/VALIDATION.md).
+
+[![Actual ClosureLens v2.2.0 review: four failed checks, decision Pending](https://raw.githubusercontent.com/adrianckc/ClosureLens-Public/v2.2.0/docs/review-overview.png)](https://github.com/adrianckc/ClosureLens-Public/blob/v2.2.0/docs/review-overview.png)
+
+**Historical v2.1.0 release checks · 25 December 2026** — The same [146 ClosureLens tests](https://github.com/adrianckc/ClosureLens-Public/actions/runs/51705598828) passed on Windows and Linux. [CodeQL](https://github.com/adrianckc/ClosureLens-Public/actions/runs/51705191290) and Gitleaks reported no findings. Neither pip-audit nor npm audit reported known vulnerabilities in the dependencies checked.
 
 ### Interactive Investigation Graph
 
@@ -86,7 +91,15 @@ The public demo uses synthetic IBM QRadar, Microsoft Sentinel, Splunk and Elasti
 
 Switch from **Evidence** to **Tools** in the local dashboard to open any of the eight tools. For example, follow a delivered message from ExposureLedger to BlockImpact to see which services might be affected by blocking its destination.
 
-[Follow the case](projects/ClosureLens/README.md) · [View all eight tools on the graph](images/graph-tools-en.png) · [Run the 90-second demo locally](https://github.com/adrianckc/ClosureLens-Public/blob/v2.1.0/INVESTIGATION_GRAPH.md)
+[Follow the case](projects/ClosureLens/README.md) · [View all eight tools on the graph](images/graph-tools-en.png) · [Run the 90-second demo locally](https://github.com/adrianckc/ClosureLens-Public/blob/v2.2.0/INVESTIGATION_GRAPH.md)
+
+## MissedSignal: detection replay workspace
+
+**MissedSignal v1.1.0 Stable (29 December 2026):** the selected run and baseline/trial distinction stay visible; evidence search is scoped to display. A modeled match is not a recorded alert. [Main CI (6/6)](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52511174209) and [release tag CI (6/6)](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52511827943) passed. [Download the updated offline interview kit](https://github.com/adrianckc/MissedSignal-Public/releases/download/v1.1.0/MissedSignal-v1.1.0-interview.zip) · [Release](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.1.0) · [Three-page English speaking notes](https://github.com/adrianckc/MissedSignal-Public/blob/v1.1.0/samples/portfolio/MissedSignal-v1.1.0-interview-en.pdf).
+
+[![Actual MissedSignal before/after browser captures at 1440, 768 and 390 px; synthetic case](images/missedsignal-ui-review-20261229.png)](images/missedsignal-ui-review-20261229.png)
+
+Actual candidate captures before the v1.1.0 release-label update; no live SIEM data. [Public UI verification record](https://github.com/adrianckc/MissedSignal-Public/blob/v1.1.0/docs/UI_REVIEW_CANDIDATE.md).
 
 ## What does each tool do?
 
@@ -94,8 +107,8 @@ Select a tool for a worked example, or GitHub for its code, tests and Docker set
 
 | Tool | How it helps | Source & tests |
 | --- | --- | --- |
-| [**MissedSignal**](projects/MissedSignal/README.md)<br>[漏報排查](projects/MissedSignal/README.zh-HK.md) | Helps analysts find out why the SIEM did not trigger an alert. | [GitHub](https://github.com/adrianckc/MissedSignal-Public) · [v1.0.2](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.0.2) · [CI](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52427121040) · [MCP + Skill](https://github.com/adrianckc/MissedSignal-Public/releases/tag/mcp-v1.0.0) · [Security maintenance](https://github.com/adrianckc/MissedSignal-Public/blob/v1.0.2/docs/DEPENDENCY_SECURITY.md) · [Webhook](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-events-v1.0.0) |
-| [**ClosureLens v2.1.0**](projects/ClosureLens/README.md)<br>[結案證據覆核](projects/ClosureLens/README.zh-HK.md) | Links each finding to its evidence so a reviewer can decide whether to close the case. | [GitHub](https://github.com/adrianckc/ClosureLens-Public) · [Webhook](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-events-v1.0.0) |
+| [**MissedSignal**](projects/MissedSignal/README.md)<br>[漏報排查](projects/MissedSignal/README.zh-HK.md) | Helps analysts find out why the SIEM did not trigger an alert. | [GitHub](https://github.com/adrianckc/MissedSignal-Public) · [v1.1.0](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.1.0) · [CI](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52511174209) · [MCP + Skill](https://github.com/adrianckc/MissedSignal-Public/releases/tag/mcp-v1.0.0) · [Security maintenance](https://github.com/adrianckc/MissedSignal-Public/blob/v1.0.2/docs/DEPENDENCY_SECURITY.md) · [Webhook](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-events-v1.0.0) |
+| [**ClosureLens v2.2.0**](projects/ClosureLens/README.md)<br>[結案證據覆核](projects/ClosureLens/README.zh-HK.md) | Links each finding to its evidence so a reviewer can decide whether to close the case. | [GitHub](https://github.com/adrianckc/ClosureLens-Public) · [Webhook](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-events-v1.0.0) |
 | [**ExposureLedger**](projects/ExposureLedger/README.md)<br>[外寄電郵追查](projects/ExposureLedger/README.zh-HK.md) | Traces emails to confirm which ones reached an external address. | [GitHub](https://github.com/adrianckc/ExposureLedger-Public) · [v1.0.1](https://github.com/adrianckc/ExposureLedger-Public/releases/tag/v1.0.1) · [CI](https://github.com/adrianckc/ExposureLedger-Public/actions/runs/52407761511) · [MCP](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-mcp-v1.0.0) · [Webhook](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-events-v1.0.0) |
 | [**BlockImpact**](projects/BlockImpact/README.md)<br>[封鎖影響評估](projects/BlockImpact/README.zh-HK.md) | Shows which systems could be affected by blocking a domain or IP address. | [GitHub](https://github.com/adrianckc/BlockImpact-Public) · [MCP](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-mcp-v1.0.0) |
 | [**SightImpact**](projects/SightImpact/README.md)<br>[日誌保留試算](projects/SightImpact/README.zh-HK.md) | Shows which alerts could be missed if logs are deleted sooner. | [GitHub](https://github.com/adrianckc/SightImpact-Public) · [v1.1.0](https://github.com/adrianckc/SightImpact-Public/releases/tag/v1.1.0) · [CI](https://github.com/adrianckc/SightImpact-Public/actions/runs/52346863506) · [MCP](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-mcp-v1.0.0) |

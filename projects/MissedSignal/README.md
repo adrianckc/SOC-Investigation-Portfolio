@@ -1,8 +1,14 @@
-# MissedSignal · Missed alert analysis
+# MissedSignal v1.1.0 · Missed alert analysis
 
 [← All eight projects](../../README.md) · [香港繁體中文](README.zh-HK.md) · **Offline simulation with synthetic data**
 
 [Source, tests and Docker guide](https://github.com/adrianckc/MissedSignal-Public) · [License](https://github.com/adrianckc/MissedSignal-Public/blob/main/LICENSE)
+
+**MissedSignal v1.1.0 Stable (29 December 2026):** the selected run and baseline/trial distinction stay visible; evidence search is scoped to display. A modeled match is not a recorded alert. [Main CI (6/6)](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52511174209) and [release tag CI (6/6)](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52511827943) passed. [Download the updated offline interview kit](https://github.com/adrianckc/MissedSignal-Public/releases/download/v1.1.0/MissedSignal-v1.1.0-interview.zip) · [Release](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.1.0) · [Three-page English speaking notes](https://github.com/adrianckc/MissedSignal-Public/blob/v1.1.0/samples/portfolio/MissedSignal-v1.1.0-interview-en.pdf).
+
+[![Actual MissedSignal before/after browser captures at 1440, 768 and 390 px; synthetic case](../../images/missedsignal-ui-review-20261229.png)](../../images/missedsignal-ui-review-20261229.png)
+
+Actual candidate captures before the v1.1.0 release-label update; no live SIEM data. [Public UI verification record](https://github.com/adrianckc/MissedSignal-Public/blob/v1.1.0/docs/UI_REVIEW_CANDIDATE.md).
 
 **MissedSignal helps analysts find out why the SIEM did not trigger an alert.**
 

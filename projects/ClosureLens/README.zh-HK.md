@@ -1,8 +1,8 @@
-# ClosureLens v2.1.0 Stable · 正式版
+# ClosureLens v2.2.0 Stable · 正式版
 
 [← 八個項目總覽](../../README.zh-HK.md) · [English](README.md)
 
-[**下載正式版原始碼 ZIP**](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.1.0/ClosureLens-2.1.0-source.zip) · [SHA-256 校驗碼](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.1.0/SHA256SUMS.txt) · [中英文版本說明](https://github.com/adrianckc/ClosureLens-Public/releases/tag/v2.1.0) · [原始碼、測試及 Docker 部署](https://github.com/adrianckc/ClosureLens-Public/blob/v2.1.0/README.zh-HK.md) · [署名及授權](https://github.com/adrianckc/ClosureLens-Public/blob/v2.1.0/NOTICE)
+[**下載正式版原始碼 ZIP**](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.2.0/ClosureLens-2.2.0-source.zip) · [SHA-256 校驗碼](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.2.0/SHA256SUMS.txt) · [中英文版本說明](https://github.com/adrianckc/ClosureLens-Public/releases/tag/v2.2.0) · [原始碼、測試及 Docker 部署](https://github.com/adrianckc/ClosureLens-Public/blob/v2.2.0/README.zh-HK.md) · [署名及授權](https://github.com/adrianckc/ClosureLens-Public/blob/v2.2.0/NOTICE)
 
 **ClosureLens 檢查現有證據是否足以結案。**
 
@@ -13,9 +13,9 @@
 
 ## 首次覆核後，哪項結論改變了？
 
-在 [Late evidence（遲到的證據）](https://github.com/adrianckc/ClosureLens-Public/blob/v2.1.0/examples/01%20Late%20evidence.json) 個案中，分析員在首次覆核後，才於 10:08 UTC 收到 10:01 UTC 的登入紀錄。從收據 `E2` 追查至事件 `EV-01`，便可確認「沒有成功登入」已不成立。多重驗證（MFA）請求遭拒的次數則維持為零。
+在 [Late evidence（遲到的證據）](https://github.com/adrianckc/ClosureLens-Public/blob/v2.2.0/examples/01%20Late%20evidence.json) 個案中，分析員在首次覆核後，才於 10:08 UTC 收到 10:01 UTC 的登入紀錄。從收據 `E2` 追查至事件 `EV-01`，便可確認「沒有成功登入」已不成立。多重驗證（MFA）請求遭拒的次數則維持為零。
 
-按[安裝指南](https://github.com/adrianckc/ClosureLens-Public/blob/v2.1.0/README.zh-HK.md)設定並啟用虛擬環境後，在解壓目錄執行 `python app.py "examples/01 Late evidence.json"`。預期結果為 **一項陳述仍獲支持、一項改判、兩項結案阻礙**。個案維持待覆核狀態，由人手決定是否結案。
+按[安裝指南](https://github.com/adrianckc/ClosureLens-Public/blob/v2.2.0/README.zh-HK.md)設定並啟用虛擬環境後，在解壓目錄執行 `python app.py "examples/01 Late evidence.json"`。預期結果為 **一項陳述仍獲支持、一項改判、兩項結案阻礙**。個案維持待覆核狀態，由人手決定是否結案。
 
 下文用另一宗個案 **LAB-008** 示範八個工具如何配合。
 
@@ -49,7 +49,13 @@
 
 圖中顯示**交更前**的狀態。下一更接手時，[ShiftTrace](../ShiftTrace/README.zh-HK.md) 會記錄跟進工作。[SightImpact](../SightImpact/README.zh-HK.md) 試算日誌保留期，[QueueTwin](../QueueTwin/README.zh-HK.md) 試算人手安排，[SecondLook](../SecondLook/README.zh-HK.md) 讓分析員練習結案判斷。這些試算及演練結果不會當作個案證據。
 
-## 發佈驗證 · 2026 年 12 月 25 日
+## 最新正式版驗收
+
+**發佈驗證 · 2026 年 12 月 29 日：** 正式版本 Windows 本機通過 146 項回歸測試、完整瀏覽器／PDF 流程和七個離線引擎檢查。[main CI（5/5）](https://github.com/adrianckc/ClosureLens-Public/actions/runs/52511162951)、[版本標籤 CI（5/5）](https://github.com/adrianckc/ClosureLens-Public/actions/runs/52511812340)，以及可選 [MCP（4/4）](https://github.com/adrianckc/ClosureLens-Public/actions/runs/52511812268) 和 [Event Gateway（3/3）](https://github.com/adrianckc/ClosureLens-Public/actions/runs/52511812227) 均通過；LAB-008 覆核結論不變。[詳細驗證](../../docs/VALIDATION.md)。
+
+[![ClosureLens v2.2.0 實際覆核畫面：四項檢查未通過，結案決定仍待覆核（英文介面）](https://raw.githubusercontent.com/adrianckc/ClosureLens-Public/v2.2.0/docs/review-overview.png)](https://github.com/adrianckc/ClosureLens-Public/blob/v2.2.0/docs/review-overview.png)
+
+## 歷史 v2.1.0 發佈驗證 · 2026 年 12 月 25 日
 
 - [Windows 及 Linux 自動化測試](https://github.com/adrianckc/ClosureLens-Public/actions/runs/51705598828)均通過同一套 146 項 ClosureLens 測試。發佈流程亦驗證了 Docker、中英文 PDF 報告及離線儀表板。
 - [CodeQL](https://github.com/adrianckc/ClosureLens-Public/actions/runs/51705191290) 掃描 Python、JavaScript/TypeScript 及 GitHub Actions，均無發現。Gitleaks 未發現外洩憑證，pip-audit 和 npm audit 在受檢套件中未發現已知漏洞。
@@ -57,9 +63,9 @@
 
 ## 在本機試用關聯圖
 
-以上圖片展示 v2.0 的關聯圖。按[中文說明啟動 ClosureLens](https://github.com/adrianckc/ClosureLens-Public/blob/v2.1.0/README.zh-HK.md)，在本機開啟 `/workflow?case=05-soc&tab=graph&lang=zh-HK&zone=HKT`，選擇「證據」或「工具」。在本機面試示範按「關聯圖」，亦可另開原始的 LAB-008 合成個案。本機 AI 預設關閉。
+以上圖片展示 v2.0 的關聯圖。按[中文說明啟動 ClosureLens](https://github.com/adrianckc/ClosureLens-Public/blob/v2.2.0/README.zh-HK.md)，在本機開啟 `/workflow?case=05-soc&tab=graph&lang=zh-HK&zone=HKT`，選擇「證據」或「工具」。在本機面試示範按「關聯圖」，亦可另開原始的 LAB-008 合成個案。本機 AI 預設關閉。
 
-[90 秒示範指南](https://github.com/adrianckc/ClosureLens-Public/blob/v2.1.0/INVESTIGATION_GRAPH.md) · [繁中遮蔽報告](https://github.com/adrianckc/ClosureLens-Public/blob/v2.1.0/samples/workflow/eight-zh-HK.pdf) · [English report](https://github.com/adrianckc/ClosureLens-Public/blob/v2.1.0/samples/workflow/eight-en.pdf)
+[90 秒示範指南](https://github.com/adrianckc/ClosureLens-Public/blob/v2.2.0/INVESTIGATION_GRAPH.md) · [繁中遮蔽報告](https://github.com/adrianckc/ClosureLens-Public/blob/v2.2.0/samples/workflow/eight-zh-HK.pdf) · [English report](https://github.com/adrianckc/ClosureLens-Public/blob/v2.2.0/samples/workflow/eight-en.pdf)
 
 ### 比較兩次覆核的結果
 
