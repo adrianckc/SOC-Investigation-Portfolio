@@ -4,7 +4,7 @@
 
 [查看原始碼、測試及 Docker 部署說明](https://github.com/adrianckc/BlockImpact-Public/blob/main/README.zh-HK.md) · [署名及授權](https://github.com/adrianckc/BlockImpact-Public/blob/main/NOTICE)
 
-**LAB-008**　·　[獨立繁中範例](https://github.com/adrianckc/BlockImpact-Public/blob/main/samples/BlockImpact-zh-HK.html) 使用另一組模擬資料。
+**LAB-008**　·　[獨立繁中範例的 HTML 原始碼](https://github.com/adrianckc/BlockImpact-Public/blob/main/samples/BlockImpact-zh-HK.html)使用另一組模擬資料。選取 GitHub 的 **Download raw file**，再用瀏覽器開啟已儲存的檔案。
 
 **BlockImpact 列出封鎖網域或 IP 地址後可能受影響的系統。**
 

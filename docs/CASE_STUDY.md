@@ -18,11 +18,9 @@ The rule models one successful event within (start, end]. A failed sign-in does 
 
 ## Replayed decisions
 
-| Execution | Original five-minute model | Ten-minute trial |
-| --- | --- | --- |
-| 10:05 | LATE_ARRIVAL | LATE_ARRIVAL |
-| 10:10 | BELOW_THRESHOLD | MATCH (EV-01) |
-| 10:15 | BELOW_THRESHOLD | BELOW_THRESHOLD |
+- **10:05** · Both the five-minute model and the ten-minute trial returned `LATE_ARRIVAL`.
+- **10:10** · The original five-minute model returned `BELOW_THRESHOLD`. The ten-minute trial returned `MATCH` (EV-01).
+- **10:15** · Both returned `BELOW_THRESHOLD`.
 
 The wider **trial** predicts a match at 10:10. It does not change the actual recorded alert counts, create a ticket, prove the cause of a real incident or authorize a production rule change.
 

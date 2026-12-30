@@ -27,7 +27,7 @@
 
 ## 快速入門 · 精選項目
 
-- 為何漏報？<br>[SOC 調查作品集](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/README.zh-HK.md) · [閱讀 LAB-001](docs/CASE_STUDY.zh-HK.md)
+- [為何漏報？閱讀 LAB-001](docs/CASE_STUDY.zh-HK.md)
 - AI 建議有何證據？<br>[SignalGuard AI v1.10-demo](https://github.com/adrianckc/SignalGuard-AI-Public/releases/tag/v1.10-demo) · [離線 HTML 示範](https://github.com/adrianckc/SignalGuard-AI-Public/releases/download/v1.10-demo/demo.html)
 - 先修補哪個漏洞？<br>[Signal Desk](https://github.com/adrianckc/SignalDesk-Public/blob/main/README.zh-HK.md) · [離線示範 ZIP](https://github.com/adrianckc/SignalDesk-Public/archive/refs/heads/main.zip)
 - 證據足夠結案嗎？<br>[ClosureLens 儀表板 v2.2.0](https://github.com/adrianckc/ClosureLens-Public/releases/tag/v2.2.0) · [原始碼 ZIP](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.2.0/ClosureLens-2.2.0-source.zip)

@@ -4,7 +4,7 @@
 
 [Source, tests and Docker guide](https://github.com/adrianckc/SightImpact-Public) · [License](https://github.com/adrianckc/SightImpact-Public/blob/main/LICENSE)
 
-**LAB-008** · The [standalone sample in Traditional Chinese](https://github.com/adrianckc/SightImpact-Public/blob/main/samples/SightImpact-zh-HK.html) uses a different dataset.
+**LAB-008** · The [standalone report (Traditional Chinese HTML source)](https://github.com/adrianckc/SightImpact-Public/blob/main/samples/SightImpact-zh-HK.html) uses a different dataset. Select **Download raw file** on GitHub and open the saved file in a browser.
 
 **SightImpact shows which alerts could be missed if logs are deleted sooner.**
 

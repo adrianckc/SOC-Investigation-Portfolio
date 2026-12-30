@@ -27,7 +27,7 @@ All four sets of records are synthetic. No live SIEM was connected.
 
 ## Start here · selected projects
 
-- Why was an alert missed?<br>[SOC Investigation Portfolio](https://github.com/adrianckc/SOC-Investigation-Portfolio) · [Read LAB-001](docs/CASE_STUDY.md)
+- [Why was an alert missed? Read LAB-001](docs/CASE_STUDY.md)
 - Does the evidence support the AI suggestion?<br>[SignalGuard AI v1.10-demo](https://github.com/adrianckc/SignalGuard-AI-Public/releases/tag/v1.10-demo) · [Offline HTML demo](https://github.com/adrianckc/SignalGuard-AI-Public/releases/download/v1.10-demo/demo.html)
 - Which vulnerability needs attention first?<br>[Signal Desk](https://github.com/adrianckc/SignalDesk-Public) · [Offline demo ZIP](https://github.com/adrianckc/SignalDesk-Public/archive/refs/heads/main.zip)
 - Can the case close?<br>[ClosureLens dashboard v2.2.0](https://github.com/adrianckc/ClosureLens-Public/releases/tag/v2.2.0) · [Source ZIP](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.2.0/ClosureLens-2.2.0-source.zip)
