@@ -28,13 +28,27 @@
 ## 快速入門 · 精選項目
 
 - [為何漏報？閱讀 LAB-001](docs/CASE_STUDY.zh-HK.md)
+
+### 離線體驗
+
+- 證據足夠結案嗎？<br>[ClosureLens 離線面試示範（ZIP）](https://adrianchoy.xyz/assets/ClosureLens-Interview.zip) · 解壓後用瀏覽器開啟 HTML，選「繁中」。
+
 - AI 建議有何證據？<br>[SignalGuard AI v1.10-demo](https://github.com/adrianckc/SignalGuard-AI-Public/releases/tag/v1.10-demo) · [離線 HTML 示範](https://github.com/adrianckc/SignalGuard-AI-Public/releases/download/v1.10-demo/demo.html)
+
 - 先修補哪個漏洞？<br>[Signal Desk](https://github.com/adrianckc/SignalDesk-Public/blob/main/README.zh-HK.md) · [離線示範 ZIP](https://github.com/adrianckc/SignalDesk-Public/archive/refs/heads/main.zip)
-- 證據足夠結案嗎？<br>[ClosureLens 儀表板 v2.2.0](https://github.com/adrianckc/ClosureLens-Public/releases/tag/v2.2.0) · [原始碼 ZIP](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.2.0/ClosureLens-2.2.0-source.zip)
+
 - 延長回溯有用嗎？<br>[MissedSignal v1.1.0](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.1.0) · [離線面試套件](https://github.com/adrianckc/MissedSignal-Public/releases/download/v1.1.0/MissedSignal-v1.1.0-interview.zip)
+
+### 技術驗證及原始碼
+
+- 儀表板如何運作？<br>[ClosureLens 儀表板 v2.2.0](https://github.com/adrianckc/ClosureLens-Public/releases/tag/v2.2.0) · [原始碼 ZIP](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.2.0/ClosureLens-2.2.0-source.zip)
+
 - 如何重現結案判斷？<br>[ClosureLens Review Engine v2.2.0](https://github.com/adrianckc/ClosureLens-Review-Engine/releases/tag/v2.2.0) · [本機 MCP + Skill](https://github.com/adrianckc/ClosureLens-Review-Engine/blob/v2.2.0/docs/MCP.md) · [CLI／程式庫](https://github.com/adrianckc/ClosureLens-Review-Engine#quick-start)
+
 - 如何唯讀查詢證據？<br>[SOC MCP Hub v1.0.0](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-mcp-v1.0.0) · [本機 MCP + Skill](https://github.com/adrianckc/ClosureLens-Public/blob/soc-mcp-v1.0.0/soc_mcp/README.md)
+
 - 如何接收已簽署事件？<br>[SOC Event Gateway v1.0.0](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-events-v1.0.0) · [本機簽署 Webhook](https://github.com/adrianckc/ClosureLens-Public/blob/soc-events-v1.0.0/soc_events/README.md)
+
 - 如何核對 Linux 紀錄？<br>[DFIR Lab Rust v0.3.1](https://github.com/adrianckc/DFIR-Lab-Rust/releases/tag/v0.3.1) · [MCP + Skill](https://github.com/adrianckc/DFIR-Lab-Rust/releases/tag/mcp-v1.0.0) · [原始碼建置](https://github.com/adrianckc/DFIR-Lab-Rust#build-and-try-the-offline-demo)
 
 <details>

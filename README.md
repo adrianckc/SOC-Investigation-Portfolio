@@ -28,13 +28,27 @@ All four sets of records are synthetic. No live SIEM was connected.
 ## Start here · selected projects
 
 - [Why was an alert missed? Read LAB-001](docs/CASE_STUDY.md)
+
+### Try a demo offline
+
+- Can the case close?<br>[ClosureLens interview demo (ZIP)](https://adrianchoy.xyz/assets/ClosureLens-Interview.zip) · Unzip and open the HTML in a desktop browser.
+
 - Does the evidence support the AI suggestion?<br>[SignalGuard AI v1.10-demo](https://github.com/adrianckc/SignalGuard-AI-Public/releases/tag/v1.10-demo) · [Offline HTML demo](https://github.com/adrianckc/SignalGuard-AI-Public/releases/download/v1.10-demo/demo.html)
+
 - Which vulnerability needs attention first?<br>[Signal Desk](https://github.com/adrianckc/SignalDesk-Public) · [Offline demo ZIP](https://github.com/adrianckc/SignalDesk-Public/archive/refs/heads/main.zip)
-- Can the case close?<br>[ClosureLens dashboard v2.2.0](https://github.com/adrianckc/ClosureLens-Public/releases/tag/v2.2.0) · [Source ZIP](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.2.0/ClosureLens-2.2.0-source.zip)
+
 - Would a longer lookback help?<br>[MissedSignal v1.1.0](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.1.0) · [Offline interview kit](https://github.com/adrianckc/MissedSignal-Public/releases/download/v1.1.0/MissedSignal-v1.1.0-interview.zip)
+
+### Verify the implementation
+
+- How does the dashboard work?<br>[ClosureLens dashboard v2.2.0](https://github.com/adrianckc/ClosureLens-Public/releases/tag/v2.2.0) · [Source ZIP](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.2.0/ClosureLens-2.2.0-source.zip)
+
 - Can I reproduce the review?<br>[ClosureLens Review Engine v2.2.0](https://github.com/adrianckc/ClosureLens-Review-Engine/releases/tag/v2.2.0) · [Local MCP + Skill](https://github.com/adrianckc/ClosureLens-Review-Engine/blob/v2.2.0/docs/MCP.md) · [Python CLI/library](https://github.com/adrianckc/ClosureLens-Review-Engine#quick-start)
+
 - How can I query evidence read-only?<br>[SOC MCP Hub v1.0.0](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-mcp-v1.0.0) · [Local MCP + Skill](https://github.com/adrianckc/ClosureLens-Public/blob/soc-mcp-v1.0.0/soc_mcp/README.md)
+
 - How do I receive signed events?<br>[SOC Event Gateway v1.0.0](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-events-v1.0.0) · [Local signed webhook setup](https://github.com/adrianckc/ClosureLens-Public/blob/soc-events-v1.0.0/soc_events/README.md)
+
 - How can I check Linux records?<br>[DFIR Lab Rust v0.3.1](https://github.com/adrianckc/DFIR-Lab-Rust/releases/tag/v0.3.1) · [MCP + Skill](https://github.com/adrianckc/DFIR-Lab-Rust/releases/tag/mcp-v1.0.0) · [Build from source](https://github.com/adrianckc/DFIR-Lab-Rust#build-and-try-the-offline-demo)
 
 <details>

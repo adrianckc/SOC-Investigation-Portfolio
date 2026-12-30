@@ -4,7 +4,9 @@
 
 [查看原始碼、測試及 Docker 部署說明](https://github.com/adrianckc/SightImpact-Public/blob/main/README.zh-HK.md) · [署名及授權](https://github.com/adrianckc/SightImpact-Public/blob/main/NOTICE)
 
-**LAB-008**　·　[獨立繁中範例的 HTML 原始碼](https://github.com/adrianckc/SightImpact-Public/blob/main/samples/SightImpact-zh-HK.html)使用另一組模擬資料。選取 GitHub 的 **Download raw file**，再用瀏覽器開啟已儲存的檔案。
+**LAB-008**　·　[下載獨立繁中範例（ZIP）](https://adrianchoy.xyz/assets/SightImpact-zh-HK.zip)，解壓後用瀏覽器開啟 HTML。範例使用另一組模擬資料。
+
+另可從 [HTML 原始碼](https://github.com/adrianckc/SightImpact-Public/blob/main/samples/SightImpact-zh-HK.html) 下載單檔。電腦選 **Download raw file**，手機在檔案工具列選 **⋯ → Download**。
 
 **SightImpact 指出提早刪除日誌可能令哪些警報無法觸發。**
 
