@@ -6,9 +6,9 @@
 
 以 ClosureLens v2.2.0 實際畫面示範合成案例。
 
-我開發本機優先的資訊保安工程工具，涵蓋 SOC 調查、證據覆核、偵測重播、漏洞評估及 Linux DFIR。我在正式環境管理過的 SIEM 是 IBM QRadar；Elastic 方面屬用戶經驗，Microsoft Sentinel、Splunk 及其他作品集視圖均屬合成模擬。
+我任職系統分析員，負責管理 IBM QRadar、設計偵測規則，並帶領四位分析程式員排查 SIEM 故障及處理保安事故。我在正式環境只管理過 IBM QRadar，Elastic 屬用戶經驗。
 
-八個 Python 工具共用 SOC 儀表板；另外的獨立項目涵蓋 AI 證據覆核、漏洞評估、獨立審核引擎及 Linux DFIR。
+我開發的八個 Python 工具共用一個 SOC 儀表板。Windows 和 Linux 鑑證工具及三個 SIEM 實驗工具均為獨立作品。
 
 **離線模擬**　IBM QRadar · Microsoft Sentinel · Splunk · Elastic
 
@@ -24,6 +24,42 @@
 **驗收證據：** [固定版本、CI、基準及限制](docs/VALIDATION.md)
 
 </details>
+
+## 從 Windows 警報追查原始證據
+
+**[SentinelTrace](https://github.com/adrianckc/SentinelTrace) · Rust · Windows x64** · [v1.1.0 免安裝版及校驗碼](https://github.com/adrianckc/SentinelTrace/releases/tag/v1.1.0)
+
+誰寫入檔案？之後是哪個程序連上網絡？我用 Rust 開發 SentinelTrace，把程序、檔案、登錄檔、DNS 和網絡事件放在同一條時間線上。
+
+1. 解壓整個 ZIP，開啟 `sentineltrace-desktop.exe`。預設示範不會啟動擷取。
+2. 在「告警中心」選取 **ST-007**，按「查看全部 6 項證據」。
+3. 核對父程序寫入檔案、子程序讀取檔案及建立 TCP 連線的先後次序。交更時可引用原始事件，單憑分數不足以判定入侵。
+
+<a id="investigation-labs"></a>
+
+## SIEM 沒有發出警報，應該先查甚麼？
+
+調校規則前，先核對規則依賴的資料。以下三個獨立工具各有合成案例，下載 HTML 報告後即可在本機開啟，毋須安裝工具。
+
+### 日誌有沒有送達？
+
+[SIEM Telemetry Health Auditor](https://github.com/adrianckc/SIEM-Telemetry-Health-Auditor) · [下載離線報告](https://github.com/adrianckc/SIEM-Telemetry-Health-Auditor/releases/download/v0.1.0-rc.1/synthetic-report.html)
+
+14 個必要來源中，10 個可配對到唯一的清單項目，但只有 1 個連同收集器一起通過健康檢查。先核對心跳訊號和最新事件時間，再判斷沒有警報是否正常。
+
+### 解析器有沒有讀對欄位？
+
+[AI Log Parser Evaluation Lab](https://github.com/adrianckc/AI-Log-Parser-Evaluation-Lab) · [下載離線報告](https://github.com/adrianckc/AI-Log-Parser-Evaluation-Lab/releases/download/v0.1.0-rc.1/synthetic-report.html)
+
+用預留樣本和不應匹配的紀錄，比較 AI 草稿與人手編寫的解析器。兩者在支援的測試案例均通過，未見 AI 在準確度上有優勢。
+
+### 哪些規則需要重測？
+
+[Detection Engineering Graph](https://github.com/adrianckc/Detection-Engineering-Graph) · [下載離線報告](https://github.com/adrianckc/Detection-Engineering-Graph/releases/download/v0.1.0-rc.1/synthetic-report.html)
+
+比較改動前後的快照，由有變動的共用條件反查依賴它的規則。示例列出 3 條需要重測的規則，實際有否失效仍要靠測試確認。
+
+三個工具均為 **v0.1.0-rc.1** 公開候選版。測試範圍及限制見下方驗證紀錄。
 
 ## 快速入門 · 精選項目
 
@@ -70,9 +106,9 @@
 
 **歷史效能證據（v1.0.1，2026-12-29）：** [MissedSignal v1.0.1](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.0.1) 採用 Python 索引，沒有加入 Rust。Windows 合成重播實測稀疏情境快 9.90 倍、密集快 3.54 倍，小型接近原速；[Windows/Linux 各 192 項測試、3,131 組完整報告對照，以及瀏覽器和 Docker 驗收](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52411118276)。並非整個應用程式速度保證。
 
-## 三個獨立安全工程實驗項目（公開候選版）
+## SIEM 實驗工具驗證及發佈紀錄
 
-以下三個 Apache-2.0 本地優先項目補充調查前的工作：確認遙測健康、核對偵測依賴變更，以及在依賴 AI parser 草稿前進行獨立驗證。全部為 **v0.1.0-rc.1**，只使用合成證據，Windows/Linux × Python 3.12/3.14 CI 通過。並未連接正式系統；原私人工具與資料保留。
+以下驗證使用合成案例，涵蓋 Windows、Linux 及 Python 3.12、3.14。三個項目均採用 Apache-2.0 授權。
 
 - [SIEM Telemetry Health Auditor](https://github.com/adrianckc/SIEM-Telemetry-Health-Auditor/releases/tag/v0.1.0-rc.1)<br>14 個必要預期來源，10 個唯一映射、1 個健康；並非偵測覆蓋。 [37 測試/平台](https://github.com/adrianckc/SIEM-Telemetry-Health-Auditor/blob/v0.1.0-rc.1/docs/VALIDATION.md) [4/4](https://github.com/adrianckc/SIEM-Telemetry-Health-Auditor/actions/runs/52483075800)
 - [Detection Engineering Graph](https://github.com/adrianckc/Detection-Engineering-Graph/releases/tag/v0.1.0-rc.1)<br>5 節點與 6 關聯變更、3 條保守覆核候選；非因果影響。 [36 測試/平台](https://github.com/adrianckc/Detection-Engineering-Graph/blob/v0.1.0-rc.1/docs/VALIDATION.md) [4/4](https://github.com/adrianckc/Detection-Engineering-Graph/actions/runs/52483213130)

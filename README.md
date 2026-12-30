@@ -6,9 +6,9 @@
 
 Actual ClosureLens v2.2.0 screens from a synthetic investigation.
 
-I build local-first security engineering tools for SOC investigations, evidence review, detection replay, vulnerability triage and Linux DFIR. My production SIEM administration experience is IBM QRadar; I use Elastic as an end user. Microsoft Sentinel, Splunk and the other portfolio views are synthetic simulations.
+I’m a Systems Analyst. I administer IBM QRadar, design detection rules and lead four Analyst Programmers in SIEM troubleshooting and incident response. IBM QRadar is the only SIEM I’ve administered in production. I use Elastic as an end user.
 
-Eight Python tools share the SOC dashboard. Separate projects cover AI evidence review, vulnerability triage, a standalone review engine and Linux DFIR.
+I built eight Python tools around one SOC dashboard. The Windows and Linux investigation tools and the three SIEM labs are independent projects.
 
 **Offline simulation** · IBM QRadar · Microsoft Sentinel · Splunk · Elastic
 
@@ -24,6 +24,42 @@ All four sets of records are synthetic. No live SIEM was connected.
 **Engineering evidence:** [Version-pinned validation, CI and benchmarks](docs/VALIDATION.md)
 
 </details>
+
+## From a Windows alert to the evidence
+
+**[SentinelTrace](https://github.com/adrianckc/SentinelTrace) · Rust · Windows x64** · [v1.1.0 portable ZIP and checksum](https://github.com/adrianckc/SentinelTrace/releases/tag/v1.1.0)
+
+Which process wrote the file, and which one connected to the network? I built SentinelTrace to put process, file, Registry, DNS and network events on one timeline.
+
+1. Extract the full ZIP and open `sentineltrace-desktop.exe`. The demo opens without starting a capture.
+2. In **Alerts**, choose **ST-007** and open all six evidence items.
+3. Compare the parent process writing the file with the child reading it and opening a TCP connection. Cite the original events in the handover. The score alone cannot establish a compromise.
+
+<a id="investigation-labs"></a>
+
+## When a SIEM alert is missing
+
+Before tuning a rule, check the data it depends on. Each lab below has its own synthetic case. Download any HTML report and open it locally without installing the tool.
+
+### Did the logs arrive?
+
+[SIEM Telemetry Health Auditor](https://github.com/adrianckc/SIEM-Telemetry-Health-Auditor) · [Download offline report](https://github.com/adrianckc/SIEM-Telemetry-Health-Auditor/releases/download/v0.1.0-rc.1/synthetic-report.html)
+
+Of 14 required sources, 10 matched a single inventory entry. Only one passed both source and collector health checks. Check the heartbeat and latest event time before treating silence as normal.
+
+### Did the parser read the right fields?
+
+[AI Log Parser Evaluation Lab](https://github.com/adrianckc/AI-Log-Parser-Evaluation-Lab) · [Download offline report](https://github.com/adrianckc/AI-Log-Parser-Evaluation-Lab/releases/download/v0.1.0-rc.1/synthetic-report.html)
+
+Compare an AI draft with a manual parser on held-out examples and unrelated records. Both passed the supported cases. The result gives no reason to prefer the AI draft on accuracy alone.
+
+### Which rules need another test?
+
+[Detection Engineering Graph](https://github.com/adrianckc/Detection-Engineering-Graph) · [Download offline report](https://github.com/adrianckc/Detection-Engineering-Graph/releases/download/v0.1.0-rc.1/synthetic-report.html)
+
+Compare two snapshots and follow dependencies back from changed building blocks. The example flags three rules to retest. The graph alone cannot tell you whether any of them failed.
+
+All three are **v0.1.0-rc.1** release candidates. See the validation links below for test scope and limitations.
 
 ## Start here · selected projects
 
@@ -70,9 +106,9 @@ All checks refer to the stated editions and test scenarios. They do not establis
 
 **Historical performance evidence (v1.0.1, 29 December 2026):** [MissedSignal v1.0.1](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.0.1) introduced indexed Python (no Rust). Windows replay-only benchmarks measured 9.90× sparse and 3.54× dense speedups; small cases are nearly unchanged. [192 regression tests per OS, 3,131 frozen report comparisons, browser and Docker](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52411118276). Synthetic results are not end-to-end speed claims.
 
-## Three independent security-engineering labs (public release candidates)
+## SIEM lab validation and release evidence
 
-These local-first Apache-2.0 projects extend the portfolio upstream of investigation: verify that telemetry is healthy, review detection dependencies, and test AI-proposed parsers before relying on their outputs. All three are **v0.1.0-rc.1**, use synthetic evidence only, and passed Windows/Linux × Python 3.12/3.14 CI. They are not connected to production systems; the original personal tools and data remain private.
+The following checks cover synthetic examples on Windows and Linux with Python 3.12 and 3.14. Each project is licensed under Apache-2.0.
 
 - [SIEM Telemetry Health Auditor](https://github.com/adrianckc/SIEM-Telemetry-Health-Auditor/releases/tag/v0.1.0-rc.1)<br>14 required expectations; 10 uniquely mapped and 1 healthy, not detection coverage. [37 tests per OS](https://github.com/adrianckc/SIEM-Telemetry-Health-Auditor/blob/v0.1.0-rc.1/docs/VALIDATION.md) [4/4](https://github.com/adrianckc/SIEM-Telemetry-Health-Auditor/actions/runs/52483075800)
 - [Detection Engineering Graph](https://github.com/adrianckc/Detection-Engineering-Graph/releases/tag/v0.1.0-rc.1)<br>Five node and six relationship changes; three conservative rule review candidates, not causal impact. [36 tests per OS](https://github.com/adrianckc/Detection-Engineering-Graph/blob/v0.1.0-rc.1/docs/VALIDATION.md) [4/4](https://github.com/adrianckc/Detection-Engineering-Graph/actions/runs/52483213130)
