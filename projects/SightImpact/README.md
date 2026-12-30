@@ -4,6 +4,8 @@
 
 [Source, tests and Docker guide](https://github.com/adrianckc/SightImpact-Public) · [License](https://github.com/adrianckc/SightImpact-Public/blob/main/LICENSE)
 
+**LAB-008** · The [standalone sample in Traditional Chinese](https://github.com/adrianckc/SightImpact-Public/blob/main/samples/SightImpact-zh-HK.html) uses a different dataset.
+
 **SightImpact shows which alerts could be missed if logs are deleted sooner.**
 
 SightImpact lets a team compare log collection and retention options. It checks whether each rule still has the data it needs for each system it monitors. For example, a rule that needs a month of sign-ins cannot run its full check with a week of history.
@@ -13,12 +15,13 @@ SightImpact lets a team compare log collection and retention options. It checks 
 
 ## Seven days or thirty?
 
-I kept 100% of the sign-in records in each time period and changed how long they were stored. The example tests 11 combinations of a rule and a system. Each counts as covered when the rule has the necessary data for that system.
+I kept 100% of sign-in records in LAB-008 and varied only the retention period. Each check covers one **asset × detection technique** pair. A pair is covered if at least one rule can still detect that technique on that asset. Multiple rules for the same pair count once.
 
-| Retention | Combinations covered | Monthly saving compared with 90 days |
-| --- | ---: | ---: |
-| 7 days | 6 of 11 | HK$29.88 |
-| 30 days | 11 of 11 | HK$21.60 |
+Monthly savings are relative to 90 days.
+
+- **7 days** · 6 of 11 covered · HK$29.88 saved.
+- **30 days (recommended for review)** · 11 of 11 covered · HK$21.60 saved.
+- **90 days** · 11 of 11 covered · HK$0.00 difference.
 
 **My choice for review** · Keeping 30 days costs HK$8.28 more per month than keeping seven. It preserves five additional checks, including two for critical systems. I would verify the organisation’s retention requirements before proposing a change.
 

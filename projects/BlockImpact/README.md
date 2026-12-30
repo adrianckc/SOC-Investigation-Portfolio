@@ -4,6 +4,8 @@
 
 [Source, tests and Docker guide](https://github.com/adrianckc/BlockImpact-Public) · [License](https://github.com/adrianckc/BlockImpact-Public/blob/main/LICENSE)
 
+**LAB-008** · The [standalone sample in Traditional Chinese](https://github.com/adrianckc/BlockImpact-Public/blob/main/samples/BlockImpact-zh-HK.html) uses a different dataset.
+
 **BlockImpact shows which systems could be affected by blocking a domain or IP address.**
 
 BlockImpact helps an analyst assess a proposed domain or IP block before requesting a change. It checks who has been connecting to the destination and whether an approved exception applies. It cannot apply a block.

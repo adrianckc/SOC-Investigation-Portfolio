@@ -2,6 +2,10 @@
 
 [English](README.md) · **香港繁體中文** · [@adrianckc](https://github.com/adrianckc)
 
+**[55 秒求職精華（MP4）](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/download/closurelens-demo-v2.2.0-cinetic/ClosureLens_v2.2.0_Cinetic_LinkedIn_55s.mp4)**　·　[閱讀 LAB-008 郵箱調查](projects/ClosureLens/README.zh-HK.md#lab-008)
+
+以 ClosureLens v2.2.0 實際畫面示範合成案例。
+
 我開發本機優先的資訊保安工程工具，涵蓋 SOC 調查、證據覆核、偵測重播、漏洞評估及 Linux DFIR。我在正式環境管理過的 SIEM 是 IBM QRadar；Elastic 方面屬用戶經驗，Microsoft Sentinel、Splunk 及其他作品集視圖均屬合成模擬。
 
 八個 Python 工具共用 SOC 儀表板；另外的獨立項目涵蓋 AI 證據覆核、漏洞評估、獨立審核引擎及 Linux DFIR。
@@ -10,25 +14,43 @@
 
 四組匯出紀錄均為合成資料，沒有連接實際運作的 SIEM。
 
-**旗艦示範（ClosureLens v2.2.0）：** [55 秒求職精華（MP4）](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/download/closurelens-demo-v2.2.0-cinetic/ClosureLens_v2.2.0_Cinetic_LinkedIn_55s.mp4) · [3 分 50 秒完整英文配音示範（MP4）](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/download/closurelens-demo-v2.2.0-cinetic/ClosureLens_v2.2.0_Cinetic_Full_Demo.mp4) · [字幕及 SHA-256 校驗碼](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/tag/closurelens-demo-v2.2.0-cinetic)。以實際 v2.2.0 程式畫面演示合成 SOC 案例。[歷史 v2.1.0 示範](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/tag/closurelens-demo-v2.1.0)。
+<details>
+<summary>完整示範、字幕及技術驗證</summary>
+
+[3 分 50 秒完整英文配音示範（MP4）](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/download/closurelens-demo-v2.2.0-cinetic/ClosureLens_v2.2.0_Cinetic_Full_Demo.mp4) · [字幕及 SHA-256 校驗碼](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/tag/closurelens-demo-v2.2.0-cinetic) · [歷史 v2.1.0 示範](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/tag/closurelens-demo-v2.1.0)
 
 **技術文章（英文）：** [When AI Says an Alert Is Safe: Why SOC Closure Still Needs Evidence](docs/WHEN_AI_SAYS_AN_ALERT_IS_SAFE.md) · 以合成案例說明 AI 建議結案時為何仍須核對證據。
 
 **驗收證據：** [固定版本、CI、基準及限制](docs/VALIDATION.md)
 
+</details>
+
 ## 快速入門 · 精選項目
 
-| 項目 | 入門方式 | 公開範圍及驗證 |
-| --- | --- | --- |
-| [SOC 調查作品集](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/README.zh-HK.md) | [直接閱讀合成案例](docs/CASE_STUDY.zh-HK.md) | 八個工具採用 PolyForm Noncommercial；合成紀錄，沒有正式 SIEM 連線 |
-| [SignalGuard AI v1.10-demo](https://github.com/adrianckc/SignalGuard-AI-Public/releases/tag/v1.10-demo) | [離線 HTML 示範](https://github.com/adrianckc/SignalGuard-AI-Public/releases/download/v1.10-demo/demo.html) | 預設提示；120 種離線功能組合及 [CI](https://github.com/adrianckc/SignalGuard-AI-Public/actions/runs/52511185314)，非模型準確率 |
-| [Signal Desk](https://github.com/adrianckc/SignalDesk-Public/blob/main/README.zh-HK.md) | [離線示範 ZIP](https://github.com/adrianckc/SignalDesk-Public/archive/refs/heads/main.zip) | 公開示範沒有授予軟件授權；六項歷史統計重算測試；私人版 v1.4.6 記錄的 251 項測試及 23 個來源另計 |
-| [ClosureLens 儀表板 v2.2.0](https://github.com/adrianckc/ClosureLens-Public/releases/tag/v2.2.0) | [原始碼 ZIP](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.2.0/ClosureLens-2.2.0-source.zip) | PolyForm Noncommercial；146 項本機回歸、[main CI 5/5](https://github.com/adrianckc/ClosureLens-Public/actions/runs/52511162951)；人工覆核 |
-| [MissedSignal v1.1.0](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.1.0) | [離線面試套件](https://github.com/adrianckc/MissedSignal-Public/releases/download/v1.1.0/MissedSignal-v1.1.0-interview.zip) | Python 索引、證據搜尋、原始與試行分隔；[main CI 6/6](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52511174209) |
-| [ClosureLens Review Engine v2.2.0](https://github.com/adrianckc/ClosureLens-Review-Engine/releases/tag/v2.2.0) | [本機 MCP + Skill](https://github.com/adrianckc/ClosureLens-Review-Engine/blob/v2.2.0/docs/MCP.md) · [CLI／程式庫](https://github.com/adrianckc/ClosureLens-Review-Engine#quick-start) | Apache-2.0 獨立原始碼；[Windows/Linux、MCP 和供應鏈驗收](https://github.com/adrianckc/ClosureLens-Review-Engine/actions/runs/52415064509)；[實際 Codex 調用](https://github.com/adrianckc/ClosureLens-Review-Engine/blob/v2.2.0/docs/CODEX_SMOKE.md)；與儀表板分開 |
-| [SOC MCP Hub v1.0.0](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-mcp-v1.0.0) | [本機 MCP + Skill](https://github.com/adrianckc/ClosureLens-Public/blob/soc-mcp-v1.0.0/soc_mcp/README.md) | 4 個獨立分析引擎、8 個唯讀工具；[Windows／Linux 驗收](https://github.com/adrianckc/ClosureLens-Public/actions/runs/52422402856)、17 個完整合成案例比對及實際 GPT-6.3 Astra 調用；非正式環境 |
-| [SOC Event Gateway v1.0.0](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-events-v1.0.0) | [本機簽署 Webhook](https://github.com/adrianckc/ClosureLens-Public/blob/soc-events-v1.0.0/soc_events/README.md) | 5 個固定分析引擎；34 個合成 HTTP 案例、[Windows／Linux 驗收](https://github.com/adrianckc/ClosureLens-Public/actions/runs/52435269839)，簽署、防重播、去重、持久佇列及 Rust 收據；僅限本機示範 |
-| [DFIR Lab Rust v0.3.1](https://github.com/adrianckc/DFIR-Lab-Rust/releases/tag/v0.3.1) · [MCP + Skill](https://github.com/adrianckc/DFIR-Lab-Rust/releases/tag/mcp-v1.0.0) | [原始碼建置](https://github.com/adrianckc/DFIR-Lab-Rust#build-and-try-the-offline-demo) | Apache-2.0 離線原始碼 lab；[Windows/Linux 檢查](https://github.com/adrianckc/DFIR-Lab-Rust/actions/runs/52346728368)；有限範圍的合成 journal、auth、audit 紀錄 |
+- 為何漏報？<br>[SOC 調查作品集](https://github.com/adrianckc/SOC-Investigation-Portfolio/blob/main/README.zh-HK.md) · [閱讀 LAB-001](docs/CASE_STUDY.zh-HK.md)
+- AI 建議有何證據？<br>[SignalGuard AI v1.10-demo](https://github.com/adrianckc/SignalGuard-AI-Public/releases/tag/v1.10-demo) · [離線 HTML 示範](https://github.com/adrianckc/SignalGuard-AI-Public/releases/download/v1.10-demo/demo.html)
+- 先修補哪個漏洞？<br>[Signal Desk](https://github.com/adrianckc/SignalDesk-Public/blob/main/README.zh-HK.md) · [離線示範 ZIP](https://github.com/adrianckc/SignalDesk-Public/archive/refs/heads/main.zip)
+- 證據足夠結案嗎？<br>[ClosureLens 儀表板 v2.2.0](https://github.com/adrianckc/ClosureLens-Public/releases/tag/v2.2.0) · [原始碼 ZIP](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.2.0/ClosureLens-2.2.0-source.zip)
+- 延長回溯有用嗎？<br>[MissedSignal v1.1.0](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.1.0) · [離線面試套件](https://github.com/adrianckc/MissedSignal-Public/releases/download/v1.1.0/MissedSignal-v1.1.0-interview.zip)
+- 如何重現結案判斷？<br>[ClosureLens Review Engine v2.2.0](https://github.com/adrianckc/ClosureLens-Review-Engine/releases/tag/v2.2.0) · [本機 MCP + Skill](https://github.com/adrianckc/ClosureLens-Review-Engine/blob/v2.2.0/docs/MCP.md) · [CLI／程式庫](https://github.com/adrianckc/ClosureLens-Review-Engine#quick-start)
+- 如何唯讀查詢證據？<br>[SOC MCP Hub v1.0.0](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-mcp-v1.0.0) · [本機 MCP + Skill](https://github.com/adrianckc/ClosureLens-Public/blob/soc-mcp-v1.0.0/soc_mcp/README.md)
+- 如何接收已簽署事件？<br>[SOC Event Gateway v1.0.0](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-events-v1.0.0) · [本機簽署 Webhook](https://github.com/adrianckc/ClosureLens-Public/blob/soc-events-v1.0.0/soc_events/README.md)
+- 如何核對 Linux 紀錄？<br>[DFIR Lab Rust v0.3.1](https://github.com/adrianckc/DFIR-Lab-Rust/releases/tag/v0.3.1) · [MCP + Skill](https://github.com/adrianckc/DFIR-Lab-Rust/releases/tag/mcp-v1.0.0) · [原始碼建置](https://github.com/adrianckc/DFIR-Lab-Rust#build-and-try-the-offline-demo)
+
+<details>
+<summary>公開範圍、授權及驗證紀錄</summary>
+
+- SOC 調查作品集<br>八個工具採用 PolyForm Noncommercial；合成紀錄，沒有正式 SIEM 連線
+- SignalGuard AI v1.10-demo<br>預設提示；120 種離線功能組合及 [CI](https://github.com/adrianckc/SignalGuard-AI-Public/actions/runs/52511185314)，非模型準確率
+- Signal Desk<br>公開示範沒有授予軟件授權；六項歷史統計重算測試；私人版 v1.4.6 記錄的 251 項測試及 23 個來源另計
+- ClosureLens 儀表板 v2.2.0<br>PolyForm Noncommercial；146 項本機回歸、[main CI 5/5](https://github.com/adrianckc/ClosureLens-Public/actions/runs/52511162951)；人工覆核
+- MissedSignal v1.1.0<br>Python 索引、證據搜尋、原始與試行分隔；[main CI 6/6](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52511174209)
+- ClosureLens Review Engine v2.2.0<br>Apache-2.0 獨立原始碼；[Windows/Linux、MCP 和供應鏈驗收](https://github.com/adrianckc/ClosureLens-Review-Engine/actions/runs/52415064509)；[實際 Codex 調用](https://github.com/adrianckc/ClosureLens-Review-Engine/blob/v2.2.0/docs/CODEX_SMOKE.md)；與儀表板分開
+- SOC MCP Hub v1.0.0<br>4 個獨立分析引擎、8 個唯讀工具；[Windows／Linux 驗收](https://github.com/adrianckc/ClosureLens-Public/actions/runs/52422402856)、17 個完整合成案例比對及實際 GPT-6.3 Astra 調用；非正式環境
+- SOC Event Gateway v1.0.0<br>5 個固定分析引擎；34 個合成 HTTP 案例、[Windows／Linux 驗收](https://github.com/adrianckc/ClosureLens-Public/actions/runs/52435269839)，簽署、防重播、去重、持久佇列及 Rust 收據；僅限本機示範
+- DFIR Lab Rust v0.3.1 · MCP + Skill<br>Apache-2.0 離線原始碼 lab；[Windows/Linux 檢查](https://github.com/adrianckc/DFIR-Lab-Rust/actions/runs/52346728368)；有限範圍的合成 journal、auth、audit 紀錄
+
+</details>
 
 以上驗證只適用所列版本及測試情境，並非正式環境成效或安全保證；原有授權不變。
 
@@ -38,11 +60,9 @@
 
 以下三個 Apache-2.0 本地優先項目補充調查前的工作：確認遙測健康、核對偵測依賴變更，以及在依賴 AI parser 草稿前進行獨立驗證。全部為 **v0.1.0-rc.1**，只使用合成證據，Windows/Linux × Python 3.12/3.14 CI 通過。並未連接正式系統；原私人工具與資料保留。
 
-| 項目 | 本地驗證及用途 | GitHub CI |
-| --- | --- | --- |
-| [SIEM Telemetry Health Auditor](https://github.com/adrianckc/SIEM-Telemetry-Health-Auditor/releases/tag/v0.1.0-rc.1) | 14 個必要預期來源，10 個唯一映射、1 個健康；並非偵測覆蓋。 [37 測試/平台](https://github.com/adrianckc/SIEM-Telemetry-Health-Auditor/blob/v0.1.0-rc.1/docs/VALIDATION.md) | [4/4](https://github.com/adrianckc/SIEM-Telemetry-Health-Auditor/actions/runs/52483075800) |
-| [Detection Engineering Graph](https://github.com/adrianckc/Detection-Engineering-Graph/releases/tag/v0.1.0-rc.1) | 5 節點與 6 關聯變更、3 條保守覆核候選；非因果影響。 [36 測試/平台](https://github.com/adrianckc/Detection-Engineering-Graph/blob/v0.1.0-rc.1/docs/VALIDATION.md) | [4/4](https://github.com/adrianckc/Detection-Engineering-Graph/actions/runs/52483213130) |
-| [AI Log Parser Evaluation Lab](https://github.com/adrianckc/AI-Log-Parser-Evaluation-Lab/releases/tag/v0.1.0-rc.1) | 本地 Qwen3.8 兩輪 104/104 欄位、0/64 負例誤匹配；人工 baseline 同樣準確，48 個獨特支援 holdout，非正式環境準確率。 [33 測試/平台](https://github.com/adrianckc/AI-Log-Parser-Evaluation-Lab/blob/v0.1.0-rc.1/docs/VALIDATION.md) | [4/4](https://github.com/adrianckc/AI-Log-Parser-Evaluation-Lab/actions/runs/52483439822) |
+- [SIEM Telemetry Health Auditor](https://github.com/adrianckc/SIEM-Telemetry-Health-Auditor/releases/tag/v0.1.0-rc.1)<br>14 個必要預期來源，10 個唯一映射、1 個健康；並非偵測覆蓋。 [37 測試/平台](https://github.com/adrianckc/SIEM-Telemetry-Health-Auditor/blob/v0.1.0-rc.1/docs/VALIDATION.md) [4/4](https://github.com/adrianckc/SIEM-Telemetry-Health-Auditor/actions/runs/52483075800)
+- [Detection Engineering Graph](https://github.com/adrianckc/Detection-Engineering-Graph/releases/tag/v0.1.0-rc.1)<br>5 節點與 6 關聯變更、3 條保守覆核候選；非因果影響。 [36 測試/平台](https://github.com/adrianckc/Detection-Engineering-Graph/blob/v0.1.0-rc.1/docs/VALIDATION.md) [4/4](https://github.com/adrianckc/Detection-Engineering-Graph/actions/runs/52483213130)
+- [AI Log Parser Evaluation Lab](https://github.com/adrianckc/AI-Log-Parser-Evaluation-Lab/releases/tag/v0.1.0-rc.1)<br>本地 Qwen3.8 兩輪 104/104 欄位、0/64 負例誤匹配；人工 baseline 同樣準確，48 個獨特支援 holdout，非正式環境準確率。 [33 測試/平台](https://github.com/adrianckc/AI-Log-Parser-Evaluation-Lab/blob/v0.1.0-rc.1/docs/VALIDATION.md) [4/4](https://github.com/adrianckc/AI-Log-Parser-Evaluation-Lab/actions/runs/52483439822)
 
 每個 Release 均提供 source ZIP、離線合成報告及 SHA-256 校驗碼；這三個獨立 lab 不屬於 ClosureLens dashboard 原有八個工具。
 
@@ -80,6 +100,8 @@
 
 ### 互動調查關聯圖
 
+圖解採用 **v2.0** 畫面。上方列出儀表板版本，兩者可獨立更新。
+
 **四份紀錄，三個事件。** 在這宗財務郵箱個案中，Sentinel 記錄了轉寄規則，Splunk 記錄了郵件送達。QRadar 和 Elastic 則記錄了 **同一次登入**。在互動調查關聯圖（Interactive Investigation Graph）選取「成功登入」，就能核對兩份紀錄，避免重複計算。
 
 <a href="images/graph-evidence-zh-HK.png">
@@ -97,7 +119,13 @@
 
 **MissedSignal v1.1.0 正式版（29/12/2026）：** 選定執行、原始與試行結果分開顯示，支援證據搜尋；模擬命中並非原有警報。正式版 [main CI（6/6）](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52511174209)、[版本標籤 CI（6/6）](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52511827943)。[下載新版離線面試套件](https://github.com/adrianckc/MissedSignal-Public/releases/download/v1.1.0/MissedSignal-v1.1.0-interview.zip) · [正式版](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.1.0) · [中文三頁面試講稿](https://github.com/adrianckc/MissedSignal-Public/blob/v1.1.0/samples/portfolio/MissedSignal-v1.1.0-interview-zh-HK.pdf)。
 
-[![MissedSignal 真實介面改善前後比較，1440、768、390 px（英文合成案例）](images/missedsignal-ui-review-20261229.png)](images/missedsignal-ui-review-20261229.png)
+**10:01 登入 → 10:05 尚未可查 → 10:08 可查。** 10:10 再查前五分鐘，已錯過這次登入。
+
+![LAB-008 · 漏報重播（UTC）](images/lab008-replay-zh-HK.png)
+
+LAB-008 · 漏報重播（UTC） · [完整桌面時間線](images/qradar-zh-HK.png)
+
+[完整介面對照圖（桌面、平板及手機）](images/missedsignal-ui-review-20261229.png)
 
 改善前後實際瀏覽器截圖，攝於 v1.1.0 正式版本標籤更新前；合成資料，非真實 SIEM。[公開驗收記錄](https://github.com/adrianckc/MissedSignal-Public/blob/v1.1.0/docs/UI_REVIEW_CANDIDATE.md)。
 
@@ -105,16 +133,14 @@
 
 按工具名稱查看個案和截圖，或按 GitHub 閱讀原始碼、測試及 Docker 部署說明。[ClosureLens 公開版](https://github.com/adrianckc/ClosureLens-Public/blob/main/README.zh-HK.md) 提供統一儀表板及面試導覽 `/workflow/interview`。本機 AI 預設關閉。
 
-| 工具 | 解決甚麼問題？ | 原始碼與測試 |
-| --- | --- | --- |
-| [**MissedSignal**](projects/MissedSignal/README.zh-HK.md)<br>漏報排查 | 協助分析員查明 SIEM 為何沒有發出警報。 | [GitHub](https://github.com/adrianckc/MissedSignal-Public/blob/main/README.zh-HK.md) · [v1.1.0](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.1.0) · [CI 驗收](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52511174209) · [MCP + Skill](https://github.com/adrianckc/MissedSignal-Public/releases/tag/mcp-v1.0.0) · [安全維護](https://github.com/adrianckc/MissedSignal-Public/blob/v1.0.2/docs/DEPENDENCY_SECURITY.md) · [Webhook](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-events-v1.0.0) |
-| [**ClosureLens v2.2.0**](projects/ClosureLens/README.zh-HK.md)<br>結案證據覆核 | 把每項調查結論連到相關證據，讓覆核員判斷能否結案。 | [GitHub](https://github.com/adrianckc/ClosureLens-Public/blob/main/README.zh-HK.md) · [Webhook](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-events-v1.0.0) |
-| [**ExposureLedger**](projects/ExposureLedger/README.zh-HK.md)<br>外寄電郵追查 | 追查哪些電郵已送達外部地址。 | [GitHub](https://github.com/adrianckc/ExposureLedger-Public/blob/main/README.zh-HK.md) · [v1.0.1](https://github.com/adrianckc/ExposureLedger-Public/releases/tag/v1.0.1) · [CI 驗收](https://github.com/adrianckc/ExposureLedger-Public/actions/runs/52407761511) · [MCP](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-mcp-v1.0.0) · [Webhook](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-events-v1.0.0) |
-| [**BlockImpact**](projects/BlockImpact/README.zh-HK.md)<br>封鎖影響評估 | 列出封鎖網域或 IP 地址後可能受影響的系統。 | [GitHub](https://github.com/adrianckc/BlockImpact-Public/blob/main/README.zh-HK.md) · [MCP](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-mcp-v1.0.0) |
-| [**SightImpact**](projects/SightImpact/README.zh-HK.md)<br>日誌保留試算 | 指出提早刪除日誌可能令哪些警報無法觸發。 | [GitHub](https://github.com/adrianckc/SightImpact-Public/blob/main/README.zh-HK.md) · [v1.1.0](https://github.com/adrianckc/SightImpact-Public/releases/tag/v1.1.0) · [CI 驗收](https://github.com/adrianckc/SightImpact-Public/actions/runs/52346863506) · [MCP](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-mcp-v1.0.0) |
-| [**QueueTwin**](projects/QueueTwin/README.zh-HK.md)<br>人手與積壓試算 | 估算不同人手安排下，會有多少警報仍待處理。 | [GitHub](https://github.com/adrianckc/QueueTwin-Public/blob/main/README.zh-HK.md) · [v1.1.0](https://github.com/adrianckc/QueueTwin-Public/releases/tag/v1.1.0) · [CI 驗收](https://github.com/adrianckc/QueueTwin-Public/actions/runs/52408237455) · [MCP](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-mcp-v1.0.0) |
-| [**SecondLook**](projects/SecondLook/README.zh-HK.md)<br>結案判斷演練 | 測試催促結案會否改變分析員的判斷。 | [GitHub](https://github.com/adrianckc/SecondLook-Public/blob/main/README.zh-HK.md) · [v1.0.0](https://github.com/adrianckc/SecondLook-Public/releases/tag/v1.0.0) · [Skill](https://github.com/adrianckc/SecondLook-Public/blob/v1.0.0/.agents/skills/secondlook-decision-rehearsal/SKILL.md) · [CI](https://github.com/adrianckc/SecondLook-Public/actions/runs/52423614386) |
-| [**ShiftTrace**](projects/ShiftTrace/README.zh-HK.md)<br>交更工作追蹤 | 列出每項未完成工作的負責人和限期，方便下一更跟進。 | [GitHub](https://github.com/adrianckc/ShiftTrace-Public/blob/main/README.zh-HK.md) · [v1.0.0](https://github.com/adrianckc/ShiftTrace-Public/releases/tag/v1.0.0) · [Skill](https://github.com/adrianckc/ShiftTrace-Public/blob/v1.0.0/.agents/skills/shifttrace-handover/SKILL.md) · [CI](https://github.com/adrianckc/ShiftTrace-Public/actions/runs/52424412901) · [Webhook](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-events-v1.0.0) |
+- [**MissedSignal**](projects/MissedSignal/README.zh-HK.md) · 漏報排查<br>協助分析員查明 SIEM 為何沒有發出警報。 [GitHub](https://github.com/adrianckc/MissedSignal-Public/blob/main/README.zh-HK.md) · [v1.1.0](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.1.0) · [CI 驗收](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52511174209) · [MCP + Skill](https://github.com/adrianckc/MissedSignal-Public/releases/tag/mcp-v1.0.0) · [安全維護](https://github.com/adrianckc/MissedSignal-Public/blob/v1.0.2/docs/DEPENDENCY_SECURITY.md) · [Webhook](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-events-v1.0.0)
+- [**ClosureLens v2.2.0**](projects/ClosureLens/README.zh-HK.md) · 結案證據覆核<br>把每項調查結論連到相關證據，讓覆核員判斷能否結案。 [GitHub](https://github.com/adrianckc/ClosureLens-Public/blob/main/README.zh-HK.md) · [Webhook](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-events-v1.0.0)
+- [**ExposureLedger**](projects/ExposureLedger/README.zh-HK.md) · 外寄電郵追查<br>追查哪些電郵已送達外部地址。 [GitHub](https://github.com/adrianckc/ExposureLedger-Public/blob/main/README.zh-HK.md) · [v1.0.1](https://github.com/adrianckc/ExposureLedger-Public/releases/tag/v1.0.1) · [CI 驗收](https://github.com/adrianckc/ExposureLedger-Public/actions/runs/52407761511) · [MCP](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-mcp-v1.0.0) · [Webhook](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-events-v1.0.0)
+- [**BlockImpact**](projects/BlockImpact/README.zh-HK.md) · 封鎖影響評估<br>列出封鎖網域或 IP 地址後可能受影響的系統。 [GitHub](https://github.com/adrianckc/BlockImpact-Public/blob/main/README.zh-HK.md) · [MCP](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-mcp-v1.0.0)
+- [**SightImpact**](projects/SightImpact/README.zh-HK.md) · 日誌保留試算<br>指出提早刪除日誌可能令哪些警報無法觸發。 [GitHub](https://github.com/adrianckc/SightImpact-Public/blob/main/README.zh-HK.md) · [v1.1.0](https://github.com/adrianckc/SightImpact-Public/releases/tag/v1.1.0) · [CI 驗收](https://github.com/adrianckc/SightImpact-Public/actions/runs/52346863506) · [MCP](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-mcp-v1.0.0)
+- [**QueueTwin**](projects/QueueTwin/README.zh-HK.md) · 人手與積壓試算<br>估算不同人手安排下，會有多少警報仍待處理。 [GitHub](https://github.com/adrianckc/QueueTwin-Public/blob/main/README.zh-HK.md) · [v1.1.0](https://github.com/adrianckc/QueueTwin-Public/releases/tag/v1.1.0) · [CI 驗收](https://github.com/adrianckc/QueueTwin-Public/actions/runs/52408237455) · [MCP](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-mcp-v1.0.0)
+- [**SecondLook**](projects/SecondLook/README.zh-HK.md) · 結案判斷演練<br>測試催促結案會否改變分析員的判斷。 [GitHub](https://github.com/adrianckc/SecondLook-Public/blob/main/README.zh-HK.md) · [v1.0.0](https://github.com/adrianckc/SecondLook-Public/releases/tag/v1.0.0) · [Skill](https://github.com/adrianckc/SecondLook-Public/blob/v1.0.0/.agents/skills/secondlook-decision-rehearsal/SKILL.md) · [CI](https://github.com/adrianckc/SecondLook-Public/actions/runs/52423614386)
+- [**ShiftTrace**](projects/ShiftTrace/README.zh-HK.md) · 交更工作追蹤<br>列出每項未完成工作的負責人和限期，方便下一更跟進。 [GitHub](https://github.com/adrianckc/ShiftTrace-Public/blob/main/README.zh-HK.md) · [v1.0.0](https://github.com/adrianckc/ShiftTrace-Public/releases/tag/v1.0.0) · [Skill](https://github.com/adrianckc/ShiftTrace-Public/blob/v1.0.0/.agents/skills/shifttrace-handover/SKILL.md) · [CI](https://github.com/adrianckc/ShiftTrace-Public/actions/runs/52424412901) · [Webhook](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-events-v1.0.0)
 
 八個工具也可以獨立使用。
 

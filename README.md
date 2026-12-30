@@ -2,6 +2,10 @@
 
 **English** · [香港繁體中文](README.zh-HK.md) · [@adrianckc](https://github.com/adrianckc)
 
+**[55-second recruiter cut (MP4)](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/download/closurelens-demo-v2.2.0-cinetic/ClosureLens_v2.2.0_Cinetic_LinkedIn_55s.mp4)** · [Read the LAB-008 mailbox investigation](projects/ClosureLens/README.md#lab-008)
+
+Actual ClosureLens v2.2.0 screens from a synthetic investigation.
+
 I build local-first security engineering tools for SOC investigations, evidence review, detection replay, vulnerability triage and Linux DFIR. My production SIEM administration experience is IBM QRadar; I use Elastic as an end user. Microsoft Sentinel, Splunk and the other portfolio views are synthetic simulations.
 
 Eight Python tools share the SOC dashboard. Separate projects cover AI evidence review, vulnerability triage, a standalone review engine and Linux DFIR.
@@ -10,25 +14,43 @@ Eight Python tools share the SOC dashboard. Separate projects cover AI evidence 
 
 All four sets of records are synthetic. No live SIEM was connected.
 
-**Flagship demo (ClosureLens v2.2.0):** [55-second recruiter cut (MP4)](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/download/closurelens-demo-v2.2.0-cinetic/ClosureLens_v2.2.0_Cinetic_LinkedIn_55s.mp4) · [Full English narrated walkthrough (3:50, MP4)](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/download/closurelens-demo-v2.2.0-cinetic/ClosureLens_v2.2.0_Cinetic_Full_Demo.mp4) · [Captions and SHA-256 checksums](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/tag/closurelens-demo-v2.2.0-cinetic). Actual v2.2.0 application screens; synthetic SOC case only. [Historical v2.1.0 demo](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/tag/closurelens-demo-v2.1.0).
+<details>
+<summary>Full walkthrough, captions and engineering evidence</summary>
+
+[Full English narrated walkthrough (3:50, MP4)](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/download/closurelens-demo-v2.2.0-cinetic/ClosureLens_v2.2.0_Cinetic_Full_Demo.mp4) · [Captions and SHA-256 checksums](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/tag/closurelens-demo-v2.2.0-cinetic) · [Historical v2.1.0 demo](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/tag/closurelens-demo-v2.1.0)
 
 **Technical article:** [When AI Says an Alert Is Safe: Why SOC Closure Still Needs Evidence](docs/WHEN_AI_SAYS_AN_ALERT_IS_SAFE.md)
 
 **Engineering evidence:** [Version-pinned validation, CI and benchmarks](docs/VALIDATION.md)
 
+</details>
+
 ## Start here · selected projects
 
-| Project | Start in | Public scope and verification |
-| --- | --- | --- |
-| [SOC Investigation Portfolio](https://github.com/adrianckc/SOC-Investigation-Portfolio) | [Read a synthetic case](docs/CASE_STUDY.md) | Eight tools under PolyForm Noncommercial; simulated evidence, no live SIEM |
-| [SignalGuard AI v1.10-demo](https://github.com/adrianckc/SignalGuard-AI-Public/releases/tag/v1.10-demo) | [Offline HTML demo](https://github.com/adrianckc/SignalGuard-AI-Public/releases/download/v1.10-demo/demo.html) | Scripted suggestions; 120 offline functional combinations and [CI](https://github.com/adrianckc/SignalGuard-AI-Public/actions/runs/52511185314), not AI accuracy |
-| [Signal Desk](https://github.com/adrianckc/SignalDesk-Public) | [Offline demo ZIP](https://github.com/adrianckc/SignalDesk-Public/archive/refs/heads/main.zip) | No software license granted for public demo; six public historical recount tests; 251 tests and 23 sources refer to private v1.4.6 as reported |
-| [ClosureLens dashboard v2.2.0](https://github.com/adrianckc/ClosureLens-Public/releases/tag/v2.2.0) | [Source ZIP](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.2.0/ClosureLens-2.2.0-source.zip) | PolyForm Noncommercial; 146 local regressions and [main CI 5/5](https://github.com/adrianckc/ClosureLens-Public/actions/runs/52511162951); human review |
-| [MissedSignal v1.1.0](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.1.0) | [Offline interview kit](https://github.com/adrianckc/MissedSignal-Public/releases/download/v1.1.0/MissedSignal-v1.1.0-interview.zip) | Indexed Python, evidence search and baseline/trial separation; [main CI 6/6](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52511174209) |
-| [ClosureLens Review Engine v2.2.0](https://github.com/adrianckc/ClosureLens-Review-Engine/releases/tag/v2.2.0) | [Local MCP + Skill](https://github.com/adrianckc/ClosureLens-Review-Engine/blob/v2.2.0/docs/MCP.md) · [Python CLI/library](https://github.com/adrianckc/ClosureLens-Review-Engine#quick-start) | Apache-2.0 standalone source; [Windows/Linux, MCP and supply-chain checks](https://github.com/adrianckc/ClosureLens-Review-Engine/actions/runs/52415064509); [actual Codex invocation](https://github.com/adrianckc/ClosureLens-Review-Engine/blob/v2.2.0/docs/CODEX_SMOKE.md); separate from dashboard |
-| [SOC MCP Hub v1.0.0](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-mcp-v1.0.0) | [Local MCP + Skill](https://github.com/adrianckc/ClosureLens-Public/blob/soc-mcp-v1.0.0/soc_mcp/README.md) | Four pinned standalone analyzers, eight read-only tools; [Windows/Linux CI](https://github.com/adrianckc/ClosureLens-Public/actions/runs/52422402856), 17 full synthetic case comparisons and actual GPT-6.3 Astra calls; lab only |
-| [SOC Event Gateway v1.0.0](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-events-v1.0.0) | [Local signed webhook setup](https://github.com/adrianckc/ClosureLens-Public/blob/soc-events-v1.0.0/soc_events/README.md) | Five pinned analyzers; 34 full synthetic HTTP cases, [Windows/Linux CI](https://github.com/adrianckc/ClosureLens-Public/actions/runs/52435269839), HMAC, replay protection, durable deduplication, queues and native DFIR receipts; local lab only |
-| [DFIR Lab Rust v0.3.1](https://github.com/adrianckc/DFIR-Lab-Rust/releases/tag/v0.3.1) · [MCP + Skill](https://github.com/adrianckc/DFIR-Lab-Rust/releases/tag/mcp-v1.0.0) | [Build from source](https://github.com/adrianckc/DFIR-Lab-Rust#build-and-try-the-offline-demo) | Apache-2.0 offline source-only lab; [Windows/Linux checks](https://github.com/adrianckc/DFIR-Lab-Rust/actions/runs/52346728368); bounded synthetic journal, auth and audit exports |
+- Why was an alert missed?<br>[SOC Investigation Portfolio](https://github.com/adrianckc/SOC-Investigation-Portfolio) · [Read LAB-001](docs/CASE_STUDY.md)
+- Does the evidence support the AI suggestion?<br>[SignalGuard AI v1.10-demo](https://github.com/adrianckc/SignalGuard-AI-Public/releases/tag/v1.10-demo) · [Offline HTML demo](https://github.com/adrianckc/SignalGuard-AI-Public/releases/download/v1.10-demo/demo.html)
+- Which vulnerability needs attention first?<br>[Signal Desk](https://github.com/adrianckc/SignalDesk-Public) · [Offline demo ZIP](https://github.com/adrianckc/SignalDesk-Public/archive/refs/heads/main.zip)
+- Can the case close?<br>[ClosureLens dashboard v2.2.0](https://github.com/adrianckc/ClosureLens-Public/releases/tag/v2.2.0) · [Source ZIP](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.2.0/ClosureLens-2.2.0-source.zip)
+- Would a longer lookback help?<br>[MissedSignal v1.1.0](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.1.0) · [Offline interview kit](https://github.com/adrianckc/MissedSignal-Public/releases/download/v1.1.0/MissedSignal-v1.1.0-interview.zip)
+- Can I reproduce the review?<br>[ClosureLens Review Engine v2.2.0](https://github.com/adrianckc/ClosureLens-Review-Engine/releases/tag/v2.2.0) · [Local MCP + Skill](https://github.com/adrianckc/ClosureLens-Review-Engine/blob/v2.2.0/docs/MCP.md) · [Python CLI/library](https://github.com/adrianckc/ClosureLens-Review-Engine#quick-start)
+- How can I query evidence read-only?<br>[SOC MCP Hub v1.0.0](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-mcp-v1.0.0) · [Local MCP + Skill](https://github.com/adrianckc/ClosureLens-Public/blob/soc-mcp-v1.0.0/soc_mcp/README.md)
+- How do I receive signed events?<br>[SOC Event Gateway v1.0.0](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-events-v1.0.0) · [Local signed webhook setup](https://github.com/adrianckc/ClosureLens-Public/blob/soc-events-v1.0.0/soc_events/README.md)
+- How can I check Linux records?<br>[DFIR Lab Rust v0.3.1](https://github.com/adrianckc/DFIR-Lab-Rust/releases/tag/v0.3.1) · [MCP + Skill](https://github.com/adrianckc/DFIR-Lab-Rust/releases/tag/mcp-v1.0.0) · [Build from source](https://github.com/adrianckc/DFIR-Lab-Rust#build-and-try-the-offline-demo)
+
+<details>
+<summary>Public scope, licensing and verification</summary>
+
+- SOC Investigation Portfolio<br>Eight tools under PolyForm Noncommercial; simulated evidence, no live SIEM
+- SignalGuard AI v1.10-demo<br>Scripted suggestions; 120 offline functional combinations and [CI](https://github.com/adrianckc/SignalGuard-AI-Public/actions/runs/52511185314), not AI accuracy
+- Signal Desk<br>No software license granted for public demo; six public historical recount tests; 251 tests and 23 sources refer to private v1.4.6 as reported
+- ClosureLens dashboard v2.2.0<br>PolyForm Noncommercial; 146 local regressions and [main CI 5/5](https://github.com/adrianckc/ClosureLens-Public/actions/runs/52511162951); human review
+- MissedSignal v1.1.0<br>Indexed Python, evidence search and baseline/trial separation; [main CI 6/6](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52511174209)
+- ClosureLens Review Engine v2.2.0<br>Apache-2.0 standalone source; [Windows/Linux, MCP and supply-chain checks](https://github.com/adrianckc/ClosureLens-Review-Engine/actions/runs/52415064509); [actual Codex invocation](https://github.com/adrianckc/ClosureLens-Review-Engine/blob/v2.2.0/docs/CODEX_SMOKE.md); separate from dashboard
+- SOC MCP Hub v1.0.0<br>Four pinned standalone analyzers, eight read-only tools; [Windows/Linux CI](https://github.com/adrianckc/ClosureLens-Public/actions/runs/52422402856), 17 full synthetic case comparisons and actual GPT-6.3 Astra calls; lab only
+- SOC Event Gateway v1.0.0<br>Five pinned analyzers; 34 full synthetic HTTP cases, [Windows/Linux CI](https://github.com/adrianckc/ClosureLens-Public/actions/runs/52435269839), HMAC, replay protection, durable deduplication, queues and native DFIR receipts; local lab only
+- DFIR Lab Rust v0.3.1 · MCP + Skill<br>Apache-2.0 offline source-only lab; [Windows/Linux checks](https://github.com/adrianckc/DFIR-Lab-Rust/actions/runs/52346728368); bounded synthetic journal, auth and audit exports
+
+</details>
 
 All checks refer to the stated editions and test scenarios. They do not establish production effectiveness or a guarantee of security. No licensing changes are implied.
 
@@ -38,11 +60,9 @@ All checks refer to the stated editions and test scenarios. They do not establis
 
 These local-first Apache-2.0 projects extend the portfolio upstream of investigation: verify that telemetry is healthy, review detection dependencies, and test AI-proposed parsers before relying on their outputs. All three are **v0.1.0-rc.1**, use synthetic evidence only, and passed Windows/Linux × Python 3.12/3.14 CI. They are not connected to production systems; the original personal tools and data remain private.
 
-| Project | Local evidence and purpose | GitHub CI |
-| --- | --- | --- |
-| [SIEM Telemetry Health Auditor](https://github.com/adrianckc/SIEM-Telemetry-Health-Auditor/releases/tag/v0.1.0-rc.1) | 14 required expectations; 10 uniquely mapped and 1 healthy, not detection coverage. [37 tests per OS](https://github.com/adrianckc/SIEM-Telemetry-Health-Auditor/blob/v0.1.0-rc.1/docs/VALIDATION.md) | [4/4](https://github.com/adrianckc/SIEM-Telemetry-Health-Auditor/actions/runs/52483075800) |
-| [Detection Engineering Graph](https://github.com/adrianckc/Detection-Engineering-Graph/releases/tag/v0.1.0-rc.1) | Five node and six relationship changes; three conservative rule review candidates, not causal impact. [36 tests per OS](https://github.com/adrianckc/Detection-Engineering-Graph/blob/v0.1.0-rc.1/docs/VALIDATION.md) | [4/4](https://github.com/adrianckc/Detection-Engineering-Graph/actions/runs/52483213130) |
-| [AI Log Parser Evaluation Lab](https://github.com/adrianckc/AI-Log-Parser-Evaluation-Lab/releases/tag/v0.1.0-rc.1) | Local Qwen3.8: 104/104 expected fields, 0/64 negative matches across two repeats; manual baseline also exact. 48 unique supported holdouts, not production accuracy. [33 tests per OS](https://github.com/adrianckc/AI-Log-Parser-Evaluation-Lab/blob/v0.1.0-rc.1/docs/VALIDATION.md) | [4/4](https://github.com/adrianckc/AI-Log-Parser-Evaluation-Lab/actions/runs/52483439822) |
+- [SIEM Telemetry Health Auditor](https://github.com/adrianckc/SIEM-Telemetry-Health-Auditor/releases/tag/v0.1.0-rc.1)<br>14 required expectations; 10 uniquely mapped and 1 healthy, not detection coverage. [37 tests per OS](https://github.com/adrianckc/SIEM-Telemetry-Health-Auditor/blob/v0.1.0-rc.1/docs/VALIDATION.md) [4/4](https://github.com/adrianckc/SIEM-Telemetry-Health-Auditor/actions/runs/52483075800)
+- [Detection Engineering Graph](https://github.com/adrianckc/Detection-Engineering-Graph/releases/tag/v0.1.0-rc.1)<br>Five node and six relationship changes; three conservative rule review candidates, not causal impact. [36 tests per OS](https://github.com/adrianckc/Detection-Engineering-Graph/blob/v0.1.0-rc.1/docs/VALIDATION.md) [4/4](https://github.com/adrianckc/Detection-Engineering-Graph/actions/runs/52483213130)
+- [AI Log Parser Evaluation Lab](https://github.com/adrianckc/AI-Log-Parser-Evaluation-Lab/releases/tag/v0.1.0-rc.1)<br>Local Qwen3.8: 104/104 expected fields, 0/64 negative matches across two repeats; manual baseline also exact. 48 unique supported holdouts, not production accuracy. [33 tests per OS](https://github.com/adrianckc/AI-Log-Parser-Evaluation-Lab/blob/v0.1.0-rc.1/docs/VALIDATION.md) [4/4](https://github.com/adrianckc/AI-Log-Parser-Evaluation-Lab/actions/runs/52483439822)
 
 Each release includes source ZIP, offline synthetic report and SHA-256 checksums. These are separate labs, not additional tools in the existing ClosureLens dashboard.
 
@@ -80,6 +100,8 @@ The public demo uses synthetic IBM QRadar, Microsoft Sentinel, Splunk and Elasti
 
 ### Interactive Investigation Graph
 
+The graph below shows **v2.0**. The dashboard release is listed separately above.
+
 **Four records, three events.** In this finance mailbox case, Sentinel recorded a forwarding rule and Splunk recorded a delivery. QRadar and Elastic both recorded the **same sign-in**. The graph lets a reviewer follow that sign-in back to both records without counting it twice.
 
 <a href="images/graph-evidence-en.png">
@@ -97,7 +119,13 @@ Switch from **Evidence** to **Tools** in the local dashboard to open any of the 
 
 **MissedSignal v1.1.0 Stable (29 December 2026):** the selected run and baseline/trial distinction stay visible; evidence search is scoped to display. A modeled match is not a recorded alert. [Main CI (6/6)](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52511174209) and [release tag CI (6/6)](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52511827943) passed. [Download the updated offline interview kit](https://github.com/adrianckc/MissedSignal-Public/releases/download/v1.1.0/MissedSignal-v1.1.0-interview.zip) · [Release](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.1.0) · [Three-page English speaking notes](https://github.com/adrianckc/MissedSignal-Public/blob/v1.1.0/samples/portfolio/MissedSignal-v1.1.0-interview-en.pdf).
 
-[![Actual MissedSignal before/after browser captures at 1440, 768 and 390 px; synthetic case](images/missedsignal-ui-review-20261229.png)](images/missedsignal-ui-review-20261229.png)
+**10:01 sign-in → 10:05 still unavailable → 10:08 searchable.** By 10:10, the five-minute window had moved past the sign-in.
+
+![LAB-008 · MissedSignal replay in ClosureLens (UTC)](images/lab008-replay-en.png)
+
+LAB-008 · MissedSignal replay in ClosureLens (UTC) · [Full desktop timeline](images/qradar-en.png)
+
+[Full comparison gallery (desktop, tablet and phone)](images/missedsignal-ui-review-20261229.png)
 
 Actual candidate captures before the v1.1.0 release-label update; no live SIEM data. [Public UI verification record](https://github.com/adrianckc/MissedSignal-Public/blob/v1.1.0/docs/UI_REVIEW_CANDIDATE.md).
 
@@ -105,16 +133,14 @@ Actual candidate captures before the v1.1.0 release-label update; no live SIEM d
 
 Select a tool for a worked example, or GitHub for its code, tests and Docker setup. [ClosureLens](https://github.com/adrianckc/ClosureLens-Public) hosts the dashboard and a guided interview at `/workflow/interview`. Local AI is off by default.
 
-| Tool | How it helps | Source & tests |
-| --- | --- | --- |
-| [**MissedSignal**](projects/MissedSignal/README.md)<br>[漏報排查](projects/MissedSignal/README.zh-HK.md) | Helps analysts find out why the SIEM did not trigger an alert. | [GitHub](https://github.com/adrianckc/MissedSignal-Public) · [v1.1.0](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.1.0) · [CI](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52511174209) · [MCP + Skill](https://github.com/adrianckc/MissedSignal-Public/releases/tag/mcp-v1.0.0) · [Security maintenance](https://github.com/adrianckc/MissedSignal-Public/blob/v1.0.2/docs/DEPENDENCY_SECURITY.md) · [Webhook](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-events-v1.0.0) |
-| [**ClosureLens v2.2.0**](projects/ClosureLens/README.md)<br>[結案證據覆核](projects/ClosureLens/README.zh-HK.md) | Links each finding to its evidence so a reviewer can decide whether to close the case. | [GitHub](https://github.com/adrianckc/ClosureLens-Public) · [Webhook](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-events-v1.0.0) |
-| [**ExposureLedger**](projects/ExposureLedger/README.md)<br>[外寄電郵追查](projects/ExposureLedger/README.zh-HK.md) | Traces emails to confirm which ones reached an external address. | [GitHub](https://github.com/adrianckc/ExposureLedger-Public) · [v1.0.1](https://github.com/adrianckc/ExposureLedger-Public/releases/tag/v1.0.1) · [CI](https://github.com/adrianckc/ExposureLedger-Public/actions/runs/52407761511) · [MCP](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-mcp-v1.0.0) · [Webhook](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-events-v1.0.0) |
-| [**BlockImpact**](projects/BlockImpact/README.md)<br>[封鎖影響評估](projects/BlockImpact/README.zh-HK.md) | Shows which systems could be affected by blocking a domain or IP address. | [GitHub](https://github.com/adrianckc/BlockImpact-Public) · [MCP](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-mcp-v1.0.0) |
-| [**SightImpact**](projects/SightImpact/README.md)<br>[日誌保留試算](projects/SightImpact/README.zh-HK.md) | Shows which alerts could be missed if logs are deleted sooner. | [GitHub](https://github.com/adrianckc/SightImpact-Public) · [v1.1.0](https://github.com/adrianckc/SightImpact-Public/releases/tag/v1.1.0) · [CI](https://github.com/adrianckc/SightImpact-Public/actions/runs/52346863506) · [MCP](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-mcp-v1.0.0) |
-| [**QueueTwin**](projects/QueueTwin/README.md)<br>[人手與積壓試算](projects/QueueTwin/README.zh-HK.md) | Estimates how team size affects the number of alerts waiting for review. | [GitHub](https://github.com/adrianckc/QueueTwin-Public) · [v1.1.0](https://github.com/adrianckc/QueueTwin-Public/releases/tag/v1.1.0) · [CI](https://github.com/adrianckc/QueueTwin-Public/actions/runs/52408237455) · [MCP](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-mcp-v1.0.0) |
-| [**SecondLook**](projects/SecondLook/README.md)<br>[結案判斷演練](projects/SecondLook/README.zh-HK.md) | Tests whether pressure to close a case changes an analyst’s decision. | [GitHub](https://github.com/adrianckc/SecondLook-Public) · [v1.0.0](https://github.com/adrianckc/SecondLook-Public/releases/tag/v1.0.0) · [Skill](https://github.com/adrianckc/SecondLook-Public/blob/v1.0.0/.agents/skills/secondlook-decision-rehearsal/SKILL.md) · [CI](https://github.com/adrianckc/SecondLook-Public/actions/runs/52423614386) |
-| [**ShiftTrace**](projects/ShiftTrace/README.md)<br>[交更工作追蹤](projects/ShiftTrace/README.zh-HK.md) | Shows the next shift who owns each open task and when it is due. | [GitHub](https://github.com/adrianckc/ShiftTrace-Public) · [v1.0.0](https://github.com/adrianckc/ShiftTrace-Public/releases/tag/v1.0.0) · [Skill](https://github.com/adrianckc/ShiftTrace-Public/blob/v1.0.0/.agents/skills/shifttrace-handover/SKILL.md) · [CI](https://github.com/adrianckc/ShiftTrace-Public/actions/runs/52424412901) · [Webhook](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-events-v1.0.0) |
+- [**MissedSignal**](projects/MissedSignal/README.md) · [漏報排查](projects/MissedSignal/README.zh-HK.md)<br>Helps analysts find out why the SIEM did not trigger an alert. [GitHub](https://github.com/adrianckc/MissedSignal-Public) · [v1.1.0](https://github.com/adrianckc/MissedSignal-Public/releases/tag/v1.1.0) · [CI](https://github.com/adrianckc/MissedSignal-Public/actions/runs/52511174209) · [MCP + Skill](https://github.com/adrianckc/MissedSignal-Public/releases/tag/mcp-v1.0.0) · [Security maintenance](https://github.com/adrianckc/MissedSignal-Public/blob/v1.0.2/docs/DEPENDENCY_SECURITY.md) · [Webhook](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-events-v1.0.0)
+- [**ClosureLens v2.2.0**](projects/ClosureLens/README.md) · [結案證據覆核](projects/ClosureLens/README.zh-HK.md)<br>Links each finding to its evidence so a reviewer can decide whether to close the case. [GitHub](https://github.com/adrianckc/ClosureLens-Public) · [Webhook](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-events-v1.0.0)
+- [**ExposureLedger**](projects/ExposureLedger/README.md) · [外寄電郵追查](projects/ExposureLedger/README.zh-HK.md)<br>Traces emails to confirm which ones reached an external address. [GitHub](https://github.com/adrianckc/ExposureLedger-Public) · [v1.0.1](https://github.com/adrianckc/ExposureLedger-Public/releases/tag/v1.0.1) · [CI](https://github.com/adrianckc/ExposureLedger-Public/actions/runs/52407761511) · [MCP](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-mcp-v1.0.0) · [Webhook](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-events-v1.0.0)
+- [**BlockImpact**](projects/BlockImpact/README.md) · [封鎖影響評估](projects/BlockImpact/README.zh-HK.md)<br>Shows which systems could be affected by blocking a domain or IP address. [GitHub](https://github.com/adrianckc/BlockImpact-Public) · [MCP](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-mcp-v1.0.0)
+- [**SightImpact**](projects/SightImpact/README.md) · [日誌保留試算](projects/SightImpact/README.zh-HK.md)<br>Shows which alerts could be missed if logs are deleted sooner. [GitHub](https://github.com/adrianckc/SightImpact-Public) · [v1.1.0](https://github.com/adrianckc/SightImpact-Public/releases/tag/v1.1.0) · [CI](https://github.com/adrianckc/SightImpact-Public/actions/runs/52346863506) · [MCP](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-mcp-v1.0.0)
+- [**QueueTwin**](projects/QueueTwin/README.md) · [人手與積壓試算](projects/QueueTwin/README.zh-HK.md)<br>Estimates how team size affects the number of alerts waiting for review. [GitHub](https://github.com/adrianckc/QueueTwin-Public) · [v1.1.0](https://github.com/adrianckc/QueueTwin-Public/releases/tag/v1.1.0) · [CI](https://github.com/adrianckc/QueueTwin-Public/actions/runs/52408237455) · [MCP](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-mcp-v1.0.0)
+- [**SecondLook**](projects/SecondLook/README.md) · [結案判斷演練](projects/SecondLook/README.zh-HK.md)<br>Tests whether pressure to close a case changes an analyst’s decision. [GitHub](https://github.com/adrianckc/SecondLook-Public) · [v1.0.0](https://github.com/adrianckc/SecondLook-Public/releases/tag/v1.0.0) · [Skill](https://github.com/adrianckc/SecondLook-Public/blob/v1.0.0/.agents/skills/secondlook-decision-rehearsal/SKILL.md) · [CI](https://github.com/adrianckc/SecondLook-Public/actions/runs/52423614386)
+- [**ShiftTrace**](projects/ShiftTrace/README.md) · [交更工作追蹤](projects/ShiftTrace/README.zh-HK.md)<br>Shows the next shift who owns each open task and when it is due. [GitHub](https://github.com/adrianckc/ShiftTrace-Public) · [v1.0.0](https://github.com/adrianckc/ShiftTrace-Public/releases/tag/v1.0.0) · [Skill](https://github.com/adrianckc/ShiftTrace-Public/blob/v1.0.0/.agents/skills/shifttrace-handover/SKILL.md) · [CI](https://github.com/adrianckc/ShiftTrace-Public/actions/runs/52424412901) · [Webhook](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-events-v1.0.0)
 
 Each tool also works on its own.
 

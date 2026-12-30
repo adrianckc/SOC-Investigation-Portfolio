@@ -19,7 +19,11 @@ After [setup](https://github.com/adrianckc/ClosureLens-Public/blob/v2.2.0/README
 
 The separate **LAB-008** case below shows how the eight tools work together.
 
-## Interactive Investigation Graph
+## LAB-008
+
+### Interactive Investigation Graph
+
+The graph below shows **v2.0**. The dashboard release is listed separately above.
 
 **Could the sign-in explain the forwarded email?** The draft closure report for this finance mailbox says there were no successful sign-ins. Use the graph to check that claim.
 
@@ -63,7 +67,7 @@ The graph starts **before handover**. [ShiftTrace](../ShiftTrace/README.md) reco
 
 ## Try the graph locally
 
-The screenshots show the v2.0 graph. [Start ClosureLens](https://github.com/adrianckc/ClosureLens-Public/blob/v2.2.0/README.md), open `/workflow?case=05-soc&tab=graph` and choose **Evidence** or **Tools**. The **Graph** link in the local interview demo opens a fresh LAB-008 case. Local AI is off by default.
+[Start ClosureLens](https://github.com/adrianckc/ClosureLens-Public/blob/v2.2.0/README.md), open `/workflow?case=05-soc&tab=graph` and choose **Evidence** or **Tools**. The **Graph** link in the local interview demo opens a fresh LAB-008 case. Local AI is off by default.
 
 [90-second walkthrough](https://github.com/adrianckc/ClosureLens-Public/blob/v2.2.0/INVESTIGATION_GRAPH.md) · [Masked report in English](https://github.com/adrianckc/ClosureLens-Public/blob/v2.2.0/samples/workflow/eight-en.pdf) · [繁中報告](https://github.com/adrianckc/ClosureLens-Public/blob/v2.2.0/samples/workflow/eight-zh-HK.pdf)
 

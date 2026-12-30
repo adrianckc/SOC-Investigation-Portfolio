@@ -19,7 +19,11 @@
 
 下文用另一宗個案 **LAB-008** 示範八個工具如何配合。
 
-## 互動調查關聯圖 · Interactive Investigation Graph
+## LAB-008
+
+### 互動調查關聯圖 · Interactive Investigation Graph
+
+圖解採用 **v2.0** 畫面。上方列出儀表板版本，兩者可獨立更新。
 
 **這次登入能解釋郵件為何外寄嗎？** 財務郵箱個案的結案草稿寫道「沒有成功登入」。覆核員可以直接在圖上核對這個說法。
 
@@ -63,7 +67,7 @@
 
 ## 在本機試用關聯圖
 
-以上圖片展示 v2.0 的關聯圖。按[中文說明啟動 ClosureLens](https://github.com/adrianckc/ClosureLens-Public/blob/v2.2.0/README.zh-HK.md)，在本機開啟 `/workflow?case=05-soc&tab=graph&lang=zh-HK&zone=HKT`，選擇「證據」或「工具」。在本機面試示範按「關聯圖」，亦可另開原始的 LAB-008 合成個案。本機 AI 預設關閉。
+按[中文說明啟動 ClosureLens](https://github.com/adrianckc/ClosureLens-Public/blob/v2.2.0/README.zh-HK.md)，在本機開啟 `/workflow?case=05-soc&tab=graph&lang=zh-HK&zone=HKT`，選擇「證據」或「工具」。在本機面試示範按「關聯圖」，亦可另開原始的 LAB-008 合成個案。本機 AI 預設關閉。
 
 [90 秒示範指南](https://github.com/adrianckc/ClosureLens-Public/blob/v2.2.0/INVESTIGATION_GRAPH.md) · [繁中遮蔽報告](https://github.com/adrianckc/ClosureLens-Public/blob/v2.2.0/samples/workflow/eight-zh-HK.pdf) · [English report](https://github.com/adrianckc/ClosureLens-Public/blob/v2.2.0/samples/workflow/eight-en.pdf)
 
