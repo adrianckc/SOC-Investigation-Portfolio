@@ -6,11 +6,32 @@
 
 以 ClosureLens v2.2.0 實際畫面示範合成案例。
 
+## 三個獨立調查示範
+
+**離線模擬**　IBM QRadar · Microsoft Sentinel · Splunk · Elastic
+
+四組匯出紀錄均為合成資料，沒有連接實際運作的 SIEM。
+
+### 1 · 為甚麼沒有警報？
+
+[由 LAB-001 開始](docs/CASE_STUDY.zh-HK.md)。先查日誌有沒有送達，再核對解析欄位和偵測條件。修改共用條件後，找出需要重測的規則。[查看三個 SIEM 實驗](#investigation-labs)
+
+### 2 · 證據足夠結案嗎？
+
+[ClosureLens LAB-008](projects/ClosureLens/README.zh-HK.md#lab-008) 中，郵件比首次觀察到的登入早 14 分鐘送達。QRadar 和 Elastic 記錄了同一次登入，不能當作兩次獨立佐證。先查轉寄規則，再決定還要甚麼證據。另可用 [SignalGuard AI](https://github.com/adrianckc/SignalGuard-AI-Public) 練習覆核預設建議，公開示範不執行模型。
+
+### 3 · 哪個程序建立了連線？
+
+在 [SentinelTrace](https://github.com/adrianckc/SentinelTrace) 開啟 ST-007，沿六項證據分辨寫入檔案的父程序，以及讀取檔案並建立 TCP 連線的子程序。[查看操作步驟](#windows-case)
+
 ## 工作實績 · IBM QRadar 管理與偵測工程
 
 我在 SOC 擔任系統分析員，負責管理正式環境的 **IBM QRadar**，帶領四位分析程式員排查 SIEM 故障及處理保安事故。我與各部門釐清偵測需求，編寫了 SOC 大部分 QRadar 偵測規則，並透過測試及調校減少誤報。
 
 我與供應商合作，透過兩次 SIEM 架構升級解決事件處理容量不足的問題。我在正式環境只管理過 QRadar，使用 Elastic 的經驗限於用戶操作。Microsoft Sentinel 和 Splunk 只用於作品集的離線模擬。
+
+<details>
+<summary>鑑證及 AI 驗證工具 · 技術範圍</summary>
 
 ## 個人作品 · 數碼鑑證與 AI 安全驗證
 
@@ -19,9 +40,7 @@
 - **數碼鑑證及事故應變（DFIR）** — 哪個程序寫入檔案或建立網絡連線？[SentinelTrace](https://github.com/adrianckc/SentinelTrace) 可追查 Windows 上的相關程序。[Linux DFIR Lab](https://github.com/adrianckc/DFIR-Lab-Rust) 則可離線核對匯出的 Linux 個案紀錄。
 - **AI 安全驗證** — AI 產生的解析器能否正確讀取新日誌？[AI Log Parser Evaluation Lab](https://github.com/adrianckc/AI-Log-Parser-Evaluation-Lab) 會找出讀錯的欄位及錯配的紀錄。[SignalGuard AI](https://github.com/adrianckc/SignalGuard-AI-Public) 讓分析員在收到新紀錄後，檢查證據是否仍然支持預設的 AI 建議。公開示範不會執行模型。
 
-**離線模擬**　IBM QRadar · Microsoft Sentinel · Splunk · Elastic
-
-四組匯出紀錄均為合成資料，沒有連接實際運作的 SIEM。
+</details>
 
 <details>
 <summary>完整示範、字幕及技術驗證</summary>
@@ -33,6 +52,8 @@
 **驗收證據：** [固定版本、CI、基準及限制](docs/VALIDATION.md)
 
 </details>
+
+<a id="windows-case"></a>
 
 ## 從 Windows 警報追查原始證據
 
@@ -69,6 +90,9 @@
 比較改動前後的快照，由有變動的共用條件反查依賴它的規則。示例列出 3 條需要重測的規則，實際有否失效仍要靠測試確認。
 
 三個工具均為 **v0.1.0-rc.1** 公開候選版。測試範圍及限制見下方驗證紀錄。
+
+<details>
+<summary>離線示範、下載、測試及版本紀錄</summary>
 
 ## 快速入門 · 精選項目
 
@@ -125,6 +149,11 @@
 
 每個 Release 均提供 source ZIP、離線合成報告及 SHA-256 校驗碼；這三個獨立 lab 不屬於 ClosureLens dashboard 原有八個工具。
 
+</details>
+
+<details>
+<summary>SignalGuard AI 與 Signal Desk · 覆核步驟</summary>
+
 ## [SignalGuard AI v1.10](https://github.com/adrianckc/SignalGuard-AI-Public/blob/main/README.zh-HK.md) · 用證據覆核 AI 建議
 
 **閘道顯示已攔截，足以結案嗎？** 09:05，分析員看到一條攔截紀錄和同一決策的轉送副本。到 09:12，遲來的代理紀錄卻顯示放行。我設計 SignalGuard AI，讓分析員逐項核對建議和證據，交代還需查證甚麼。
@@ -144,6 +173,11 @@
 **公開版只提供獨立示範。** [下載中英文離線示範](https://github.com/adrianckc/SignalDesk-Public/archive/refs/heads/main.zip)，解壓後開啟 `demo.html`，比較已知版本、缺少版本及聲稱已修補三個虛構情境，了解分析員還需要甚麼證據。
 
 **同一批 392 份 HKCERT 及 GovCERT.HK 公告，可比較版本範圍的公告由 59 份增至 283 份。** 由 v1.3.1 到 v1.3.2，覆蓋率由 **15.1% 提升至 72.2%**。每份公告只需一項產品具備可比較的範圍便計入一次。[查看計算方法](https://github.com/adrianckc/SignalDesk-Public/blob/main/docs/method.md)。完整版保持私人，[公開示範另有使用條款](https://github.com/adrianckc/SignalDesk-Public/blob/main/NOTICE.md)。
+
+</details>
+
+<details>
+<summary>ClosureLens 與 MissedSignal · 示範及版本驗證</summary>
 
 ## ClosureLens v2.2.0 Stable · 正式版
 
@@ -187,6 +221,8 @@ LAB-008 · 漏報重播（UTC） · [完整桌面時間線](images/qradar-zh-HK.
 [完整介面對照圖（桌面、平板及手機）](images/missedsignal-ui-review-20261229.png)
 
 改善前後實際瀏覽器截圖，攝於 v1.1.0 正式版本標籤更新前；合成資料，非真實 SIEM。[公開驗收記錄](https://github.com/adrianckc/MissedSignal-Public/blob/v1.1.0/docs/UI_REVIEW_CANDIDATE.md)。
+
+</details>
 
 ## 八個工具各自做甚麼？
 
