@@ -6,11 +6,32 @@
 
 Actual ClosureLens v2.2.0 screens from a synthetic investigation.
 
+## Three independent investigation demos
+
+**Offline simulation** · IBM QRadar · Microsoft Sentinel · Splunk · Elastic
+
+All four sets of records are synthetic. No live SIEM was connected.
+
+### 1 · Why was an alert missed?
+
+[Start with LAB-001](docs/CASE_STUDY.md). Check whether logs arrived, compare parsed fields with the original records and inspect rule conditions. When a shared condition changes, identify the rules to retest. [Explore the three SIEM labs](#investigation-labs)
+
+### 2 · Is there enough evidence to close the case?
+
+In [ClosureLens LAB-008](projects/ClosureLens/README.md#lab-008), a message arrived 14 minutes before the first observed sign-in. QRadar and Elastic recorded the same sign-in. Count it once, check the earlier forwarding rule and identify what still needs corroboration. In a separate exercise, [SignalGuard AI](https://github.com/adrianckc/SignalGuard-AI-Public) lets you challenge scripted advice without running a model.
+
+### 3 · Which process opened the connection?
+
+Open ST-007 in [SentinelTrace](https://github.com/adrianckc/SentinelTrace). Follow six records to distinguish the parent that wrote the file from the child that read it and opened a TCP connection. [Follow the steps](#windows-case)
+
 ## Production experience · IBM QRadar Administration & Detection Engineering
 
 I’m a SOC Systems Analyst. I administer **IBM QRadar** in production and lead four Analyst Programmers in SIEM troubleshooting and incident response. I wrote most of our SOC’s QRadar detection rules, from defining use cases with other teams to testing and tuning the rules to reduce false positives.
 
 I worked with our vendor on two SIEM architecture upgrades that resolved an event processing bottleneck. QRadar is the only SIEM I administer in production. I use Elastic as an end user. Microsoft Sentinel and Splunk appear here only in offline simulations.
+
+<details>
+<summary>DFIR and AI validation tools · scope</summary>
 
 ## Independent projects · DFIR & AI Security Validation
 
@@ -19,9 +40,7 @@ I built eight Python tools around the ClosureLens dashboard. The following proje
 - **Digital forensics and incident response (DFIR)** — Which process wrote a file or opened a connection? [SentinelTrace](https://github.com/adrianckc/SentinelTrace) traces these actions on Windows. [Linux DFIR Lab](https://github.com/adrianckc/DFIR-Lab-Rust) verifies exported Linux case records offline.
 - **AI Security Validation** — Can a parser read a new log correctly? [AI Log Parser Evaluation Lab](https://github.com/adrianckc/AI-Log-Parser-Evaluation-Lab) checks for misread fields and false matches. In [SignalGuard AI](https://github.com/adrianckc/SignalGuard-AI-Public), analysts compare a scripted AI recommendation with a late record that contradicts it. The public demo runs no model.
 
-**Offline simulation** · IBM QRadar · Microsoft Sentinel · Splunk · Elastic
-
-All four sets of records are synthetic. No live SIEM was connected.
+</details>
 
 <details>
 <summary>Full walkthrough, captions and engineering evidence</summary>
@@ -33,6 +52,8 @@ All four sets of records are synthetic. No live SIEM was connected.
 **Engineering evidence:** [Version-pinned validation, CI and benchmarks](docs/VALIDATION.md)
 
 </details>
+
+<a id="windows-case"></a>
 
 ## From a Windows alert to the evidence
 
@@ -69,6 +90,9 @@ Compare an AI draft with a manual parser on held-out examples and unrelated reco
 Compare two snapshots and follow dependencies back from changed building blocks. The example flags three rules to retest. The graph alone cannot tell you whether any of them failed.
 
 All three are **v0.1.0-rc.1** release candidates. See the validation links below for test scope and limitations.
+
+<details>
+<summary>Offline demos, downloads, tests and release evidence</summary>
 
 ## Start here · selected projects
 
@@ -125,6 +149,11 @@ The following checks cover synthetic examples on Windows and Linux with Python 3
 
 Each release includes source ZIP, offline synthetic report and SHA-256 checksums. These are separate labs, not additional tools in the existing ClosureLens dashboard.
 
+</details>
+
+<details>
+<summary>SignalGuard AI and Signal Desk walkthroughs</summary>
+
 ## [SignalGuard AI v1.10](https://github.com/adrianckc/SignalGuard-AI-Public) · Checking AI suggestions against evidence
 
 **Can a gateway block justify closing an alert?** At 09:05, the analyst sees a block and a forwarded copy of the same decision. At 09:12, a late proxy record shows an allow. I built SignalGuard AI to help analysts check the suggestion against each record and explain what they still need to verify.
@@ -144,6 +173,11 @@ The public demo uses synthetic IBM QRadar, Microsoft Sentinel, Splunk and Elasti
 **Try the separate public demo.** Download the [bilingual offline demo](https://github.com/adrianckc/SignalDesk-Public/archive/refs/heads/main.zip), extract the ZIP, open `demo.html` and switch between a known build, an incomplete record and a reported patch. Each fictional case shows what an analyst should verify next.
 
 **59 → 283 of 392 notices.** On a fixed HKCERT and GovCERT.HK sample, I improved version-range coverage from **15.1% to 72.2%** between v1.3.1 and v1.3.2. A notice counts once when at least one product has a comparable range. [Recount the observations](https://github.com/adrianckc/SignalDesk-Public/blob/main/docs/method.md). The full implementation remains private. The [public demo has separate terms](https://github.com/adrianckc/SignalDesk-Public/blob/main/NOTICE.md).
+
+</details>
+
+<details>
+<summary>ClosureLens and MissedSignal demos and release checks</summary>
 
 ## ClosureLens v2.2.0 Stable
 
@@ -187,6 +221,8 @@ LAB-008 · MissedSignal replay in ClosureLens (UTC) · [Full desktop timeline](i
 [Full comparison gallery (desktop, tablet and phone)](images/missedsignal-ui-review-20261229.png)
 
 Actual candidate captures before the v1.1.0 release-label update; no live SIEM data. [Public UI verification record](https://github.com/adrianckc/MissedSignal-Public/blob/v1.1.0/docs/UI_REVIEW_CANDIDATE.md).
+
+</details>
 
 ## What does each tool do?
 
