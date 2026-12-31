@@ -6,9 +6,18 @@
 
 以 ClosureLens v2.2.0 實際畫面示範合成案例。
 
-我任職系統分析員，負責管理 IBM QRadar、設計偵測規則，並帶領四位分析程式員排查 SIEM 故障及處理保安事故。我在正式環境只管理過 IBM QRadar，Elastic 屬用戶經驗。
+## 工作實績 · IBM QRadar 管理與偵測工程
 
-我開發的八個 Python 工具共用一個 SOC 儀表板。Windows 和 Linux 鑑證工具及三個 SIEM 實驗工具均為獨立作品。
+我在 SOC 擔任系統分析員，負責管理正式環境的 **IBM QRadar**，帶領四位分析程式員排查 SIEM 故障及處理保安事故。我與各部門釐清偵測需求，編寫了 SOC 大部分 QRadar 偵測規則，並透過測試及調校減少誤報。
+
+我與供應商合作，透過兩次 SIEM 架構升級解決事件處理容量不足的問題。我在正式環境只管理過 QRadar，使用 Elastic 的經驗限於用戶操作。Microsoft Sentinel 和 Splunk 只用於作品集的離線模擬。
+
+## 個人作品 · 數碼鑑證與 AI 安全驗證
+
+我把八個 Python 工具整合到 ClosureLens 儀表板。以下個人作品可獨立運作，毋須連接儀表板或僱主的系統。
+
+- **數碼鑑證及事故應變（DFIR）** — 哪個程序寫入檔案或建立網絡連線？[SentinelTrace](https://github.com/adrianckc/SentinelTrace) 可追查 Windows 上的相關程序。[Linux DFIR Lab](https://github.com/adrianckc/DFIR-Lab-Rust) 則可離線核對匯出的 Linux 個案紀錄。
+- **AI 安全驗證** — AI 產生的解析器能否正確讀取新日誌？[AI Log Parser Evaluation Lab](https://github.com/adrianckc/AI-Log-Parser-Evaluation-Lab) 會找出讀錯的欄位及錯配的紀錄。[SignalGuard AI](https://github.com/adrianckc/SignalGuard-AI-Public) 讓分析員在收到新紀錄後，檢查證據是否仍然支持預設的 AI 建議。公開示範不會執行模型。
 
 **離線模擬**　IBM QRadar · Microsoft Sentinel · Splunk · Elastic
 
