@@ -4,6 +4,8 @@
 
 **[55 秒求職精華（MP4）](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/download/closurelens-demo-v2.2.0-cinetic/ClosureLens_v2.2.0_Cinetic_LinkedIn_55s.mp4)**　·　[閱讀 LAB-008 郵箱調查](projects/ClosureLens/README.zh-HK.md#lab-008)
 
+**[下載 ClosureLens 離線面試示範（ZIP）](https://adrianchoy.xyz/assets/ClosureLens-Interview.zip)** · 解壓後用電腦瀏覽器開啟 HTML，再選「繁中」。
+
 以 ClosureLens v2.2.0 實際畫面示範合成案例。
 
 ## 三個獨立調查示範
@@ -99,8 +101,6 @@
 - [為何漏報？閱讀 LAB-001](docs/CASE_STUDY.zh-HK.md)
 
 ### 離線體驗
-
-- 證據足夠結案嗎？<br>[ClosureLens 離線面試示範（ZIP）](https://adrianchoy.xyz/assets/ClosureLens-Interview.zip) · 解壓後用瀏覽器開啟 HTML，選「繁中」。
 
 - AI 建議有何證據？<br>[SignalGuard AI v1.10-demo](https://github.com/adrianckc/SignalGuard-AI-Public/releases/tag/v1.10-demo) · [離線 HTML 示範](https://github.com/adrianckc/SignalGuard-AI-Public/releases/download/v1.10-demo/demo.html)
 

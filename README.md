@@ -4,6 +4,8 @@
 
 **[55-second recruiter cut (MP4)](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/download/closurelens-demo-v2.2.0-cinetic/ClosureLens_v2.2.0_Cinetic_LinkedIn_55s.mp4)** · [Read the LAB-008 mailbox investigation](projects/ClosureLens/README.md#lab-008)
 
+**[Download the ClosureLens offline interview demo (ZIP)](https://adrianchoy.xyz/assets/ClosureLens-Interview.zip)** · Unzip and open the HTML in a desktop browser.
+
 Actual ClosureLens v2.2.0 screens from a synthetic investigation.
 
 ## Three independent investigation demos
@@ -99,8 +101,6 @@ All three are **v0.1.0-rc.1** release candidates. See the validation links below
 - [Why was an alert missed? Read LAB-001](docs/CASE_STUDY.md)
 
 ### Try a demo offline
-
-- Can the case close?<br>[ClosureLens interview demo (ZIP)](https://adrianchoy.xyz/assets/ClosureLens-Interview.zip) · Unzip and open the HTML in a desktop browser.
 
 - Does the evidence support the AI suggestion?<br>[SignalGuard AI v1.10-demo](https://github.com/adrianckc/SignalGuard-AI-Public/releases/tag/v1.10-demo) · [Offline HTML demo](https://github.com/adrianckc/SignalGuard-AI-Public/releases/download/v1.10-demo/demo.html)
 
