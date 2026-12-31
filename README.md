@@ -6,9 +6,18 @@
 
 Actual ClosureLens v2.2.0 screens from a synthetic investigation.
 
-I’m a Systems Analyst. I administer IBM QRadar, design detection rules and lead four Analyst Programmers in SIEM troubleshooting and incident response. IBM QRadar is the only SIEM I’ve administered in production. I use Elastic as an end user.
+## Production experience · IBM QRadar Administration & Detection Engineering
 
-I built eight Python tools around one SOC dashboard. The Windows and Linux investigation tools and the three SIEM labs are independent projects.
+I’m a SOC Systems Analyst. I administer **IBM QRadar** in production and lead four Analyst Programmers in SIEM troubleshooting and incident response. I wrote most of our SOC’s QRadar detection rules, from defining use cases with other teams to testing and tuning the rules to reduce false positives.
+
+I worked with our vendor on two SIEM architecture upgrades that resolved an event processing bottleneck. QRadar is the only SIEM I administer in production. I use Elastic as an end user. Microsoft Sentinel and Splunk appear here only in offline simulations.
+
+## Independent projects · DFIR & AI Security Validation
+
+I built eight Python tools around the ClosureLens dashboard. The following projects run independently of that dashboard and my employer’s systems.
+
+- **Digital forensics and incident response (DFIR)** — Which process wrote a file or opened a connection? [SentinelTrace](https://github.com/adrianckc/SentinelTrace) traces these actions on Windows. [Linux DFIR Lab](https://github.com/adrianckc/DFIR-Lab-Rust) verifies exported Linux case records offline.
+- **AI Security Validation** — Can a parser read a new log correctly? [AI Log Parser Evaluation Lab](https://github.com/adrianckc/AI-Log-Parser-Evaluation-Lab) checks for misread fields and false matches. In [SignalGuard AI](https://github.com/adrianckc/SignalGuard-AI-Public), analysts compare a scripted AI recommendation with a late record that contradicts it. The public demo runs no model.
 
 **Offline simulation** · IBM QRadar · Microsoft Sentinel · Splunk · Elastic
 
