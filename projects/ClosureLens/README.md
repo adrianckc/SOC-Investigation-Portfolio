@@ -1,6 +1,24 @@
-# ClosureLens v2.2.0 Stable
+# ClosureLens
 
 [← All eight projects](../../README.md) · [香港繁體中文](README.zh-HK.md)
+
+<a id="human-validation"></a>
+
+## Private v3.5 · Human validation
+
+Can an analyst tell when two alerts describe one login? ClosureLens checks the records, and SignalGuard AI checks whether an AI recommendation cites evidence that supports it. The analyst decides whether to escalate, investigate further or request a closure review.
+
+| Review mode | What the analyst sees |
+| --- | --- |
+| Manual | The original synthetic records |
+| Evidence engine | The records plus checks for duplicates, missing evidence and late arrivals |
+| Optional local AI | The same checks plus an AI recommendation and its supporting evidence |
+
+Each participant reviews four cases per mode, eight with AI off or twelve with AI on. A separate scorecard tracks decision accuracy, investigation completeness and elapsed time including AI wait time. Reviewers can flag missed escalations and premature requests for closure review.
+
+**All 248 automated tests passed in the private edition.** Human validation results are pending. The private software and assessment materials are not included in the public downloads.
+
+## Public demo and source · v2.2.0 Stable
 
 [**Download the source ZIP**](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.2.0/ClosureLens-2.2.0-source.zip) · [SHA-256](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.2.0/SHA256SUMS.txt) · [Release notes](https://github.com/adrianckc/ClosureLens-Public/releases/tag/v2.2.0) · [Source, tests and Docker guide](https://github.com/adrianckc/ClosureLens-Public) · [License](https://github.com/adrianckc/ClosureLens-Public/blob/v2.2.0/LICENSE)
 
@@ -53,7 +71,7 @@ Switch to **Tools** and select **ExposureLedger**. Follow the shared domain to [
 
 The graph starts **before handover**. [ShiftTrace](../ShiftTrace/README.md) records the follow-up tasks when the next shift takes over. [SightImpact](../SightImpact/README.md) models log retention, [QueueTwin](../QueueTwin/README.md) models staffing and [SecondLook](../SecondLook/README.md) lets analysts practise the decision. These simulations and exercises stay separate from case evidence.
 
-## Current stable release verification
+## Public v2.2.0 release verification
 
 **Release checks · 29 December 2026:** The release-labeled Windows build passed 146 regression tests, full browser/PDF workflow and seven offline engines. [Main CI (5/5)](https://github.com/adrianckc/ClosureLens-Public/actions/runs/52511162951) and [release tag CI (5/5)](https://github.com/adrianckc/ClosureLens-Public/actions/runs/52511812340) passed; [optional MCP (4/4)](https://github.com/adrianckc/ClosureLens-Public/actions/runs/52511812268) and [Event Gateway (3/3)](https://github.com/adrianckc/ClosureLens-Public/actions/runs/52511812227) also passed at the tag. LAB-008 review findings remained unchanged. [Detailed validation](../../docs/VALIDATION.md).
 
