@@ -1,6 +1,24 @@
-# ClosureLens v2.2.0 Stable · 正式版
+# ClosureLens
 
 [← 八個項目總覽](../../README.zh-HK.md) · [English](README.md)
+
+<a id="human-validation"></a>
+
+## 私人完整版 v3.5 · 真人驗收
+
+兩個警報會否指向同一次登入？ClosureLens 核對事件紀錄，SignalGuard AI 再檢查 AI 引用的證據能否支持建議。是否升級處理、繼續調查或提交結案覆核，由分析員決定。
+
+| 調查方式 | 分析員可查閱的資料 |
+| --- | --- |
+| 純人手 | 原始合成紀錄 |
+| 證據引擎輔助 | 原始紀錄及重複事件、缺漏證據和延遲送達紀錄的核對結果 |
+| 自選本地 AI 輔助 | 上述資料、AI 建議及所引用的證據 |
+
+每種方式各有四宗個案。關閉 AI 時共八宗，啟用 AI 時共十二宗。獨立評分表記錄判斷準確度、調查完整性及所需時間，包括等待 AI 回應的時間。覆核員亦可檢視哪些個案漏了升級處理，或過早提交結案覆核。
+
+**私人版已通過全部 248 項自動化測試**，暫未有真人驗收結果。公開下載不包括私人版程式及驗收材料。
+
+## 公開示範及原始碼 · v2.2.0 正式版
 
 [**下載正式版原始碼 ZIP**](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.2.0/ClosureLens-2.2.0-source.zip) · [SHA-256 校驗碼](https://github.com/adrianckc/ClosureLens-Public/releases/download/v2.2.0/SHA256SUMS.txt) · [中英文版本說明](https://github.com/adrianckc/ClosureLens-Public/releases/tag/v2.2.0) · [原始碼、測試及 Docker 部署](https://github.com/adrianckc/ClosureLens-Public/blob/v2.2.0/README.zh-HK.md) · [署名及授權](https://github.com/adrianckc/ClosureLens-Public/blob/v2.2.0/NOTICE)
 
@@ -53,7 +71,7 @@
 
 圖中顯示**交更前**的狀態。下一更接手時，[ShiftTrace](../ShiftTrace/README.zh-HK.md) 會記錄跟進工作。[SightImpact](../SightImpact/README.zh-HK.md) 試算日誌保留期，[QueueTwin](../QueueTwin/README.zh-HK.md) 試算人手安排，[SecondLook](../SecondLook/README.zh-HK.md) 讓分析員練習結案判斷。這些試算及演練結果不會當作個案證據。
 
-## 最新正式版驗收
+## 公開版 v2.2.0 發佈驗證
 
 **發佈驗證 · 2026 年 12 月 29 日：** 正式版本 Windows 本機通過 146 項回歸測試、完整瀏覽器／PDF 流程和七個離線引擎檢查。[main CI（5/5）](https://github.com/adrianckc/ClosureLens-Public/actions/runs/52511162951)、[版本標籤 CI（5/5）](https://github.com/adrianckc/ClosureLens-Public/actions/runs/52511812340)，以及可選 [MCP（4/4）](https://github.com/adrianckc/ClosureLens-Public/actions/runs/52511812268) 和 [Event Gateway（3/3）](https://github.com/adrianckc/ClosureLens-Public/actions/runs/52511812227) 均通過；LAB-008 覆核結論不變。[詳細驗證](../../docs/VALIDATION.md)。
 
