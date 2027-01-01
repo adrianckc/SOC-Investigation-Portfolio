@@ -4,15 +4,21 @@
 
 This page summarizes the public engineering evidence behind my security projects: reproducible synthetic analysis, compatibility, regression tests, performance measurements and known limits. All demonstration cases are synthetic; no live SIEM connection or operational approval is implied. My production SIEM administration experience is IBM QRadar; I use Elastic as an end user. The other portfolio platform views are simulations.
 
+## 1 January 2027: SOC Event Gateway security maintenance
+
+[SOC Event Gateway v1.0.1](https://github.com/adrianckc/ClosureLens-Public/releases/tag/soc-events-v1.0.1) is the separate source-only local synthetic edition, pinned to [562edb9](https://github.com/adrianckc/ClosureLens-Public/commit/562edb905ae33b58dd12bddf5469290f1828376d). [Exact-tag Gateway CI](https://github.com/adrianckc/ClosureLens-Public/actions/runs/53144224558) passed 3/3 jobs: 27 applicable tests per OS (two platform-specific skips per OS), all 34 deterministic synthetic HTTP cases and five pinned engines, fresh locked native DFIR build, and Python dependency audit. Private file/state ownership and permission checks and opened-file validation are hardened. [Setup and trust boundary](https://github.com/adrianckc/ClosureLens-Public/blob/soc-events-v1.0.1/soc_events/README.md). No live data, production connection, native Rust audit or security guarantee is claimed.
+
+The [dashboard v2.2.1](https://github.com/adrianckc/ClosureLens-Public/releases/tag/v2.2.1) remains Latest, with [main CI 5/5](https://github.com/adrianckc/ClosureLens-Public/actions/runs/53143550068) and [CodeQL](https://github.com/adrianckc/ClosureLens-Public/actions/runs/53143548929) three analyses reporting zero findings. Historical Gateway v1.0.0 and dashboard v2.2.0 tags and the actual v2.2.0 recruiter video are unchanged.
+
 ## 29 December 2026: ClosureLens v2.2.0 narrated portfolio demo
 
 [Demo release, two MP4s, English WebVTT captions and SHA-256 manifest](https://github.com/adrianckc/SOC-Investigation-Portfolio/releases/tag/closurelens-demo-v2.2.0-cinetic). The 55-second recruiter cut and 230-second full walkthrough use Cinetic Studio 3.1 motion graphics over 21 freshly captured browser screens from the actual [dashboard v2.2.0 release](https://github.com/adrianckc/ClosureLens-Public/releases/tag/v2.2.0), commit `18cae995b97177ccc434978446ce4ed519979ab3`. All captured source files matched the pinned archive; capture reported zero page errors and zero external requests. The synthetic LAB-008 workflow JSON SHA-256 matched prior validation (`635d07c5992359a30c3fb67ebdd4edf5f8088a00fd1198285eebb9327d773920`).
 
 Both 1080p/24 fps videos passed full decode (1,320 and 5,520 frames). The full cut preserved original narration packets bit-for-bit; the short cut preserved selected complete narration segments (audio correlation 0.99998188). The original English local AI narration was reused; no music was added. The review panel shows four failed checks, zero deferred receipts and a pending decision. This validates capture and video integrity, not model accuracy, production effectiveness, or live SIEM integration; final decisions remain with the reviewer.
 
-## 29 December 2026: current UI releases
+## 29 December 2026: UI releases (historical snapshot)
 
-All three exact release commits below passed their release-branch and main checks (12/12 each), followed by 19/19 release-tag jobs. Four release artifacts and three SHA-256 manifests were downloaded again and matched. This is **43/43 job results across three release stages**, not 43 independent test cases. The three releases are Latest, non-prerelease; the historical rows below remain evidence for their stated revisions.
+All three exact release commits below passed their release-branch and main checks (12/12 each), followed by 19/19 release-tag jobs. Four release artifacts and three SHA-256 manifests were downloaded again and matched. This is **43/43 job results across three release stages**, not 43 independent test cases. At the snapshot date, the three releases were Latest, non-prerelease; the historical rows below remain evidence for their stated revisions.
 
 | Current release / exact commit | Release scope and observed verification | Actions evidence |
 | --- | --- | --- |
