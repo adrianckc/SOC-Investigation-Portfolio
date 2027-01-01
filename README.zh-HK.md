@@ -6,7 +6,11 @@
 
 **[下載 ClosureLens 離線面試示範（ZIP）](https://adrianchoy.xyz/assets/ClosureLens-Interview.zip)** · 解壓後用電腦瀏覽器開啟 HTML，再選「繁中」。
 
-以 ClosureLens v2.2.0 實際畫面示範合成案例。
+**公開示範**　影片以 ClosureLens v2.2.0 實際畫面展示合成案例，離線示範 ZIP 不包括私人完整版。
+
+**[ClosureLens v3.5 · 私人完整版](projects/ClosureLens/README.zh-HK.md#human-validation)**
+
+分析員靠自己查閱紀錄、使用證據引擎，或加上本地 AI 輔助，能否同樣找出缺漏的證據？真人驗收流程會比較判斷準確度、調查完整性及每宗個案所需時間。v3.5 已通過 **248 項自動化測試**，暫未有真人驗收結果。
 
 ## 三個獨立調查示範
 
