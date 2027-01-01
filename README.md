@@ -6,7 +6,11 @@
 
 **[Download the ClosureLens offline interview demo (ZIP)](https://adrianchoy.xyz/assets/ClosureLens-Interview.zip)** · Unzip and open the HTML in a desktop browser.
 
-Actual ClosureLens v2.2.0 screens from a synthetic investigation.
+**Public demo** · The video shows a synthetic investigation in ClosureLens v2.2.0. The offline ZIP does not include the private edition.
+
+**[ClosureLens v3.5 · Private edition](projects/ClosureLens/README.md#human-validation)**
+
+Would an analyst spot the same missing evidence working alone, with an evidence engine or with local AI assistance? The human validation workflow compares decision accuracy, investigation completeness and time per case. **248 automated tests passed** in v3.5. Human results are pending.
 
 ## Three independent investigation demos
 
