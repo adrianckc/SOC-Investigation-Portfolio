@@ -111,3 +111,18 @@ The AI parser baseline was hand-authored; no model superiority or DSM/Java compa
 本頁區分公開 CI、文件記錄嘅功能測試、合成效能基準同私人版自述數據。各項目測試範圍不同，涵蓋 Windows/Linux、實際瀏覽器、雙語報告、Docker、本機 Rust 編譯及完整輸出一致性。Rust 只喺有實測價值時採用，保留 Python 預設或回退方案。公開版、私人完整版同獨立開源引擎的授權及測試證據分開；所有 SOC 例子均使用合成資料，測試通過不代表正式環境安全保證、實際偵測成效或可以自動結案。
 
 三個新增 Apache-2.0 公開候選版各 4/4 GitHub CI 成功，共 12/12。獨立合成測試與限制見上方版本固定連結；未連接正式環境，並非驗證實際偵測率、Java/DSM 相容性或正式系統成效。
+
+## Security maintenance release verification — 2027-01-02 (HKT)
+
+The six current standalone source releases contain the previously integrated FastAPI 0.135.4 / Starlette 1.11.2 dependency maintenance and hash-locked application/PDF dependencies. Each exact commit passed candidate, main and tag validation. Both tag and published-release source ZIP payloads were downloaded and checked file-by-file against the verified candidate; archive container hashes can differ because of packaging metadata. Previous benchmark and release evidence above remains historical. These are synthetic/offline lab checks, not production acceptance.
+
+| Stable source release | Exact commit | Main CI | Tag CI | Downloaded source files verified |
+|---|---|---|---|---:|
+| [ExposureLedger v1.0.2](https://github.com/adrianckc/ExposureLedger-Public/releases/tag/v1.0.2) | [05035fce5bc8](https://github.com/adrianckc/ExposureLedger-Public/commit/05035fce5bc8cdf8f337d59b71e222658d9d0fae) | [3/3](https://github.com/adrianckc/ExposureLedger-Public/actions/runs/53285918056) | [3/3](https://github.com/adrianckc/ExposureLedger-Public/actions/runs/53286071073) | 64 |
+| [QueueTwin v1.1.1](https://github.com/adrianckc/QueueTwin-Public/releases/tag/v1.1.1) | [cc5cc591eddb](https://github.com/adrianckc/QueueTwin-Public/commit/cc5cc591eddb4f7af1cac35e385b81aa1fb014b2) | [4/4](https://github.com/adrianckc/QueueTwin-Public/actions/runs/53286205357) | [4/4](https://github.com/adrianckc/QueueTwin-Public/actions/runs/53286326026) | 74 |
+| [SecondLook v1.0.1](https://github.com/adrianckc/SecondLook-Public/releases/tag/v1.0.1) | [02e8f86cf19b](https://github.com/adrianckc/SecondLook-Public/commit/02e8f86cf19b07324a346d1768e91748287702d3) | [3/3](https://github.com/adrianckc/SecondLook-Public/actions/runs/53286464758) | [3/3](https://github.com/adrianckc/SecondLook-Public/actions/runs/53286587393) | 70 |
+| [ShiftTrace v1.0.1](https://github.com/adrianckc/ShiftTrace-Public/releases/tag/v1.0.1) | [546683104bf1](https://github.com/adrianckc/ShiftTrace-Public/commit/546683104bf1f56d3b2d0d2160a09c189bf1a65b) | [3/3](https://github.com/adrianckc/ShiftTrace-Public/actions/runs/53286720610) | [3/3](https://github.com/adrianckc/ShiftTrace-Public/actions/runs/53286841294) | 68 |
+| [SightImpact v1.1.1](https://github.com/adrianckc/SightImpact-Public/releases/tag/v1.1.1) | [877b95bbbdcf](https://github.com/adrianckc/SightImpact-Public/commit/877b95bbbdcfe002bc42211d43ed277ac2ff5c8e) | [4/4](https://github.com/adrianckc/SightImpact-Public/actions/runs/53286979930) | [4/4](https://github.com/adrianckc/SightImpact-Public/actions/runs/53287105861) | 72 |
+| [BlockImpact v1.0.0](https://github.com/adrianckc/BlockImpact-Public/releases/tag/v1.0.0) | [1f25835e6444](https://github.com/adrianckc/BlockImpact-Public/commit/1f25835e6444d10f15a11ac62116e75e99bd93fa) | [3/3](https://github.com/adrianckc/BlockImpact-Public/actions/runs/53287241141) | [3/3](https://github.com/adrianckc/BlockImpact-Public/actions/runs/53287384254) | 63 |
+
+六個獨立工具的正式來源版本已通過 main 及 tag CI 共 40/40 jobs；逐檔核對實際下載內容及依賴鎖檔。原有實驗、歷史版本及驗收紀錄保留，不代表正式生產環境已驗收。
